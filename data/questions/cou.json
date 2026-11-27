@@ -223,5 +223,263 @@
     "why": "Benzonatate reduces sensory input from airway stretch receptors. Even with a peripheral site of action it can suppress protective cough, so secretion management and the cause of excessive sputum remain important. Its capsules are taken intact when it is used.",
     "zh": "苯佐那酯抑制外周气道传入，仍可减弱保护性咳嗽。大量痰潴留的治疗靶点是排痰和病因。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which mucus drug directly reduces mucin disulfide bonds?",
+    "options": {
+      "A": "N-acetylcysteine",
+      "B": "Carbocisteine",
+      "C": "Dornase alfa",
+      "D": "Codeine",
+      "E": "Guaifenesin"
+    },
+    "answer": "A",
+    "why": "The free thiol of NAC breaks disulfide cross-links and can lower mucus viscosity. This is a substrate-specific approach rather than suppression of the cough reflex.",
+    "zh": "NAC 巯基还原黏蛋白二硫键，降低黏度。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which respiratory reaction can limit inhaled acetylcysteine?",
+    "options": {
+      "A": "Selective right-to-left cardiac shunting",
+      "B": "Uniform improvement in every asthma exacerbation",
+      "C": "Direct reversal of pulmonary fibrosis",
+      "D": "Bronchospasm",
+      "E": "Permanent abolition of respiratory reflexes at any dose"
+    },
+    "answer": "D",
+    "why": "Inhaled NAC can irritate the airway and provoke bronchospasm. Lowering mucus viscosity does not guarantee safe use in every patient with reactive airways.",
+    "zh": "吸入 NAC 可刺激气道并诱发痉挛。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Dornase alfa is most closely associated with mucus treatment in which disease?",
+    "options": {
+      "A": "Cardiogenic pulmonary edema",
+      "B": "Uncomplicated motion sickness",
+      "C": "Cystic fibrosis",
+      "D": "Simple dry viral cough in every adult",
+      "E": "Isolated pleural effusion"
+    },
+    "answer": "C",
+    "why": "Recombinant human DNase cleaves extracellular DNA in CF sputum. This differs from breaking mucin disulfide bonds.",
+    "zh": "重组人 DNase 降解 CF 痰液中的细胞外 DNA。",
+    "subject": "pharmacology",
+    "ref": "dornase"
+  },
+  {
+    "id": "cou-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Bromhexine and ambroxol are used chiefly to support which function?",
+    "options": {
+      "A": "Central opioid cough suppression",
+      "B": "Immediate reversal of respiratory muscle paralysis",
+      "C": "Acute coronary thrombolysis",
+      "D": "Direct airway bacterial eradication",
+      "E": "Mucus clearance"
+    },
+    "answer": "E",
+    "why": "These secretolytic and mucokinetic drugs modify secretions and support clearance. Ambroxol is an active metabolite of bromhexine and also affects surfactant-related processes.",
+    "zh": "溴己新和氨溴索改善分泌物及清除，氨溴索为溴己新活性代谢物。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent is best described as a mucoregulator that changes secretion composition?",
+    "options": {
+      "A": "Benzonatate",
+      "B": "Pholcodine",
+      "C": "Codeine",
+      "D": "Dextromethorphan",
+      "E": "Carbocisteine"
+    },
+    "answer": "E",
+    "why": "Carbocisteine regulates mucin composition. Its action should be distinguished from NAC's free-thiol cleavage and dornase's DNA hydrolysis.",
+    "zh": "羧甲司坦调节黏液组成，与 NAC 和 DNase 作用不同。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Guaifenesin is used as which type of symptomatic treatment?",
+    "options": {
+      "A": "A rapid β₂ bronchodilator",
+      "B": "An expectorant",
+      "C": "An antituberculous antibiotic",
+      "D": "A central opioid analgesic",
+      "E": "An inhaled corticosteroid"
+    },
+    "answer": "B",
+    "why": "Guaifenesin is used to assist expectoration. Benefit depends on the disorder and effective clearance rather than an assumption that more secretion always helps.",
+    "zh": "愈创甘油醚是祛痰药，应用需结合清除能力。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition makes ammonium chloride a poor expectorant choice?",
+    "options": {
+      "A": "Normal acid-base balance",
+      "B": "An isolated need to assess sputum clearance",
+      "C": "Normal liver and kidney function",
+      "D": "Existing metabolic acidosis",
+      "E": "Preserved renal acid handling"
+    },
+    "answer": "D",
+    "why": "Ammonium chloride supplies an acid load and can worsen acidosis. The guide presents it as a historical reflex expectorant with important organ-function limitations.",
+    "zh": "氯化铵有酸负荷，已有酸中毒时不合适。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Standardized myrtol is intended to assist which therapeutic process?",
+    "options": {
+      "A": "Mucus transport and ciliary clearance",
+      "B": "Direct DNase hydrolysis",
+      "C": "Opioid receptor-mediated cough suppression",
+      "D": "Rapid thrombolysis",
+      "E": "Complete replacement of antibiotics for pneumonia"
+    },
+    "answer": "A",
+    "why": "Myrtol contains terpene components and supports secretion transport and ciliary activity. It differs from direct DNA cleavage or disulfide reduction.",
+    "zh": "标准桃金娘油偏促进黏液输送与纤毛清除。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which setting makes opioid cough suppression especially hazardous?",
+    "options": {
+      "A": "A child with impaired breathing or high morphine exposure risk",
+      "B": "An appropriately assessed adult with a distressing dry cough",
+      "C": "An adult with preserved ventilation and no interacting sedatives",
+      "D": "Absence of respiratory disease in a suitable adult",
+      "E": "A nonproductive cough evaluated for its cause"
+    },
+    "answer": "A",
+    "why": "Codeine can cause respiratory depression, with CYP2D6 variation affecting morphine exposure. Pediatric and respiratory-risk restrictions are important.",
+    "zh": "可待因可抑制呼吸，儿童及高吗啡暴露风险者尤需避免。",
+    "subject": "pharmacology",
+    "ref": "codeine"
+  },
+  {
+    "id": "cou-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Why is routine strong cough suppression inappropriate when copious secretions are retained?",
+    "options": {
+      "A": "It mechanically opens an obstructed bronchus",
+      "B": "It increases ciliary transport in every patient",
+      "C": "It can reduce the expulsive clearance needed to remove mucus",
+      "D": "It reliably liquefies DNA-rich sputum",
+      "E": "It automatically treats bacterial infection"
+    },
+    "answer": "C",
+    "why": "The cough reflex contributes to secretion clearance. Suppressing it can worsen retention when the main problem is a loaded airway.",
+    "zh": "大量潴痰时强行镇咳可降低排出能力。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination increases concern for serotonin syndrome?",
+    "options": {
+      "A": "Guaifenesin plus oral rehydration salts",
+      "B": "Ambroxol plus adequate hydration",
+      "C": "Carbocisteine plus a topical emollient",
+      "D": "Dornase alfa plus a suitable airway-clearance regimen",
+      "E": "Dextromethorphan plus a monoamine oxidase inhibitor"
+    },
+    "answer": "E",
+    "why": "Dextromethorphan has serotonergic as well as other central actions. MAO inhibition can produce a dangerous interaction.",
+    "zh": "右美沙芬与 MAOI 联用可致血清素综合征。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "What should a patient avoid doing with benzonatate capsules?",
+    "options": {
+      "A": "Keeping them out of children's reach",
+      "B": "Reviewing the cause of persistent cough",
+      "C": "Chewing or sucking them",
+      "D": "Swallowing them whole as directed",
+      "E": "Following the prescribed dose"
+    },
+    "answer": "C",
+    "why": "Chewing can release a local anesthetic effect in the mouth and pharynx, risking choking. Accidental ingestion and overdose can cause severe neurologic and cardiac toxicity.",
+    "zh": "苯佐那酯应整粒吞服，咀嚼可麻醉口咽并增加窒息风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Pentoxyverine is classified in the guide primarily as which symptomatic drug?",
+    "options": {
+      "A": "A nonopioid central antitussive with some peripheral actions",
+      "B": "An inhaled glucocorticoid",
+      "C": "A recombinant DNase",
+      "D": "A cysteinyl-leukotriene receptor antagonist",
+      "E": "A selective SGLT2 inhibitor"
+    },
+    "answer": "A",
+    "why": "Pentoxyverine suppresses cough through central and some peripheral effects. Sedation and dry mouth still influence use.",
+    "zh": "喷托维林为非阿片中枢镇咳药，兼有外周作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Levodropropizine and benproperine are course examples used for which purpose?",
+    "options": {
+      "A": "Osmotic reduction of intracranial pressure",
+      "B": "Bacterial cell-wall inhibition",
+      "C": "Long-term anti-IgE depletion",
+      "D": "Symptomatic cough suppression",
+      "E": "Direct gastric acid neutralization"
+    },
+    "answer": "D",
+    "why": "The guide places them among peripheral or mixed-action antitussives. They require an appropriate cough indication and assessment of secretion clearance.",
+    "zh": "左羟丙哌嗪和苯丙哌林用于症状性镇咳。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which historical antitussive was withdrawn in the EU over anaphylaxis risk with anesthetic neuromuscular blockers?",
+    "options": {
+      "A": "Dornase alfa",
+      "B": "Guaifenesin",
+      "C": "Carbocisteine",
+      "D": "Ambroxol",
+      "E": "Pholcodine"
+    },
+    "answer": "E",
+    "why": "EMA linked recent pholcodine use to increased NMBA-related anaphylaxis risk and recommended withdrawal. Its appearance in a lecture should be interpreted historically.",
+    "zh": "福尔可定因与麻醉肌松药相关过敏风险而在欧盟撤市。",
+    "subject": "pharmacology",
+    "ref": "pholcodine-ema"
   }
 ]

@@ -219,5 +219,40 @@
     "why": "Systemic delivery is output times arterial content times 10 dL/L. Initial delivery is about 3.0 × 8.9 × 10 = 267 mL/min and follow-up delivery about 4.2 × 12 × 10 = 504. An unchanged PaO₂ misses the improvements in content and flow.",
     "zh": "DO₂＝心排量×CaO₂×10。本例由约 270 增至 500 mL/min，PaO₂ 稳定并不排除供氧显著改善。",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which immediate treatment is appropriate for suspected carbon monoxide poisoning despite a normal PaO₂?",
+    "options": {
+      "A": "Treat with an H₂ blocker",
+      "B": "High-concentration oxygen with urgent clinical assessment",
+      "C": "Give nitroprusside to increase arterial flow",
+      "D": "Withhold oxygen until PaO₂ falls",
+      "E": "Use an antitussive alone"
+    },
+    "answer": "B",
+    "why": "PaO₂ measures dissolved oxygen and can be normal in CO poisoning. Oxygen accelerates CO elimination, while co-oximetry and clinical severity guide further management.",
+    "zh": "CO 中毒 PaO₂ 可正常，应给高浓度氧并及时评估。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hyp-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "How should supplemental oxygen be prescribed during a COPD exacerbation with hypercapnic risk?",
+    "options": {
+      "A": "Use only pulse rate to choose the dose",
+      "B": "Replace oxygen with a cough suppressant",
+      "C": "Titrate to a controlled target and reassess blood gases",
+      "D": "Aim automatically for maximal saturation without reassessment",
+      "E": "Avoid all oxygen even in severe hypoxemia"
+    },
+    "answer": "C",
+    "why": "Oxygen treats hypoxemia, but excessive exposure can worsen CO₂ retention through several mechanisms. Controlled delivery and blood-gas reassessment balance these needs.",
+    "zh": "高碳酸风险 COPD 应控制给氧并复查血气。",
+    "subject": "pharmacology",
+    "ref": "gold"
   }
 ]

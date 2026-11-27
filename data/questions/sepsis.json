@@ -206,5 +206,41 @@
     "zh": "血小板和纤维蛋白原下降、D-二聚体升高，合并缺血与渗血，支持脓毒症相关 DIC 的微血栓与凝血消耗。",
     "ref": "ssc",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which action is essential when sepsis is driven by a treatable bacterial infection?",
+    "options": {
+      "A": "Vasopressors alone as definitive antimicrobial treatment",
+      "B": "Routine cessation of all organ support",
+      "C": "Corticosteroids instead of every antibiotic",
+      "D": "Antipyretics alone until all cultures become positive",
+      "E": "Timely appropriate antimicrobials with source control as indicated"
+    },
+    "answer": "E",
+    "why": "Antimicrobials address the pathogen while source control removes ongoing infectious stimulus. Hemodynamic improvement alone does not eradicate infection.",
+    "zh": "脓毒症需及时合适抗菌治疗并按需控制感染源。",
+    "subject": "pharmacology",
+    "ref": "ssc"
+  },
+  {
+    "id": "sepsis-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "IV hydrocortisone may be considered in which septic-shock setting?",
+    "options": {
+      "A": "Every mild viral infection",
+      "B": "Any isolated fever without shock",
+      "C": "As an automatic substitute for antibiotics",
+      "D": "Every case of asymptomatic bacteriuria",
+      "E": "An ongoing vasopressor requirement despite resuscitation"
+    },
+    "answer": "E",
+    "why": "Corticosteroids can be used in selected vasopressor-dependent septic shock. They are adjuncts, with metabolic and infectious risks requiring review.",
+    "zh": "持续需升压支持的脓毒性休克可考虑静脉氢化可的松辅助。",
+    "subject": "pharmacology",
+    "ref": "ssc"
   }
 ]

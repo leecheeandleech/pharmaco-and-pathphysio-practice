@@ -328,5 +328,374 @@
     "zh": "梗死瘢痕加上 IC 类频率依赖性减慢心室传导，可促进折返；QT 恢复仍不能消除这一风险。",
     "ref": "als",
     "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug can rapidly terminate regular AV node-dependent reentrant SVT?",
+    "options": {
+      "A": "Oral rosuvastatin",
+      "B": "IV adenosine",
+      "C": "Subcutaneous inclisiran",
+      "D": "Oral digoxin",
+      "E": "Inhaled salbutamol"
+    },
+    "answer": "B",
+    "why": "Adenosine transiently blocks AV nodal conduction. It interrupts circuits requiring the AV node, with rapid onset and a very short duration.",
+    "zh": "腺苷短暂阻断房室结，可终止依赖房室结的折返性室上速。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition argues against adenosine for SVT because of bronchospasm risk?",
+    "options": {
+      "A": "Normal PR interval",
+      "B": "Active bronchospastic asthma",
+      "C": "Absence of structural heart disease",
+      "D": "A regular narrow QRS rhythm",
+      "E": "Stable blood pressure"
+    },
+    "answer": "B",
+    "why": "Adenosine can cause clinically important bronchoconstriction. Active bronchospastic disease is a major restriction even though its cardiovascular actions are brief.",
+    "zh": "腺苷可诱发支气管痉挛，活动性痉挛性哮喘时应避免。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV drug is an option for stable preexcited atrial fibrillation?",
+    "options": {
+      "A": "Diltiazem",
+      "B": "Procainamide",
+      "C": "Verapamil",
+      "D": "Adenosine",
+      "E": "Digoxin"
+    },
+    "answer": "B",
+    "why": "Procainamide slows fast-tissue and accessory-pathway conduction. AV nodal blockers can accelerate ventricular conduction through the accessory pathway in this setting.",
+    "zh": "稳定预激性房颤可选普鲁卡因胺，避免房室结阻滞药。",
+    "subject": "pharmacology",
+    "ref": "af"
+  },
+  {
+    "id": "rh-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which finding makes procainamide less suitable for a wide-complex tachycardia?",
+    "options": {
+      "A": "Known accessory-pathway conduction",
+      "B": "Absence of heart failure",
+      "C": "Preserved perfusion",
+      "D": "Normal serum potassium",
+      "E": "Marked baseline QT prolongation"
+    },
+    "answer": "E",
+    "why": "Procainamide and its active metabolite can delay repolarization. Marked QT prolongation increases torsades risk and weighs against its use.",
+    "zh": "普鲁卡因胺可延长复极，已有明显长 QT 时需避免。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which co-medication can require dose adjustment because quinidine increases its exposure?",
+    "options": {
+      "A": "Digoxin",
+      "B": "Inhaled dornase alfa",
+      "C": "Oral rehydration salts",
+      "D": "Psyllium",
+      "E": "Topical brinzolamide"
+    },
+    "answer": "A",
+    "why": "Quinidine inhibits P-glycoprotein-related digoxin handling and can raise digoxin concentrations. Narrow-therapeutic-window toxicity makes this interaction important.",
+    "zh": "奎尼丁可升高地高辛暴露，增加中毒风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which property supports disopyramide use in selected obstructive hypertrophic cardiomyopathy?",
+    "options": {
+      "A": "Increased intravascular volume through osmotic recruitment",
+      "B": "Strong positive inotropy that increases the pressure gradient",
+      "C": "Permanent suppression of aldosterone secretion",
+      "D": "Negative inotropy that reduces dynamic outflow obstruction",
+      "E": "Selective pulmonary vasoconstriction"
+    },
+    "answer": "D",
+    "why": "Disopyramide's negative inotropic effect can reduce a dynamic LV outflow gradient. Anticholinergic effects and QT prolongation still constrain treatment.",
+    "zh": "丙吡胺负性肌力可减轻特定梗阻性肥厚型心肌病的流出道梗阻。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition makes disopyramide particularly unsuitable?",
+    "options": {
+      "A": "Normal QT interval",
+      "B": "Normal renal function",
+      "C": "Normal systolic reserve",
+      "D": "Dynamic left ventricular outflow obstruction under specialist care",
+      "E": "Urinary retention from prostatic obstruction"
+    },
+    "answer": "E",
+    "why": "Disopyramide has prominent antimuscarinic activity and can worsen urinary retention or angle-closure risk. Its negative inotropy also matters in systolic failure.",
+    "zh": "丙吡胺抗胆碱作用明显，可加重尿潴留。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which class IB agent is given intravenously for selected ventricular arrhythmias?",
+    "options": {
+      "A": "Lidocaine",
+      "B": "Diltiazem",
+      "C": "Dofetilide",
+      "D": "Ivabradine",
+      "E": "Mexiletine"
+    },
+    "answer": "A",
+    "why": "Lidocaine acts preferentially on depolarized or rapidly activated ventricular tissue. Its IV role differs from oral mexiletine and from nodal drugs.",
+    "zh": "利多卡因可静脉用于特定室性心律失常。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which circumstance increases lidocaine accumulation during infusion?",
+    "options": {
+      "A": "A single appropriately selected brief exposure",
+      "B": "Severe liver hypoperfusion",
+      "C": "Normal hepatic function",
+      "D": "Normal cardiac output",
+      "E": "High hepatic clearance"
+    },
+    "answer": "B",
+    "why": "Lidocaine clearance depends on hepatic metabolism and blood flow. Low-output HF or liver hypoperfusion can cause neurologic and cardiac toxicity.",
+    "zh": "利多卡因清除依赖肝血流及代谢，严重低灌注时可蓄积。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Which oral class IB drug may be used for selected ventricular arrhythmias?",
+    "options": {
+      "A": "Adenosine",
+      "B": "Mexiletine",
+      "C": "Ibutilide",
+      "D": "Esmolol",
+      "E": "Digoxin"
+    },
+    "answer": "B",
+    "why": "Mexiletine is an orally active sodium-channel blocker used for selected ventricular rhythm disorders. GI and neurologic adverse effects can limit tolerance.",
+    "zh": "美西律是口服 IB 类抗心律失常药，常见胃肠和神经不良反应。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which statement correctly places phenytoin and tocainide in current study of antiarrhythmics?",
+    "options": {
+      "A": "They are the preferred acute asthma relievers",
+      "B": "They are selective MR antagonists used for edema",
+      "C": "They are historical IB examples with restricted or obsolete arrhythmia roles",
+      "D": "They are interchangeable with IV adenosine for routine SVT",
+      "E": "They replace all current first-line AF rate-control drugs"
+    },
+    "answer": "C",
+    "why": "Phenytoin historically treated digitalis-related ventricular arrhythmias. Tocainide's serious hematologic and pulmonary toxicity limited its use. The historical classification does not establish a routine modern indication.",
+    "zh": "苯妥英和妥卡尼保留历史 IB 类识别，不能据此当作现代常规首选。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history argues strongly against flecainide or propafenone for AF rhythm control?",
+    "options": {
+      "A": "Normal ventricular function",
+      "B": "Normal baseline QRS duration",
+      "C": "No prior infarction",
+      "D": "Previous myocardial infarction with ventricular scar",
+      "E": "Paroxysmal AF without structural heart disease"
+    },
+    "answer": "D",
+    "why": "Slowly dissociating class IC sodium block can promote dangerous conduction slowing and reentry in scarred myocardium. Patient selection excludes significant structural disease or prior MI.",
+    "zh": "IC 类可在梗死瘢痕中致心律失常，既往 MI 或显著结构病应避免。",
+    "subject": "pharmacology",
+    "ref": "af"
+  },
+  {
+    "id": "rh-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV beta blocker is useful when rapid titration and short offset are needed?",
+    "options": {
+      "A": "Esmolol",
+      "B": "Sotalol",
+      "C": "Propranolol sustained release",
+      "D": "Pindolol",
+      "E": "Carvedilol"
+    },
+    "answer": "A",
+    "why": "Esmolol has a short elimination half-life and is readily titrated for selected tachyarrhythmias. Bradycardia, block and low-output states still restrict its use.",
+    "zh": "艾司洛尔起停较快，适合需要快速滴定的特定心动过速。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug may be used for refractory VF or pulseless VT within an advanced resuscitation algorithm?",
+    "options": {
+      "A": "Ivabradine",
+      "B": "Dofetilide",
+      "C": "Verapamil",
+      "D": "Digoxin",
+      "E": "Amiodarone"
+    },
+    "answer": "E",
+    "why": "Amiodarone is an antiarrhythmic option in shock-refractory VF or pulseless VT. Defibrillation and high-quality CPR remain essential components of the algorithm.",
+    "zh": "胺碘酮可用于反复除颤后仍持续的 VF 或无脉 VT。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which new finding requires evaluation for serious amiodarone toxicity?",
+    "options": {
+      "A": "Transient dark stool after a bismuth dose",
+      "B": "Asymptomatic lower serum urate",
+      "C": "Progressive dyspnea with interstitial pulmonary infiltrates",
+      "D": "Increased urine calcium without symptoms",
+      "E": "Isolated mild improvement in LDL cholesterol"
+    },
+    "answer": "C",
+    "why": "Amiodarone can cause interstitial pneumonitis or pulmonary fibrosis. Its long tissue residence means toxicity may persist after discontinuation.",
+    "zh": "胺碘酮可致肺炎或肺纤维化，新发气促伴间质浸润需评估。",
+    "subject": "pharmacology",
+    "ref": "amio"
+  },
+  {
+    "id": "rh-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination of findings makes sotalol particularly hazardous?",
+    "options": {
+      "A": "Normal QT and normal potassium",
+      "B": "Stable rhythm with preserved electrolytes",
+      "C": "Prolonged QT, hypokalemia and reduced renal clearance",
+      "D": "Normal lung function with no conduction disease",
+      "E": "Normal renal function and a normal heart rate"
+    },
+    "answer": "C",
+    "why": "Sotalol combines β blockade with IKr inhibition and is renally cleared. These findings favor excessive repolarization delay and torsades.",
+    "zh": "索他洛尔可延长 QT，低钾和肾功能下降增加 TdP 风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Initiation of dofetilide requires which approach?",
+    "options": {
+      "A": "Fixed dosing regardless of creatinine clearance",
+      "B": "Unmonitored loading during dehydration",
+      "C": "Ignoring baseline QT if the pulse is regular",
+      "D": "Monitored initiation with QT assessment and renal dose selection",
+      "E": "Routine addition of hydrochlorothiazide"
+    },
+    "answer": "D",
+    "why": "Dofetilide exposure and torsades risk depend on renal clearance, QT and interacting drugs. Label-directed monitored initiation addresses these hazards.",
+    "zh": "多非利特需监测 QT，并按肾功能选择剂量后启动。",
+    "subject": "pharmacology",
+    "ref": "dofetilide-label"
+  },
+  {
+    "id": "rh-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which co-medication is contraindicated with dofetilide?",
+    "options": {
+      "A": "Dornase alfa inhalation",
+      "B": "Psyllium",
+      "C": "Budesonide inhalation",
+      "D": "Trimethoprim–sulfamethoxazole",
+      "E": "Oral iron"
+    },
+    "answer": "D",
+    "why": "Trimethoprim inhibits renal cation transport and raises dofetilide exposure. The increased QT effect can produce torsades. Cimetidine, verapamil and hydrochlorothiazide are additional listed interactions.",
+    "zh": "甲氧苄啶可显著升高多非利特暴露，联用禁忌。",
+    "subject": "pharmacology",
+    "ref": "dofetilide-label"
+  },
+  {
+    "id": "rh-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV drug can convert selected atrial flutter or atrial fibrillation?",
+    "options": {
+      "A": "Ibutilide",
+      "B": "Inclisiran",
+      "C": "Allopurinol",
+      "D": "Eplerenone",
+      "E": "Tolvaptan"
+    },
+    "answer": "A",
+    "why": "Ibutilide prolongs atrial and ventricular repolarization and can convert AF or flutter. ECG monitoring and correction of electrolyte abnormalities are needed because of torsades risk.",
+    "zh": "伊布利特可静脉转复特定房扑或房颤，需监护并防范 TdP。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-s20",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV treatment is used for recurrent torsades de pointes even when serum magnesium is normal?",
+    "options": {
+      "A": "Quinidine",
+      "B": "Magnesium sulfate",
+      "C": "Calcium carbonate",
+      "D": "Sotalol",
+      "E": "Furosemide"
+    },
+    "answer": "B",
+    "why": "Magnesium reduces the triggered activity associated with torsades. Remove QT-prolonging triggers and correct contributing electrolytes as part of treatment.",
+    "zh": "硫酸镁可抑制 TdP 的触发活动，即使血镁正常也可使用。",
+    "subject": "pharmacology",
+    "ref": "als"
+  },
+  {
+    "id": "rh-s21",
+    "type": "s",
+    "context": "",
+    "prompt": "Verapamil or diltiazem can control ventricular rate in which selected patient?",
+    "options": {
+      "A": "Stable AF without preexcitation and with preserved systolic function",
+      "B": "Preexcited AF with a very rapid irregular wide QRS",
+      "C": "Cardiogenic shock with severe HFrEF",
+      "D": "Complete AV block without pacing",
+      "E": "Pulseless ventricular tachycardia"
+    },
+    "answer": "A",
+    "why": "These agents slow AV nodal transmission and are useful for selected rate control. Preexcitation, reduced systolic function and conduction disease alter suitability.",
+    "zh": "非 DHP 可用于无预激且收缩功能适当的稳定房颤控速。",
+    "subject": "pharmacology",
+    "ref": "af"
   }
 ]

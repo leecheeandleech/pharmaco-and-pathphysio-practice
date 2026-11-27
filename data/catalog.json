@@ -97,7 +97,7 @@
       "title": "Inflammation, eicosanoids and analgesic-antipyretics",
       "guide": "RGU",
       "number": 1,
-      "page": 4
+      "page": 6
     },
     {
       "id": "ra",
@@ -106,7 +106,7 @@
       "title": "Drug therapy for rheumatoid arthritis and gout",
       "guide": "RGU",
       "number": 2,
-      "page": 10
+      "page": 16
     },
     {
       "id": "as",
@@ -114,8 +114,8 @@
       "label": "Asthma and COPD",
       "title": "Asthma and COPD pharmacology",
       "guide": "RGU",
-      "number": 3,
-      "page": 14
+      "number": 4,
+      "page": 40
     },
     {
       "id": "cou",
@@ -123,8 +123,8 @@
       "label": "Cough and mucus",
       "title": "Expectoration, mucus regulation and cough suppression",
       "guide": "RGU",
-      "number": 4,
-      "page": 23
+      "number": 5,
+      "page": 52
     },
     {
       "id": "hyp",
@@ -132,8 +132,8 @@
       "label": "Tissue hypoxia",
       "title": "Hypoxia from alveolus to mitochondrion",
       "guide": "RGU",
-      "number": 5,
-      "page": 27
+      "number": 3,
+      "page": 25
     },
     {
       "id": "resp",
@@ -141,8 +141,8 @@
       "label": "Respiratory failure",
       "title": "Respiratory failure, lung mechanics and cases",
       "guide": "RGU",
-      "number": 6,
-      "page": 32
+      "number": 3,
+      "page": 25
     },
     {
       "id": "acid",
@@ -150,8 +150,8 @@
       "label": "Acid and ulcers",
       "title": "Gastric acid, mucosal defense and ulcers",
       "guide": "RGU",
-      "number": 7,
-      "page": 40
+      "number": 6,
+      "page": 57
     },
     {
       "id": "gi",
@@ -159,8 +159,8 @@
       "label": "Motility, emesis and bowel drugs",
       "title": "GI motility, emesis and bowel pharmacology",
       "guide": "RGU",
-      "number": 8,
-      "page": 46
+      "number": 7,
+      "page": 66
     },
     {
       "id": "liv",
@@ -168,8 +168,8 @@
       "label": "Hepatic dysfunction",
       "title": "Hepatic dysfunction: jaundice, ascites and encephalopathy",
       "guide": "RGU",
-      "number": 9,
-      "page": 52
+      "number": 8,
+      "page": 74
     },
     {
       "id": "lcase",
@@ -177,8 +177,8 @@
       "label": "Hepatobiliary cases",
       "title": "Hepatobiliary cases: from tests to localization",
       "guide": "RGU",
-      "number": 10,
-      "page": 59
+      "number": 8,
+      "page": 74
     },
     {
       "id": "aki",
@@ -186,8 +186,8 @@
       "label": "Acute kidney injury",
       "title": "Kidney function and acute kidney injury",
       "guide": "RGU",
-      "number": 11,
-      "page": 65
+      "number": 9,
+      "page": 91
     },
     {
       "id": "ckd",
@@ -195,8 +195,8 @@
       "label": "Chronic kidney disease",
       "title": "Chronic kidney disease, compensation and uremia",
       "guide": "RGU",
-      "number": 12,
-      "page": 72
+      "number": 10,
+      "page": 99
     },
     {
       "id": "shock",
@@ -204,8 +204,8 @@
       "label": "Shock",
       "title": "Shock: circulatory defects and microvascular stages",
       "guide": "RGU",
-      "number": 13,
-      "page": 77
+      "number": 11,
+      "page": 106
     },
     {
       "id": "sepsis",
@@ -213,8 +213,8 @@
       "label": "Sepsis and MODS",
       "title": "Sepsis, systemic inflammation and multiple organ dysfunction",
       "guide": "RGU",
-      "number": 14,
-      "page": 83
+      "number": 12,
+      "page": 112
     },
     {
       "id": "mix",
@@ -222,8 +222,8 @@
       "label": "Cross-system cases",
       "title": "Cross-system reasoning and rapid recall",
       "guide": "RGU",
-      "number": 15,
-      "page": 88
+      "number": 12,
+      "page": 112
     }
   ],
   "sources": {
@@ -370,6 +370,66 @@
     "aki": [
       "KDIGO acute kidney injury guideline and staging",
       "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf"
+    ],
+    "acetazolamide-label": [
+      "DailyMed: acetazolamide prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07fd0bde-8f7c-47d2-9e81-2c1eee259fa6"
+    ],
+    "tolvaptan-label": [
+      "DailyMed: SAMSCA tolvaptan prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5526617c-c7b9-4556-886d-729bbabbc566"
+    ],
+    "dofetilide-label": [
+      "DailyMed: dofetilide prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4c1a5a6d-bd69-473c-8caa-d0d242b7708d&type=display"
+    ],
+    "ivabradine-label": [
+      "DailyMed: ivabradine prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5157767b-16d5-4a69-b6bd-95d360d19fda"
+    ],
+    "statin-pregnancy": [
+      "FDA: statins during pregnancy",
+      "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+    ],
+    "ketorolac-label": [
+      "DailyMed: ketorolac prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19fffe42-a02d-26eb-e063-6294a90aea5a"
+    ],
+    "febuxostat-label": [
+      "DailyMed: febuxostat prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73b07a94-c044-42dc-abe4-7d7c860c9638"
+    ],
+    "roflumilast-label": [
+      "DailyMed: roflumilast prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cb3781ff-5350-4f9a-b247-0b04eb0f2b92"
+    ],
+    "pholcodine-ema": [
+      "EMA: withdrawal of pholcodine medicines",
+      "https://www.ema.europa.eu/en/news/ema-recommends-withdrawal-pholcodine-medicines-eu-market"
+    ],
+    "misoprostol-label": [
+      "DailyMed: misoprostol prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4fe14fb-0a43-4c31-9cd6-29eb0d156705"
+    ],
+    "metoclopramide-label": [
+      "FDA: metoclopramide prescribing information",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/017854s071lbl.pdf"
+    ],
+    "secretagogue-label": [
+      "FDA: linaclotide prescribing information",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202811s022lbl.pdf"
+    ],
+    "nimodipine-label": [
+      "DailyMed: nimodipine oral solution prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f829de8b-fabd-4aec-ac8d-c9aaef7be55b"
+    ],
+    "finerenone-label": [
+      "DailyMed: finerenone prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c"
+    ],
+    "domperidone-ema": [
+      "EMA: domperidone cardiac-risk restrictions",
+      "https://www.ema.europa.eu/en/documents/referral/domperidone-article-31-referral-annex-iii_en.pdf"
     ]
   },
   "guides": {

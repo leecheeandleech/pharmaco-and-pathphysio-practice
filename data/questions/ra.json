@@ -326,5 +326,406 @@
     "zh": "TNF 参与维持结核肉芽肿，抑制 TNF 前需排查活动性结核并处理潜伏感染风险。",
     "ref": "ra",
     "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which conventional DMARD is a common anchor treatment for active rheumatoid arthritis?",
+    "options": {
+      "A": "Allopurinol",
+      "B": "Weekly methotrexate",
+      "C": "Daily colchicine as the sole RA disease modifier",
+      "D": "Intermittent acetaminophen alone",
+      "E": "Probenecid"
+    },
+    "answer": "B",
+    "why": "Methotrexate suppresses persistent synovitis and slows structural progression. Its weekly schedule and blood, liver and renal monitoring are essential.",
+    "zh": "甲氨蝶呤常作 RA 锚定 DMARD，按周给药并监测。",
+    "subject": "pharmacology",
+    "ref": "ra"
+  },
+  {
+    "id": "ra-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which situation contraindicates methotrexate for rheumatoid arthritis?",
+    "options": {
+      "A": "Normal liver function",
+      "B": "Normal blood count",
+      "C": "Pregnancy",
+      "D": "Active synovitis in an eligible nonpregnant adult",
+      "E": "A need for disease-modifying treatment"
+    },
+    "answer": "C",
+    "why": "Methotrexate is teratogenic. Pregnancy planning and organ function must be assessed before treatment, and an alternative regimen used when appropriate.",
+    "zh": "甲氨蝶呤有致畸性，妊娠禁用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antibiotic can markedly increase marrow toxicity during methotrexate therapy?",
+    "options": {
+      "A": "Guaifenesin",
+      "B": "Lactulose",
+      "C": "Topical diclofenac",
+      "D": "Dornase alfa",
+      "E": "Trimethoprim–sulfamethoxazole"
+    },
+    "answer": "E",
+    "why": "Trimethoprim adds antifolate effects, and the combination can worsen methotrexate exposure and toxicity. Mucositis and cytopenias are important warning findings.",
+    "zh": "TMP-SMX 与 MTX 可叠加抗叶酸效应并导致骨髓毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which property makes leflunomide especially problematic when pregnancy is planned?",
+    "options": {
+      "A": "Its exclusive use as a topical eye drop",
+      "B": "Selective action only within the gastric lumen",
+      "C": "A long-persisting teratogenic active metabolite",
+      "D": "Lack of systemic absorption",
+      "E": "Immediate complete clearance after one missed dose"
+    },
+    "answer": "C",
+    "why": "Leflunomide's active metabolite can persist for a prolonged period. Pregnancy planning or severe toxicity may require an accelerated elimination protocol.",
+    "zh": "来氟米特活性代谢物清除慢，备孕可能需加速清除。",
+    "subject": "pharmacology",
+    "ref": "leflu"
+  },
+  {
+    "id": "ra-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which monitoring helps reduce a major cumulative hydroxychloroquine toxicity?",
+    "options": {
+      "A": "Routine audiometry as its only necessary test",
+      "B": "Retinal screening",
+      "C": "Daily intracranial pressure measurement",
+      "D": "Serial urinary urate alone",
+      "E": "Monthly gastric acid output testing"
+    },
+    "answer": "B",
+    "why": "Hydroxychloroquine can cause retinal toxicity related to dose and cumulative exposure. Appropriate baseline and follow-up eye assessment are part of safe use.",
+    "zh": "羟氯喹需按剂量和暴露风险开展视网膜筛查。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Sulfasalazine can be used for which therapeutic purpose?",
+    "options": {
+      "A": "Treatment of VF during resuscitation",
+      "B": "Treatment of digoxin poisoning",
+      "C": "Direct reversal of acute bronchospasm",
+      "D": "Conventional disease modification in rheumatoid arthritis",
+      "E": "Immediate dissolution of urate crystals during a flare"
+    },
+    "answer": "D",
+    "why": "Sulfasalazine has immunomodulatory actions and is a conventional DMARD. GI effects, hypersensitivity, blood-count changes and liver toxicity require review.",
+    "zh": "柳氮磺吡啶是常规 DMARD，需注意胃肠、血液及肝毒性。",
+    "subject": "pharmacology",
+    "ref": "ra"
+  },
+  {
+    "id": "ra-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "What should be assessed before infliximab, adalimumab or etanercept is started?",
+    "options": {
+      "A": "Only the PR interval",
+      "B": "Only the presence of nitrate tolerance",
+      "C": "Active and latent tuberculosis risk",
+      "D": "Only fasting serum urate",
+      "E": "Only urine calcium excretion"
+    },
+    "answer": "C",
+    "why": "TNF contributes to containment of latent infection. TNF blockade can reactivate tuberculosis, so infection assessment precedes treatment.",
+    "zh": "TNF 阻断可使潜伏结核再激活，治疗前应评估。",
+    "subject": "pharmacology",
+    "ref": "ra"
+  },
+  {
+    "id": "ra-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which rheumatoid-arthritis biologic is administered by IV infusion?",
+    "options": {
+      "A": "Etanercept",
+      "B": "Adalimumab",
+      "C": "Oral leflunomide",
+      "D": "Oral sulfasalazine",
+      "E": "Infliximab"
+    },
+    "answer": "E",
+    "why": "Infliximab is a chimeric anti-TNF monoclonal antibody. Infusion reactions and immunogenicity are relevant to its use, often alongside methotrexate in RA.",
+    "zh": "英夫利昔单抗静脉输注，需考虑输注反应和免疫原性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pair provides subcutaneous TNF-targeted treatment for rheumatoid arthritis?",
+    "options": {
+      "A": "Colchicine and probenecid",
+      "B": "Infliximab and IV rituximab",
+      "C": "Allopurinol and febuxostat",
+      "D": "Leflunomide and hydroxychloroquine",
+      "E": "Adalimumab and etanercept"
+    },
+    "answer": "E",
+    "why": "Adalimumab is an anti-TNF antibody and etanercept is a soluble receptor–Fc fusion. Their shared target supports RA treatment despite different molecular formats.",
+    "zh": "阿达木单抗与依那西普均可皮下注射，但分子形式不同。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Why can a low CRP be misleading during tocilizumab treatment?",
+    "options": {
+      "A": "It prevents every fall in neutrophil count",
+      "B": "It directly clears all circulating pathogens",
+      "C": "CRP becomes a direct measurement of joint erosion",
+      "D": "IL-6 receptor blockade can suppress CRP despite infection",
+      "E": "The drug makes all infections impossible"
+    },
+    "answer": "D",
+    "why": "IL-6 drives hepatic acute-phase signaling. Tocilizumab can lower CRP, so infection assessment must also use symptoms and other clinical evidence.",
+    "zh": "托珠单抗抑制 IL-6 信号，可压低 CRP，不能据低 CRP 排除感染。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which viral risk needs particular attention before rituximab?",
+    "options": {
+      "A": "Only past varicella without any immune review",
+      "B": "Hepatitis B reactivation",
+      "C": "Only a previous uncomplicated cold",
+      "D": "Only seasonal rhinovirus symptoms",
+      "E": "Only rotavirus vaccination history"
+    },
+    "answer": "B",
+    "why": "B-cell depletion can reactivate hepatitis B. Appropriate HBV screening and a prevention plan are needed according to serology and treatment context.",
+    "zh": "利妥昔单抗可致 HBV 再激活，需筛查并制定预防策略。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which group can treat the inflammation of an acute gout flare?",
+    "options": {
+      "A": "Rasburicase as routine pain treatment",
+      "B": "Probenecid alone as an immediate analgesic",
+      "C": "Allopurinol alone as an immediate analgesic",
+      "D": "NSAIDs, colchicine or corticosteroids",
+      "E": "Ezetimibe, niacin or colesevelam"
+    },
+    "answer": "D",
+    "why": "Acute gout requires anti-inflammatory therapy selected for organ function and comorbidities. Urate lowering targets long-term crystal burden.",
+    "zh": "急性痛风需抗炎治疗，长期降尿酸承担不同目标。",
+    "subject": "pharmacology",
+    "ref": "gout"
+  },
+  {
+    "id": "ra-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination is particularly dangerous in a patient with renal impairment?",
+    "options": {
+      "A": "Colchicine plus an appropriately selected low-dose glucocorticoid",
+      "B": "Colchicine plus oral rehydration salts",
+      "C": "Colchicine plus clarithromycin",
+      "D": "Colchicine plus topical skin emollient",
+      "E": "Allopurinol plus a planned low-dose colchicine prophylaxis"
+    },
+    "answer": "C",
+    "why": "Clarithromycin inhibits CYP3A4 and P-glycoprotein, increasing colchicine exposure. Renal impairment magnifies potentially fatal neuromuscular and marrow toxicity.",
+    "zh": "肾功能受损时秋水仙碱与克拉霉素可造成严重中毒。",
+    "subject": "pharmacology",
+    "ref": "colchicine"
+  },
+  {
+    "id": "ra-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is commonly used as first-line long-term urate-lowering treatment in gout?",
+    "options": {
+      "A": "Prednisolone",
+      "B": "Indomethacin",
+      "C": "Colchicine",
+      "D": "Acetaminophen",
+      "E": "Allopurinol"
+    },
+    "answer": "E",
+    "why": "Allopurinol inhibits xanthine oxidase and lowers urate production. It is titrated for a long-term urate target and can be used in CKD with an appropriate starting dose and monitoring.",
+    "zh": "别嘌醇用于长期降尿酸，CKD 中也可合理低起始并滴定。",
+    "subject": "pharmacology",
+    "ref": "gout"
+  },
+  {
+    "id": "ra-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which genetic finding increases concern for severe allopurinol hypersensitivity?",
+    "options": {
+      "A": "HLA-B27",
+      "B": "An isolated ABO blood group A",
+      "C": "Factor V Leiden",
+      "D": "APOE ε4",
+      "E": "HLA-B*58:01"
+    },
+    "answer": "E",
+    "why": "HLA-B*58:01 is strongly associated with severe allopurinol cutaneous reactions. Testing is recommended for selected high-risk populations.",
+    "zh": "HLA-B*58:01 与别嘌醇严重皮肤反应相关。",
+    "subject": "pharmacology",
+    "ref": "gout"
+  },
+  {
+    "id": "ra-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which medication is contraindicated with febuxostat?",
+    "options": {
+      "A": "Azathioprine",
+      "B": "Lactulose",
+      "C": "Polyethylene glycol",
+      "D": "Guaifenesin",
+      "E": "Inhaled budesonide"
+    },
+    "answer": "A",
+    "why": "Xanthine oxidase inhibition impairs metabolism of thiopurines and can cause severe toxicity. Febuxostat is contraindicated with azathioprine or mercaptopurine.",
+    "zh": "非布司他抑制硫嘌呤代谢，与硫唑嘌呤或巯嘌呤联用禁忌。",
+    "subject": "pharmacology",
+    "ref": "febuxostat-label"
+  },
+  {
+    "id": "ra-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Which role best fits febuxostat in gout treatment?",
+    "options": {
+      "A": "Uricosuric treatment through URAT1 blockade",
+      "B": "Routine treatment of every asymptomatic urate elevation",
+      "C": "Direct urate degradation by a recombinant enzyme",
+      "D": "Rapid relief of acute gout pain through COX inhibition",
+      "E": "Long-term urate lowering when selected after assessing alternatives and cardiovascular risk"
+    },
+    "answer": "E",
+    "why": "Febuxostat is a nonpurine xanthine oxidase inhibitor. Cardiovascular history, liver function and thiopurine interactions influence its selection.",
+    "zh": "非布司他长期减少尿酸生成，需结合心血管病史及相互作用选择。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history makes probenecid a poor urate-lowering choice?",
+    "options": {
+      "A": "No history of urinary stones",
+      "B": "Preserved kidney function",
+      "C": "Need for urate lowering in a suitable patient",
+      "D": "Recurrent uric-acid nephrolithiasis",
+      "E": "Normal hydration"
+    },
+    "answer": "D",
+    "why": "Probenecid increases urinary urate and can promote stones. Adequate renal function, stone history and interacting drugs guide suitability.",
+    "zh": "丙磺舒增加尿尿酸，反复尿酸结石时不合适。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "Which organ toxicity is particularly relevant to benzbromarone selection?",
+    "options": {
+      "A": "Cumulative retinal toxicity as its defining effect",
+      "B": "Direct pulmonary DNase deficiency",
+      "C": "Hepatotoxicity",
+      "D": "Selective adrenal medullary destruction",
+      "E": "Aminoglycoside-like ototoxicity"
+    },
+    "answer": "C",
+    "why": "Benzbromarone is a uricosuric agent with important liver-injury concerns. Access and monitoring requirements depend on local regulation.",
+    "zh": "苯溴马隆为促尿酸排泄药，需重视肝毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s20",
+    "type": "s",
+    "context": "",
+    "prompt": "Which statement correctly describes lesinurad in the guide?",
+    "options": {
+      "A": "An uricosuric add-on example with renal risks and a historical availability limitation",
+      "B": "A routine monotherapy that prevents all renal injury",
+      "C": "A direct COX inhibitor used only for immediate pain relief",
+      "D": "The preferred antidote to colchicine overdose",
+      "E": "An antibody used to deplete eosinophils"
+    },
+    "answer": "A",
+    "why": "Lesinurad was used as an add-on urate-reabsorption inhibitor and carried renal restrictions. Its subsequent market withdrawal means lecture recognition should be separated from current prescribing availability.",
+    "zh": "雷西纳德是有肾风险的历史促尿酸排泄加用药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s21",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pairing correctly matches a uricase to its principal use?",
+    "options": {
+      "A": "Pegloticase for AF conversion, rasburicase for asthma rescue",
+      "B": "Both for routine first-line treatment of every gout flare",
+      "C": "Pegloticase for refractory chronic gout, rasburicase for tumor-lysis hyperuricemia",
+      "D": "Pegloticase for bacterial pneumonia, rasburicase for viral rhinitis",
+      "E": "Pegloticase for uncomplicated headache, rasburicase for cough"
+    },
+    "answer": "C",
+    "why": "Uricases degrade urate to a more soluble product. Pegloticase serves selected refractory gout, whereas rasburicase mainly addresses tumor-lysis-related hyperuricemia.",
+    "zh": "尿酸酶中培戈洛酶用于难治性慢性痛风，拉布立酶主要用于肿瘤溶解高尿酸。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s22",
+    "type": "s",
+    "context": "",
+    "prompt": "Which deficiency contraindicates rasburicase and pegloticase?",
+    "options": {
+      "A": "Lactase deficiency",
+      "B": "Mild iron deficiency",
+      "C": "G6PD deficiency",
+      "D": "Vitamin B₁₂ deficiency",
+      "E": "Isolated iodine deficiency"
+    },
+    "answer": "C",
+    "why": "Urate oxidation generates hydrogen peroxide. Impaired red-cell antioxidant defense in G6PD deficiency creates hemolysis and methemoglobinemia risk.",
+    "zh": "G6PD 缺乏时尿酸酶产生的过氧化氢可致溶血及高铁血红蛋白血症。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-s23",
+    "type": "s",
+    "context": "",
+    "prompt": "IL-1-targeted therapy may be considered for an acute gout flare in which setting?",
+    "options": {
+      "A": "Usual anti-inflammatory options are contraindicated or ineffective in a suitably assessed patient",
+      "B": "As a substitute for all long-term urate-lowering treatment",
+      "C": "Every first mild flare as automatic first choice",
+      "D": "Untreated active bacterial infection without assessment",
+      "E": "For isolated asymptomatic urate elevation"
+    },
+    "answer": "A",
+    "why": "IL-1 is central to crystal-triggered inflammation. Targeted treatment is reserved for selected circumstances after accounting for infection and alternatives.",
+    "zh": "IL-1 靶向药用于常规抗炎不适合或无效的特定痛风发作。",
+    "subject": "pharmacology",
+    "ref": "gout"
   }
 ]

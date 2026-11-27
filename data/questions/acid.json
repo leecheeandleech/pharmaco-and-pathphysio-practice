@@ -344,5 +344,333 @@
     "zh": "抗菌药和铋剂停至少 4 周，并停 PPI 至少 2 周后行粪抗原或呼气试验，早期阴性可能是假阴性。",
     "ref": "hp",
     "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug can neutralize acid already present in the stomach?",
+    "options": {
+      "A": "Calcium carbonate",
+      "B": "Omeprazole",
+      "C": "Vonoprazan",
+      "D": "Misoprostol",
+      "E": "Famotidine"
+    },
+    "answer": "A",
+    "why": "Calcium carbonate directly consumes gastric acid. The other choices act on secretion or mucosal defense rather than functioning as direct antacid salts.",
+    "zh": "碳酸钙直接中和胃内已有酸。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antacid is poorly suited to a patient with heart failure and sodium-sensitive fluid overload?",
+    "options": {
+      "A": "Calcium carbonate",
+      "B": "Aluminum hydroxide",
+      "C": "Sodium bicarbonate",
+      "D": "Hydrotalcite",
+      "E": "Magnesium hydroxide"
+    },
+    "answer": "C",
+    "why": "Sodium bicarbonate adds sodium and can cause alkalosis and carbon dioxide-related belching. Fluid-retaining states make its sodium load undesirable.",
+    "zh": "碳酸氢钠带来钠负荷，容量过多及心衰时不理想。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pair of antacids can accumulate dangerously in advanced kidney dysfunction?",
+    "options": {
+      "A": "Famotidine and nizatidine",
+      "B": "Vonoprazan and tegoprazan",
+      "C": "Aluminum hydroxide and magnesium hydroxide",
+      "D": "Lansoprazole and rabeprazole",
+      "E": "Omeprazole and pantoprazole"
+    },
+    "answer": "C",
+    "why": "Poor renal clearance increases aluminum and magnesium accumulation. Aluminum also causes constipation and phosphate depletion, while magnesium commonly causes diarrhea.",
+    "zh": "肾功能差时铝、镁可蓄积，不能仅按排便效应选择。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Excess calcium carbonate taken with absorbable alkali can produce which complication?",
+    "options": {
+      "A": "Acute phosphate-driven hemolysis in every patient",
+      "B": "Hypercalcemia with metabolic alkalosis and renal dysfunction",
+      "C": "Permanent inhibition of gastric proton-pump synthesis",
+      "D": "Severe hypocalcemia with respiratory alkalosis",
+      "E": "Selective B-cell depletion"
+    },
+    "answer": "B",
+    "why": "Excess calcium and alkali can cause calcium-alkali syndrome. Total intake from antacids and supplements should be assessed together.",
+    "zh": "钙剂与可吸收碱过量可致钙碱综合征。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which group reduces gastric acid by blocking the parietal-cell histamine signal?",
+    "options": {
+      "A": "Omeprazole, pantoprazole and rabeprazole",
+      "B": "Vonoprazan, tegoprazan and keverprazan",
+      "C": "Sucralfate, rebamipide and bismuth",
+      "D": "Calcium carbonate, magnesium hydroxide and hydrotalcite",
+      "E": "Famotidine, nizatidine and cimetidine"
+    },
+    "answer": "E",
+    "why": "H₂ antagonists reduce histamine-stimulated acid secretion. Agent selection accounts for renal clearance and differences in drug interactions.",
+    "zh": "H₂ 阻断药抑制组胺促酸，选择时关注肾功能和相互作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which H₂ blocker is least attractive in a patient taking several CYP-metabolized narrow-window drugs?",
+    "options": {
+      "A": "Famotidine",
+      "B": "Nizatidine",
+      "C": "A suitable non-H₂ acid suppressant",
+      "D": "An appropriate non-CYP-inhibiting alternative",
+      "E": "Cimetidine"
+    },
+    "answer": "E",
+    "why": "Cimetidine inhibits several CYP enzymes and can increase co-medication exposure. It also has antiandrogenic effects that distinguish it from other H₂ blockers.",
+    "zh": "西咪替丁 CYP 抑制较明显，多药治疗时相互作用多。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "How should ranitidine's appearance in a course guide be interpreted?",
+    "options": {
+      "A": "As proof that all historical formulations are currently authorized",
+      "B": "As a P-CAB with no histamine action",
+      "C": "As an H₂-blocker example whose current formulation and local availability require verification",
+      "D": "As evidence that all H₂ blockers have identical impurity risks",
+      "E": "As a universally contraindicated example of every acid-suppressant class"
+    },
+    "answer": "C",
+    "why": "Ranitidine has undergone nitrosamine-related regulatory action. Class recognition can be retained while checking the specific currently authorized product.",
+    "zh": "雷尼替丁需结合亚硝胺监管史及当前具体制剂理解。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which group is commonly used for potent healing treatment of acid-related esophagitis or peptic ulcers?",
+    "options": {
+      "A": "Metoclopramide, itopride and domperidone",
+      "B": "Omeprazole, esomeprazole, lansoprazole, pantoprazole and rabeprazole",
+      "C": "Psyllium, senna and mineral oil",
+      "D": "Cholestyramine, colestipol and colesevelam",
+      "E": "Loperamide, diphenoxylate and diosmectite"
+    },
+    "answer": "B",
+    "why": "PPIs covalently inhibit active gastric proton pumps after acid activation. They provide strong acid suppression for appropriate healing indications.",
+    "zh": "PPI 抑制活跃质子泵，用于需要强抑酸的愈合治疗。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which PPI is usually avoided with clopidogrel because it can impair CYP2C19-dependent activation?",
+    "options": {
+      "A": "Pantoprazole",
+      "B": "A suitable H₂ blocker without this interaction",
+      "C": "An appropriately timed noninteracting antacid",
+      "D": "An alternative selected after interaction review",
+      "E": "Omeprazole"
+    },
+    "answer": "E",
+    "why": "Omeprazole and esomeprazole can reduce clopidogrel activation. A less inhibitory acid suppressant is often selected when gastroprotection is needed.",
+    "zh": "奥美拉唑和埃索美拉唑可减少氯吡格雷活化，需选择合适替代。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Vonoprazan, tegoprazan, keverprazan and linaprazan glurate share which therapeutic purpose?",
+    "options": {
+      "A": "Immediate removal of circulating ammonia",
+      "B": "Selective blockade of the emetic NK₁ receptor",
+      "C": "Direct stimulation of gastrointestinal motility",
+      "D": "Rapid and sustained inhibition of gastric acid secretion",
+      "E": "Systemic platelet COX-1 acetylation"
+    },
+    "answer": "D",
+    "why": "P-CABs competitively inhibit the pump's potassium-dependent function without requiring acid activation. Approved indications and availability vary among agents.",
+    "zh": "P-CAB 无需酸激活即可抑制质子泵，适应证和可及性依品种而异。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Why should SCH28080 be treated as an early research example rather than a routine P-CAB prescription?",
+    "options": {
+      "A": "It is the same marketed molecule as every modern P-CAB",
+      "B": "Development was limited by hepatotoxicity and other problems",
+      "C": "It has no effect on gastric secretion",
+      "D": "It is a recombinant uricase",
+      "E": "It is an approved first-line rescue bronchodilator"
+    },
+    "answer": "B",
+    "why": "The guide distinguishes the early lead compound from marketed P-CABs. A mechanistic prototype does not establish a clinical prescription option.",
+    "zh": "SCH28080 是早期研究先导物，未成为常规上市治疗。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug forms an adherent protective barrier over injured gastroduodenal mucosa?",
+    "options": {
+      "A": "Tolvaptan",
+      "B": "Famotidine",
+      "C": "Sucralfate",
+      "D": "Aprepitant",
+      "E": "Prucalopride"
+    },
+    "answer": "C",
+    "why": "Sucralfate supports local protection, especially in an acidic environment. It can bind co-medications and should be separated from drugs whose absorption is affected.",
+    "zh": "硫糖铝局部形成保护层，同时可吸附合用药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which factor limits repeated use of aluminum-containing protectants such as sucralfate or hydrotalcite?",
+    "options": {
+      "A": "Normal renal clearance",
+      "B": "Preserved bowel motility",
+      "C": "Advanced renal dysfunction",
+      "D": "A need to review drug spacing",
+      "E": "Normal serum phosphate"
+    },
+    "answer": "C",
+    "why": "These preparations can contribute an aluminum load. Impaired kidney function increases accumulation risk, and adsorption can interfere with other medicines.",
+    "zh": "含铝保护剂需注意肾功能差时蓄积及吸附相互作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent can prevent NSAID-induced gastric ulcers by replacing prostaglandin activity?",
+    "options": {
+      "A": "Misoprostol",
+      "B": "Metoclopramide",
+      "C": "Ondansetron",
+      "D": "Loperamide",
+      "E": "Dicyclomine"
+    },
+    "answer": "A",
+    "why": "Misoprostol is a PGE₁ analogue that supports mucosal defense and reduces acid secretion. Diarrhea and uterine effects limit its selection.",
+    "zh": "米索前列醇替代前列腺素防御，可预防 NSAID 胃溃疡。",
+    "subject": "pharmacology",
+    "ref": "misoprostol-label"
+  },
+  {
+    "id": "acid-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "For the indication of NSAID-ulcer prevention, which condition contraindicates misoprostol?",
+    "options": {
+      "A": "Normal renal function",
+      "B": "Previous NSAID-related gastric ulcer in an otherwise suitable patient",
+      "C": "A continuing NSAID indication with high ulcer risk",
+      "D": "Pregnancy",
+      "E": "Absence of prostaglandin allergy"
+    },
+    "answer": "D",
+    "why": "Misoprostol can contract the uterus and cause pregnancy loss or fetal harm. The contraindication here concerns ulcer prevention, a different indication from controlled obstetric use.",
+    "zh": "以预防 NSAID 溃疡为目的时，妊娠禁用米索前列醇。",
+    "subject": "pharmacology",
+    "ref": "misoprostol-label"
+  },
+  {
+    "id": "acid-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Bismuth salts can contribute to which treatment regimen?",
+    "options": {
+      "A": "Bismuth-based Helicobacter pylori eradication therapy",
+      "B": "Anticoagulation for atrial fibrillation",
+      "C": "Immediate correction of hypokalemia",
+      "D": "Treatment of acute pulmonary embolism",
+      "E": "Single-dose permanent cure of every peptic ulcer"
+    },
+    "answer": "A",
+    "why": "Bismuth contributes local and antimicrobial effects in a multidrug eradication regimen. It can darken the tongue and stool, which should be distinguished from clinical bleeding.",
+    "zh": "铋剂可参与 H. pylori 多药根除方案，可致舌或便变黑。",
+    "subject": "pharmacology",
+    "ref": "hp"
+  },
+  {
+    "id": "acid-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Rebamipide is best matched to which role in the guide?",
+    "options": {
+      "A": "Supporting gastric mucosal defense and repair",
+      "B": "Rapidly converting atrial flutter",
+      "C": "Inhibiting tubular glucose uptake",
+      "D": "Directly degrading sputum DNA",
+      "E": "Blocking peripheral μ-opioid receptors"
+    },
+    "answer": "A",
+    "why": "Rebamipide supports several defensive and reparative pathways, including prostaglandin-related processes. It should not be equated with a direct acid-neutralizing salt.",
+    "zh": "瑞巴派特支持胃黏膜防御与修复。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which regimen matches optimized bismuth quadruple therapy for H. pylori?",
+    "options": {
+      "A": "PPI, bismuth, tetracycline and metronidazole",
+      "B": "Sucralfate alone",
+      "C": "Clarithromycin alone without acid suppression",
+      "D": "Famotidine, loperamide, senna and mineral oil",
+      "E": "PPI, bismuth, metoprolol and digoxin"
+    },
+    "answer": "A",
+    "why": "Bismuth quadruple treatment combines acid suppression and multiple antimicrobial mechanisms. Regimen selection and duration follow susceptibility and guideline context.",
+    "zh": "铋剂四联由抑酸药、铋剂、四环素及甲硝唑组成。",
+    "subject": "pharmacology",
+    "ref": "hp"
+  },
+  {
+    "id": "acid-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "When should empiric clarithromycin-based triple therapy for H. pylori generally be avoided?",
+    "options": {
+      "A": "When acid suppression is used appropriately",
+      "B": "When adherence support is available",
+      "C": "When a treatment plan includes confirmation of cure",
+      "D": "When susceptibility testing confirms sensitivity in a suitable patient",
+      "E": "When clarithromycin susceptibility has not been established"
+    },
+    "answer": "E",
+    "why": "Clarithromycin resistance reduces eradication success. Current ACG guidance restricts use of clarithromycin regimens without demonstrated susceptibility.",
+    "zh": "克拉霉素耐药影响根除率，未证实敏感时避免经验性三联。",
+    "subject": "pharmacology",
+    "ref": "hp"
   }
 ]

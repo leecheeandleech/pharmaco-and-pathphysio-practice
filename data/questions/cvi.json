@@ -168,5 +168,39 @@
     "why": "Potassium normally competes with digoxin at the pump. Depletion facilitates pump inhibition and increases susceptibility to intracellular calcium loading and ventricular triggered activity. It also increases risk from other proarrhythmic exposure.",
     "zh": "低钾减少与地高辛竞争，使泵抑制及钙超载更易发生，可解释慢房室传导之外的室性异位冲动。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Why should bepridil not be treated as an interchangeable routine alternative to verapamil?",
+    "options": {
+      "A": "It is a topical ocular drug",
+      "B": "Its broader ion-channel effects create important QT and torsades risk",
+      "C": "It has no effect on repolarization",
+      "D": "It exclusively blocks gastric H₂ receptors",
+      "E": "It has no systemic cardiac action"
+    },
+    "answer": "B",
+    "why": "The guide lists bepridil among calcium-blocking examples but notes additional repolarization effects. Its arrhythmic risk changes its clinical role.",
+    "zh": "苄普地尔有额外复极效应和 TdP 风险，不能简单等同维拉帕米。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination most increases the risk of profound bradycardia or AV block?",
+    "options": {
+      "A": "Ezetimibe plus a suitable statin",
+      "B": "Budesonide plus formoterol",
+      "C": "Amlodipine plus losartan",
+      "D": "Metoprolol plus verapamil",
+      "E": "Hydralazine plus isosorbide dinitrate"
+    },
+    "answer": "D",
+    "why": "Both β blockade and verapamil slow nodal conduction and depress cardiac performance. Their overlapping effects require special care, especially with existing conduction disease.",
+    "zh": "β 阻滞与维拉帕米叠加结区抑制，可致严重慢率或阻滞。",
+    "subject": "pharmacology"
   }
 ]

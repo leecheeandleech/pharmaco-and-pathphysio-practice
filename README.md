@@ -1,6 +1,6 @@
 # Pharmacology Midterm Practice
 
-The course bank contains 425 questions across 25 chapters. It includes 25 extended cases. Feedback appears after each individual submission.
+The course bank contains 681 questions across 25 chapters, including 256 short questions on therapeutic use, contraindications and treatment precautions. It includes 25 extended cases. Feedback appears after each individual submission.
 
 ## Run locally
 
@@ -12,11 +12,11 @@ npm start
 
 Open [the local quiz](http://127.0.0.1:3000/) while the terminal is running. The app uses Node's built-in modules. There is no installation step. An optional PORT environment variable changes the local port.
 
-Choose **Mixed practice** in the topic list to work through the whole bank in an order that mixes body systems, pharmacology, pathophysiology and question formats. The topic and subject appear after you submit an answer. Use **Format → Extended cases** in the regular bank to study the longer shared vignettes. **Theme** offers System, Light and Dark. Answers and flags are stored in your browser for that address.
+Choose **Mixed practice** in the topic list to work through the whole bank in an order that mixes body systems, pharmacology, pathophysiology and question formats. The topic and subject appear after you submit an answer. Use **Format → Extended cases** in the regular bank to study the longer shared vignettes. Choose **Format → Short questions** for the concise therapeutic-use and contraindication set. **Theme** offers System, Light and Dark. Answers and flags are stored in your browser for that address.
 
 Use **Progress file** to download or import your answers and flags. The app accepts progress files from this app and the standalone quiz. Import fills unanswered items and combines flags with the current practice.
 
-The [guide coverage audit](COVERAGE.md) lists the learning objectives checked against both guides and gives representative question IDs.
+The [guide coverage audit](COVERAGE.md) lists the learning objectives checked against both guides and gives representative question IDs. The [question-bank log](QUESTION_BANK_LOG.md) records the additions and class coverage.
 
 ## Organize chapters
 
@@ -62,7 +62,7 @@ List five distinct choices in A–E order. Optional fields are `context` for a c
 - **data/mixed-practice.json** holds the curated question order. New questions from the panel follow the curated order.
 - **data/question-edits.json** stores additions and overrides made from the panel. Keep this file when backing up the bank.
 
-Append an object to the appropriate chapter file. Use a unique id. Set type to c for a clinical vignette, m for a mechanism item, or the ID of a shared case. The context field contains the single-question vignette or any information added for that part of a shared case. It can be an empty string when the prompt is self-contained.
+Append an object to the appropriate chapter file. Use a unique id. Set type to c for a clinical vignette, m for a mechanism item, s for a short therapeutic-use or precaution question, or the ID of a shared case. The context field contains the single-question vignette or any information added for that part of a shared case. It can be an empty string when the prompt is self-contained.
 
 ~~~json
 {

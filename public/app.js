@@ -106,7 +106,7 @@ function startQuiz(data) {
     return {
       topic: validTopic ? saved.topic : defaults.topic,
       mode: validModes.has(saved.mode) ? saved.mode : defaults.mode,
-      format: saved.format === "extended" ? "extended" : defaults.format,
+      format: ["extended", "short"].includes(saved.format) ? saved.format : defaults.format,
       order: saved.order === "mixed" ? saved.order : defaults.order,
       question: questionById.has(saved.question) ? saved.question : defaults.question,
       responses,
@@ -229,7 +229,7 @@ function startQuiz(data) {
     if (state.topic === practiceTopic) return practiceQuestions;
     const ordered = state.order === "mixed" ? mixedQuestions : questions;
     return ordered.filter(question => (state.topic === "all" || question.topic === state.topic)
-      && (state.format === "all" || question.extended));
+      && (state.format === "all" || (state.format === "short" ? question.type === "s" : question.extended)));
   }
 
   function refreshView() {
@@ -250,8 +250,10 @@ function startQuiz(data) {
     const count = chapter?.count ?? questions.length;
     ui["topic-title"].textContent = isPractice ? "Mixed practice" : chapter?.label ?? "All questions";
     const extended = !isPractice && state.format === "extended";
-    const total = isPractice ? practiceQuestions.length : extended ? scopedQuestions().length : count;
-    const label = (extended ? " extended-case question" : " question") + (total === 1 ? "" : "s");
+    const filteredFormat = !isPractice && state.format !== "all";
+    const total = isPractice ? practiceQuestions.length : filteredFormat ? scopedQuestions().length : count;
+    const label = (extended ? " extended-case question" : state.format === "short" && !isPractice
+      ? " short question" : " question") + (total === 1 ? "" : "s");
     ui["topic-count"].textContent = state.mode === "all"
       ? total + label
       : visible.length + " of " + total + " in this view";
@@ -298,7 +300,7 @@ function startQuiz(data) {
     ui["question-number"].textContent = "Question " + (questionIndex + 1) + " of " + visible.length;
     const kind = shared
       ? (question.extended ? "Extended case" : "Shared case") + " · Part " + question.casePart + " of " + question.caseSize
-      : question.type === "m" ? "Mechanism" : "Clinical vignette";
+      : { m: "Mechanism", s: "Short question" }[question.type] ?? "Clinical vignette";
     ui["question-type"].textContent = chapter.label + " · " + kind;
     ui["question-type"].hidden = state.topic === practiceTopic;
     ui.flag.setAttribute("aria-pressed", String(flagged));
@@ -386,8 +388,8 @@ function startQuiz(data) {
     if (emptyChapter) {
       message[0] = "This chapter has no questions yet";
       message[1] = "Add a question here or import a JSON file using the chapter code.";
-    } else if (state.topic !== practiceTopic && state.mode === "all" && state.format === "extended") {
-      message[0] = "No extended cases in this topic";
+    } else if (state.topic !== practiceTopic && state.mode === "all" && state.format !== "all") {
+      message[0] = state.format === "short" ? "No short questions in this topic" : "No extended cases in this topic";
       message[1] = "Choose another topic or show all formats.";
     }
     ui["clear-filter"].hidden = emptyChapter;
@@ -673,7 +675,9 @@ function startQuiz(data) {
 
   function updateExtendedCount() {
     const count = questions.filter(question => question.extended).length;
-    ui.format.options[1].textContent = "Extended cases (" + count + ")";
+    ui.format.querySelector('[value="extended"]').textContent = "Extended cases (" + count + ")";
+    const shortCount = questions.filter(question => question.type === "s").length;
+    ui.format.querySelector('[value="short"]').textContent = "Short questions (" + shortCount + ")";
   }
 
   const currentTopic = () => chapterById.has(state.topic) ? state.topic : visible[questionIndex]?.topic;

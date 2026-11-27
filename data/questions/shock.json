@@ -257,5 +257,77 @@
     "why": "Restoring arterial pressure does not establish recovery of regional flow or oxygen delivery. The patient can still have a low-output component, venous congestion or persistent microvascular disturbance. Trends help determine whether support is achieving tissue-level goals.",
     "zh": "MAP 达标仍须评估组织低灌注，结合前向流量、毛细血管再充盈、尿量、乳酸与所需升压药。",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which vasopressor is generally first-line for septic shock requiring pressure support?",
+    "options": {
+      "A": "Isoproterenol as the default first pressor",
+      "B": "Oral midodrine as sole initial treatment",
+      "C": "Dobutamine as an automatic replacement for every pressor",
+      "D": "Routine low-dose dopamine for renal protection",
+      "E": "Norepinephrine"
+    },
+    "answer": "E",
+    "why": "Norepinephrine predominantly restores vascular tone. Dose and additional therapy are guided by pressure, flow and organ-perfusion reassessment.",
+    "zh": "去甲肾上腺素通常为脓毒性休克首选升压药。",
+    "subject": "pharmacology",
+    "ref": "ssc"
+  },
+  {
+    "id": "shock-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent can add nonadrenergic vasoconstriction when norepinephrine alone is insufficient?",
+    "options": {
+      "A": "Vasopressin",
+      "B": "Hydralazine",
+      "C": "Milrinone",
+      "D": "Amlodipine",
+      "E": "Nitroprusside"
+    },
+    "answer": "A",
+    "why": "Vasopressin acts through vascular V₁ signaling and can complement adrenergic pressor support. Ischemia and perfusion still require monitoring.",
+    "zh": "加压素经 V₁ 补充非肾上腺素能缩血管作用。",
+    "subject": "pharmacology",
+    "ref": "ssc"
+  },
+  {
+    "id": "shock-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug may be added for persistent hypoperfusion with cardiac dysfunction despite adequate volume and pressure?",
+    "options": {
+      "A": "Verapamil",
+      "B": "Propranolol",
+      "C": "Ivabradine",
+      "D": "Dobutamine",
+      "E": "Diltiazem"
+    },
+    "answer": "D",
+    "why": "Inotropic support can address inadequate forward flow when vascular pressure is already supported. Selection should follow cardiac and perfusion assessment.",
+    "zh": "容量与压力适当后仍因心功能差而低灌注，可考虑多巴酚丁胺。",
+    "subject": "pharmacology",
+    "ref": "ssc"
+  },
+  {
+    "id": "shock-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which resuscitation approach is inappropriate in a patient with pulmonary edema and no fluid responsiveness?",
+    "options": {
+      "A": "Reassessing perfusion and cardiac function",
+      "B": "Reviewing vasoactive needs",
+      "C": "Treating the cause of shock",
+      "D": "Repeated large fluid boluses solely because urine output is low",
+      "E": "Tracking congestion and organ function"
+    },
+    "answer": "D",
+    "why": "Low urine output has several causes. Further fluid without response can worsen edema and gas exchange, so treatment should target the measured circulatory defect.",
+    "zh": "少尿不等于一律补液，无反应且肺水肿时反复大剂量补液可害。",
+    "subject": "pharmacology",
+    "ref": "ssc"
   }
 ]

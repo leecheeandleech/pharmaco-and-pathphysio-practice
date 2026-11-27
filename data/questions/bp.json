@@ -425,5 +425,381 @@
     "why": "Trimethoprim can act like amiloride at ENaC. Less lumen-negative potential reduces distal potassium secretion, compounding the ARB and mineralocorticoid blockade. The patient’s previous potassium wasting reflected a different transport state.",
     "zh": "甲氧苄啶阻断 ENaC，管腔负电位减弱，叠加 ARB 和 MR 拮抗后排钾减少。既往低钾不代表此时仍可代偿。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antihypertensive class also reduces albuminuria through efferent arteriolar dilation?",
+    "options": {
+      "A": "Central α₂ agonists such as clonidine",
+      "B": "α₁ blockers such as prazosin",
+      "C": "Dihydropyridines such as amlodipine",
+      "D": "ACE inhibitors such as enalapril",
+      "E": "Direct arteriolar dilators such as hydralazine"
+    },
+    "answer": "D",
+    "why": "ACE inhibition lowers angiotensin II, reducing efferent arteriolar resistance and intraglomerular pressure. This can reduce proteinuria in eligible patients. Kidney function and potassium require follow-up.",
+    "zh": "ACEI 扩张出球小动脉、降低球内压并减轻蛋白尿，需复查肌酐和钾。",
+    "subject": "pharmacology",
+    "ref": "ckd"
+  },
+  {
+    "id": "bp-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history contraindicates restarting an ACE inhibitor?",
+    "options": {
+      "A": "Uncomplicated stable angina",
+      "B": "Albuminuric diabetic kidney disease",
+      "C": "Previous myocardial infarction with reduced EF",
+      "D": "Controlled essential hypertension",
+      "E": "Previous ACE inhibitor-associated angioedema"
+    },
+    "answer": "E",
+    "why": "ACE inhibitors reduce bradykinin breakdown. Previous ACE inhibitor-associated angioedema predicts a potentially serious recurrence and is a contraindication to re-exposure.",
+    "zh": "ACEI 相关血管性水肿史是再次使用的禁忌。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent is a reasonable alternative when enalapril causes persistent dry cough?",
+    "options": {
+      "A": "Captopril",
+      "B": "Losartan",
+      "C": "Ramipril",
+      "D": "Perindopril",
+      "E": "Lisinopril"
+    },
+    "answer": "B",
+    "why": "Losartan blocks AT₁ receptors without inhibiting bradykinin degradation. The other options are ACE inhibitors and can reproduce the class-related cough.",
+    "zh": "ARB 不抑制缓激肽降解，可替代因干咳不能耐受的 ACEI。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antihypertensive should be discontinued when pregnancy is recognized?",
+    "options": {
+      "A": "Labetalol",
+      "B": "Valsartan",
+      "C": "Methyldopa",
+      "D": "Hydralazine",
+      "E": "Extended-release nifedipine"
+    },
+    "answer": "B",
+    "why": "ARBs and ACE inhibitors can impair fetal renal development and urine production. Valsartan should be replaced with a pregnancy-appropriate regimen.",
+    "zh": "ACEI 和 ARB 可损伤胎儿肾功能，妊娠时应停用并调整方案。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Aliskiren plus which treatment is contraindicated in a patient with diabetes?",
+    "options": {
+      "A": "An ACE inhibitor or ARB",
+      "B": "A topical ocular carbonic anhydrase inhibitor",
+      "C": "A dihydropyridine calcium channel blocker",
+      "D": "A selective α₁ blocker",
+      "E": "A thiazide-like diuretic"
+    },
+    "answer": "A",
+    "why": "Combining aliskiren with an ACE inhibitor or ARB in diabetes increases renal impairment, hyperkalemia and hypotension. Blocking several points of the same pathway adds toxicity.",
+    "zh": "糖尿病患者禁忌阿利吉仑与 ACEI 或 ARB 联用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug treats hypertension without directly slowing AV nodal conduction?",
+    "options": {
+      "A": "Metoprolol",
+      "B": "Digoxin",
+      "C": "Verapamil",
+      "D": "Amlodipine",
+      "E": "Diltiazem"
+    },
+    "answer": "D",
+    "why": "Amlodipine acts predominantly on arterial smooth muscle. It lowers resistance while the other listed drugs can slow AV nodal conduction.",
+    "zh": "氨氯地平主要扩张小动脉，适合需要避免额外房室结抑制的降压场景。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which finding argues against verapamil for hypertension?",
+    "options": {
+      "A": "ACE inhibitor-related dry cough",
+      "B": "Previous thiazide-related hyperuricemia",
+      "C": "Normal sinus rhythm at 80/min",
+      "D": "Second-degree AV block without a pacemaker",
+      "E": "Mild isolated systolic hypertension"
+    },
+    "answer": "D",
+    "why": "Verapamil suppresses calcium-dependent AV nodal conduction and can worsen existing block. Diltiazem has a similar clinically important nodal effect.",
+    "zh": "维拉帕米和地尔硫䓬可加重房室传导阻滞。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is a direct arteriolar dilator used in selected severe-hypertension settings?",
+    "options": {
+      "A": "Isosorbide mononitrate",
+      "B": "Hydralazine",
+      "C": "Amiloride",
+      "D": "Guanfacine",
+      "E": "Ezetimibe"
+    },
+    "answer": "B",
+    "why": "Hydralazine lowers arteriolar resistance and afterload. Reflex tachycardia and sodium retention often influence its combination with other agents.",
+    "zh": "肼屈嗪直接扩张小动脉，可用于特定严重高血压，需考虑反射性心动过速及潴钠。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which oral drug is reserved for selected severe hypertension resistant to standard combinations?",
+    "options": {
+      "A": "Inclisiran",
+      "B": "Ivabradine",
+      "C": "Dorzolamide eye drops",
+      "D": "Minoxidil",
+      "E": "Transdermal nitroglycerin"
+    },
+    "answer": "D",
+    "why": "Minoxidil is a potent arteriolar KATP-channel opener used for refractory hypertension. A loop diuretic and an agent limiting reflex tachycardia are usually needed.",
+    "zh": "口服米诺地尔用于难治性高血压，通常需同时控制水钠潴留和心率。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pre-existing problem may diazoxide aggravate by suppressing insulin release?",
+    "options": {
+      "A": "Iron-deficiency anemia",
+      "B": "Recurrent hypoglycemia from excess insulin",
+      "C": "Sinus bradycardia",
+      "D": "Low intraocular pressure",
+      "E": "Hyperglycemia"
+    },
+    "answer": "E",
+    "why": "Diazoxide opens KATP channels, including those in pancreatic β cells, inhibiting insulin secretion. Its historical IV antihypertensive role must be distinguished from this metabolic effect.",
+    "zh": "二氮嗪抑制胰岛素释放，可加重高血糖。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Prolonged nitroprusside exposure is especially concerning in severe renal failure because of which toxicity?",
+    "options": {
+      "A": "Severe marrow suppression from folate antagonism",
+      "B": "Irreversible retinal deposition",
+      "C": "Direct urate crystal formation",
+      "D": "Thiocyanate accumulation",
+      "E": "Adrenal suppression"
+    },
+    "answer": "D",
+    "why": "Thiocyanate formed during nitroprusside metabolism is cleared by the kidneys. Renal failure increases accumulation, while cyanide toxicity is a separate exposure-related concern.",
+    "zh": "硝普钠的硫氰酸盐代谢物经肾清除，肾衰时可蓄积。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which instruction is essential when ending regular clonidine treatment?",
+    "options": {
+      "A": "Taper it to reduce rebound hypertension",
+      "B": "Continue only when a headache occurs",
+      "C": "Combine withdrawal with a stimulant",
+      "D": "Double the dose for one day, then stop",
+      "E": "Stop abruptly once blood pressure is normal"
+    },
+    "answer": "A",
+    "why": "Abrupt loss of central sympatholysis can produce a catecholamine surge, tachycardia and severe rebound hypertension. Withdrawal should be planned and gradual.",
+    "zh": "可乐定骤停可引起交感反跳和严重高血压，应逐渐减量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which centrally acting drug is a classic option for chronic hypertension during pregnancy?",
+    "options": {
+      "A": "Methyldopa",
+      "B": "Sodium nitroprusside",
+      "C": "Captopril",
+      "D": "Losartan",
+      "E": "Aliskiren"
+    },
+    "answer": "A",
+    "why": "Methyldopa lowers sympathetic outflow through its active false-transmitter metabolite. It is a pregnancy-compatible option, with liver injury and immune hemolysis among the monitoring concerns.",
+    "zh": "甲基多巴是妊娠高血压的经典可选药，需关注肝损伤和免疫性溶血。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Guanfacine, guanabenz, rilmenidine and moxonidine are grouped by which therapeutic role in the guide?",
+    "options": {
+      "A": "Reducing sympathetic outflow to lower blood pressure",
+      "B": "Increasing sodium excretion by blocking NKCC2",
+      "C": "Treating ventricular fibrillation during cardiac arrest",
+      "D": "Converting atrial flutter by prolonging QT",
+      "E": "Rapidly reversing acute bronchospasm"
+    },
+    "answer": "A",
+    "why": "These central agents reduce sympathetic activity through α₂- or imidazoline-preferring actions. Their availability and exact clinical use vary by agent.",
+    "zh": "这些中枢降压药通过 α₂ 或咪唑啉相关靶点减少交感输出。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Why are trimethaphan, mecamylamine and hexamethonium poor choices for routine long-term hypertension treatment?",
+    "options": {
+      "A": "Widespread autonomic blockade produces disabling adverse effects",
+      "B": "They invariably cause severe hypoglycemia",
+      "C": "They selectively destroy aldosterone-producing cells",
+      "D": "They exclusively stimulate cardiac β₁ receptors",
+      "E": "They cannot lower vascular resistance"
+    },
+    "answer": "A",
+    "why": "Ganglion blockade interrupts both sympathetic and parasympathetic transmission. Orthostatic hypotension, constipation, urinary retention and visual effects limit routine use.",
+    "zh": "神经节阻断药同时影响交感与副交感，直立性低压、便秘、尿潴留等限制长期常规使用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history makes reserpine a particularly poor antihypertensive choice?",
+    "options": {
+      "A": "Isolated hypertriglyceridemia",
+      "B": "Hypercalciuric kidney stones",
+      "C": "Severe depressive illness",
+      "D": "Stable allergic rhinitis",
+      "E": "ACE inhibitor-related dry cough"
+    },
+    "answer": "C",
+    "why": "Reserpine depletes central as well as peripheral monoamines. Its association with sedation and depressive symptoms limits use in susceptible patients.",
+    "zh": "利血平耗竭中枢单胺，严重抑郁病史者应避免。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "In the guide, guanethidine represents which older strategy for lowering blood pressure?",
+    "options": {
+      "A": "Selective blockade of angiotensin II formation",
+      "B": "Selective stimulation of vascular β₂ receptors",
+      "C": "Inhibition of cardiac funny current",
+      "D": "Inhibition of norepinephrine release from adrenergic terminals",
+      "E": "Direct inhibition of collecting-duct ENaC"
+    },
+    "answer": "D",
+    "why": "Guanethidine enters adrenergic neurons through NET and inhibits norepinephrine release. It is an older postganglionic sympatholytic, with marked orthostatic effects.",
+    "zh": "胍乙啶是旧式节后交感末梢抑制药，直立性低血压突出。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which class can improve both hypertension and bladder-outlet symptoms from benign prostatic enlargement?",
+    "options": {
+      "A": "Nonselective β blockers such as propranolol",
+      "B": "Nitrates such as isosorbide mononitrate",
+      "C": "Direct renin inhibitors such as aliskiren",
+      "D": "α₁ blockers such as doxazosin",
+      "E": "Vasopressin antagonists such as tolvaptan"
+    },
+    "answer": "D",
+    "why": "α₁ blockade relaxes vascular smooth muscle and the prostate and bladder neck. First-dose syncope and orthostatic symptoms influence dosing and selection.",
+    "zh": "α₁ 阻断可同时降压及缓解前列腺增生排尿症状，注意首次剂量晕厥。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antihypertensive is a poor choice in a patient with active bronchospasm?",
+    "options": {
+      "A": "Doxazosin",
+      "B": "Propranolol",
+      "C": "Losartan",
+      "D": "Amlodipine",
+      "E": "Hydrochlorothiazide"
+    },
+    "answer": "B",
+    "why": "Propranolol blocks β₂-mediated bronchodilation as well as cardiac β₁ receptors. It can trigger bronchospasm and antagonize inhaled β₂ agonists.",
+    "zh": "普萘洛尔阻断 β₂，可诱发或加重支气管痉挛。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s20",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combined α₁/β blocker can be given intravenously for selected hypertensive emergencies?",
+    "options": {
+      "A": "Labetalol",
+      "B": "Betaxolol eye drops",
+      "C": "Pindolol tablets",
+      "D": "Carvedilol extended-release capsules",
+      "E": "Reserpine tablets"
+    },
+    "answer": "A",
+    "why": "Labetalol reduces vascular resistance while limiting reflex tachycardia and has a titratable IV formulation. Bronchospasm, bradycardia and conduction disease remain relevant constraints.",
+    "zh": "拉贝洛尔静脉制剂可用于特定高血压急症，需考虑气道和传导风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-s21",
+    "type": "s",
+    "context": "",
+    "prompt": "Which calcium channel blocker is used enterally to improve neurologic outcomes after aneurysmal subarachnoid hemorrhage?",
+    "options": {
+      "A": "Isradipine",
+      "B": "Nimodipine",
+      "C": "Bepridil",
+      "D": "Diltiazem",
+      "E": "Verapamil"
+    },
+    "answer": "B",
+    "why": "Nimodipine has a specific role after aneurysmal SAH. The oral product is administered enterally and must not be injected intravenously.",
+    "zh": "尼莫地平口服制剂用于动脉瘤性蛛网膜下腔出血后的结局改善，严禁静脉注射口服制剂。",
+    "subject": "pharmacology",
+    "ref": "nimodipine-label"
+  },
+  {
+    "id": "bp-s22",
+    "type": "s",
+    "context": "",
+    "prompt": "Which DHP has a titratable IV formulation used for selected severe hypertension?",
+    "options": {
+      "A": "Nicardipine",
+      "B": "Amlodipine tablets",
+      "C": "Felodipine extended-release tablets",
+      "D": "Isradipine capsules",
+      "E": "Nimodipine oral solution"
+    },
+    "answer": "A",
+    "why": "IV nicardipine permits controlled arteriolar vasodilation under monitoring. Other DHP examples share vascular calcium blockade but have different formulations and indications.",
+    "zh": "尼卡地平静脉制剂可滴定控制特定严重高血压。",
+    "subject": "pharmacology"
   }
 ]

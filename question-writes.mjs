@@ -63,7 +63,7 @@ function toRecord(input, bank, label, previous) {
   return {
     id: previous?.id ?? (id || 'user-' + randomUUID()),
     topic,
-    type: caseQuestion ? previous.type : context ? 'c' : 'm',
+    type: caseQuestion || previous?.type === 's' ? previous.type : context ? 'c' : 'm',
     context,
     prompt,
     options: Object.fromEntries(choices.map((choice, index) => [letters[index], choice])),

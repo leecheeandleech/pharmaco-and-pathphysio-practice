@@ -556,5 +556,444 @@
     "zh": "IL-4 与 IL-13 共享 IL-4Rα，度普利尤单抗可同时阻断这两条信号，适用于符合条件的哮喘及特应性皮炎。",
     "ref": "gina",
     "subject": "pharmacology"
+  },
+  {
+    "id": "as-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Inhaled salbutamol or terbutaline is used for which immediate objective?",
+    "options": {
+      "A": "Rapid relief of bronchoconstriction",
+      "B": "Long-term depletion of B cells",
+      "C": "Replacement of all anti-inflammatory asthma treatment",
+      "D": "Eradication of airway bacteria",
+      "E": "Dissolution of pulmonary emboli"
+    },
+    "answer": "A",
+    "why": "Short-acting β₂ agonists rapidly relax airway smooth muscle. They relieve bronchospasm, while inflammatory control requires appropriate ICS-containing treatment.",
+    "zh": "沙丁胺醇或特布他林吸入可快速舒张气道。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which asthma regimen should be avoided?",
+    "options": {
+      "A": "Short-course systemic steroid for an indicated exacerbation",
+      "B": "Tiotropium added to appropriate controller treatment",
+      "C": "An ICS-containing maintenance regimen",
+      "D": "Salmeterol without an inhaled corticosteroid",
+      "E": "Budesonide–formoterol in an appropriate regimen"
+    },
+    "answer": "D",
+    "why": "LABA monotherapy leaves airway inflammation untreated and is unsafe in asthma. LABAs used for asthma should be paired with ICS.",
+    "zh": "哮喘禁用 LABA 单药，应联合 ICS。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which LABA has sufficiently rapid onset to serve in appropriate ICS-containing reliever regimens?",
+    "options": {
+      "A": "Salmeterol",
+      "B": "Indacaterol as asthma monotherapy",
+      "C": "Tiotropium",
+      "D": "Formoterol",
+      "E": "Oral sustained-release theophylline"
+    },
+    "answer": "D",
+    "why": "Formoterol has rapid onset despite long duration. Only appropriate ICS–formoterol products and regimens fit anti-inflammatory reliever use.",
+    "zh": "福莫特罗起效快，合适 ICS 复方可按方案用于缓解。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Indacaterol is principally a maintenance bronchodilator for which disease?",
+    "options": {
+      "A": "COPD",
+      "B": "Hepatopulmonary syndrome",
+      "C": "Bacterial pneumonia without obstruction",
+      "D": "Acute pulmonary embolism",
+      "E": "An acute asthma attack as oral rescue therapy"
+    },
+    "answer": "A",
+    "why": "Indacaterol is a long-acting β₂ agonist used in COPD maintenance. Long duration does not make it an appropriate rescue treatment for a sudden severe attack.",
+    "zh": "茚达特罗主要用于 COPD 维持扩支气管。",
+    "subject": "pharmacology",
+    "ref": "gold"
+  },
+  {
+    "id": "as-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antimuscarinic is commonly added to rapid bronchodilator treatment in a severe asthma attack?",
+    "options": {
+      "A": "Scopolamine patch",
+      "B": "Oral atropine as routine maintenance",
+      "C": "Ipratropium",
+      "D": "Oxybutynin",
+      "E": "Tiotropium as the only acute rescue drug"
+    },
+    "answer": "C",
+    "why": "Ipratropium is a short-acting inhaled muscarinic antagonist. Added to a SABA, it provides complementary bronchodilation during severe attacks.",
+    "zh": "异丙托溴铵为 SAMA，可加用于重度哮喘发作。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Tiotropium is best matched to which role?",
+    "options": {
+      "A": "Rapid reversal of tension pneumothorax",
+      "B": "Immediate replacement for all rescue therapy",
+      "C": "Long-acting maintenance bronchodilation in COPD or selected asthma add-on treatment",
+      "D": "First-line treatment of acute bacterial infection",
+      "E": "Direct suppression of IgE production within minutes"
+    },
+    "answer": "C",
+    "why": "Tiotropium is a LAMA with sustained muscarinic blockade. It supports maintenance, with asthma use as an add-on to appropriate anti-inflammatory therapy.",
+    "zh": "噻托溴铵为 LAMA，用于维持扩支气管或哮喘加用。",
+    "subject": "pharmacology",
+    "ref": "gold"
+  },
+  {
+    "id": "as-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which problem warrants care with ipratropium or tiotropium aerosol?",
+    "options": {
+      "A": "Previous vitamin D deficiency",
+      "B": "Low LDL cholesterol",
+      "C": "Urinary retention and ocular exposure in susceptible glaucoma",
+      "D": "Mild iron deficiency",
+      "E": "Hypercalciuria alone"
+    },
+    "answer": "C",
+    "why": "Antimuscarinic effects can impair bladder emptying. Aerosol entering the eye can trigger ocular complications in susceptible patients.",
+    "zh": "抗毒蕈碱吸入药需注意尿潴留及眼部喷入风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Why is IV aminophylline not routinely recommended for acute asthma exacerbations?",
+    "options": {
+      "A": "It has no systemic absorption after IV use",
+      "B": "Its therapeutic window is exceptionally wide",
+      "C": "It cannot cause any cardiac effect",
+      "D": "It immediately sterilizes the airway",
+      "E": "Limited additional benefit with substantial toxicity risk"
+    },
+    "answer": "E",
+    "why": "Theophylline has a narrow therapeutic window and important interactions. Aminophylline can add arrhythmia and seizure risk without sufficient routine benefit in acute asthma.",
+    "zh": "氨茶碱治疗窗窄，急性哮喘常规静脉加用获益有限、风险明显。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which change can raise theophylline exposure at an unchanged dose?",
+    "options": {
+      "A": "A substantial increase in metabolic clearance",
+      "B": "A sustained increase in enzyme induction",
+      "C": "Reduced oral adherence",
+      "D": "Beginning consistent cigarette smoking",
+      "E": "Stopping cigarette smoking"
+    },
+    "answer": "E",
+    "why": "Smoking induces theophylline metabolism. Cessation removes induction, so the previous dose can become excessive and needs reassessment.",
+    "zh": "戒烟后茶碱代谢诱导减弱，原剂量可能中毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Budesonide, fluticasone and beclometasone are used chiefly for which asthma goal?",
+    "options": {
+      "A": "Immediate paralysis of airway smooth muscle",
+      "B": "Eradicating viral infection",
+      "C": "Suppressing airway inflammation and reducing exacerbation risk",
+      "D": "Providing isolated long-term treatment of every COPD phenotype",
+      "E": "Replacing epinephrine in anaphylactic shock"
+    },
+    "answer": "C",
+    "why": "ICS provides anti-inflammatory control. The onset differs from a direct bronchodilator, and inhaler technique affects delivered treatment.",
+    "zh": "ICS 主要控制气道炎症并减少急性加重。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which instruction reduces oropharyngeal toxicity from an inhaled corticosteroid?",
+    "options": {
+      "A": "Rinse and spit after use, and check inhaler technique",
+      "B": "Stop all inhaled anti-inflammatory treatment permanently",
+      "C": "Use an unsuitable spacer with every dry-powder device",
+      "D": "Always swallow retained drug after inhalation",
+      "E": "Double the dose whenever hoarseness occurs"
+    },
+    "answer": "A",
+    "why": "Rinsing reduces oropharyngeal steroid residue and candidiasis risk. A spacer helps with suitable metered-dose devices but is not used with dry-powder inhalers.",
+    "zh": "吸入后漱口并吐出，适配 MDI 可用储雾罐。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "When can IV methylprednisolone or hydrocortisone be preferable to oral prednisone or prednisolone?",
+    "options": {
+      "A": "For routine indefinite treatment of mild controlled asthma",
+      "B": "When oral administration or absorption is unreliable during a severe exacerbation",
+      "C": "When immediate smooth-muscle relaxation is the only goal",
+      "D": "Whenever IV delivery is assumed to eliminate systemic toxicity",
+      "E": "When bacterial infection should be treated without an antibiotic"
+    },
+    "answer": "B",
+    "why": "Systemic steroids suppress exacerbation-related inflammation. Oral therapy is effective when feasible, while IV delivery addresses an unreliable oral route.",
+    "zh": "系统激素用于发作抗炎，不能可靠口服时可选静脉途径。",
+    "subject": "pharmacology",
+    "ref": "gina"
+  },
+  {
+    "id": "as-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which adverse-effect category should be discussed when prescribing montelukast?",
+    "options": {
+      "A": "Universal retinal detachment",
+      "B": "Predictable permanent deafness",
+      "C": "Inevitable kidney stones",
+      "D": "Serious neuropsychiatric effects",
+      "E": "Dose-independent hemolysis in every patient"
+    },
+    "answer": "D",
+    "why": "Montelukast carries an FDA boxed warning for serious mental health effects. The treatment decision weighs this risk against the indication and alternatives.",
+    "zh": "孟鲁司特有严重神经精神反应黑框警告。",
+    "subject": "pharmacology",
+    "ref": "montelukast"
+  },
+  {
+    "id": "as-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pre-existing problem makes zafirlukast or zileuton less suitable?",
+    "options": {
+      "A": "Normal appetite and weight",
+      "B": "No interacting medication",
+      "C": "Active hepatic disease",
+      "D": "Normal liver function",
+      "E": "Stable allergic asthma"
+    },
+    "answer": "C",
+    "why": "Both agents require attention to hepatotoxicity and interactions. They are maintenance options rather than drugs for rapid reversal of a severe attack.",
+    "zh": "扎鲁司特及齐留通需重视肝毒性，活动性肝病时不适合。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Cromolyn and ketotifen fit which therapeutic role in the guide?",
+    "options": {
+      "A": "Preventive treatment with mast-cell-related effects",
+      "B": "Eradication of atypical airway bacteria",
+      "C": "Immediate reversal of severe bronchospasm",
+      "D": "Routine first-line reversal of anaphylactic shock",
+      "E": "Rapid treatment of tension pneumothorax"
+    },
+    "answer": "A",
+    "why": "These agents are preventive. Cromolyn limits mast-cell mediator release, while ketotifen also has antihistamine effects and may cause sedation.",
+    "zh": "色甘酸和酮替芬偏预防，不能快速解除重度发作。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which severe-asthma phenotype best fits omalizumab selection after optimized inhaled treatment?",
+    "options": {
+      "A": "Acute bacterial bronchitis requiring immediate antibiotics",
+      "B": "Eligible allergic asthma with an IgE-mediated pattern",
+      "C": "Any isolated cough regardless of diagnosis",
+      "D": "A tension pneumothorax",
+      "E": "Pure fixed obstruction without an eligible allergic indication"
+    },
+    "answer": "B",
+    "why": "Omalizumab binds free IgE and is selected for an appropriate allergic phenotype. Eligibility and anaphylaxis precautions require review.",
+    "zh": "奥马珠单抗用于符合条件的过敏性哮喘。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Mepolizumab and reslizumab are add-on therapies for which broad severe-asthma pattern?",
+    "options": {
+      "A": "Untreated bacterial sepsis",
+      "B": "Pure cardiogenic pulmonary edema",
+      "C": "Eosinophilic asthma",
+      "D": "Aspiration of a foreign body",
+      "E": "Isolated exercise-related syncope"
+    },
+    "answer": "C",
+    "why": "Both target IL-5-related eosinophilic biology. Mepolizumab is generally subcutaneous and reslizumab is IV, with indication-specific eligibility.",
+    "zh": "美泊利珠单抗和瑞利珠单抗针对 IL-5 通路，用于嗜酸性粒细胞表型。",
+    "subject": "pharmacology",
+    "ref": "reslizumab"
+  },
+  {
+    "id": "as-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which add-on asthma drug targets the IL-5 receptor and promotes eosinophil depletion?",
+    "options": {
+      "A": "Dupilumab",
+      "B": "Benralizumab",
+      "C": "Omalizumab",
+      "D": "Tezepelumab",
+      "E": "Cromolyn"
+    },
+    "answer": "B",
+    "why": "Benralizumab binds IL-5Rα and can deplete eosinophils. This supports use in eligible severe eosinophilic asthma.",
+    "zh": "贝那利珠单抗靶向 IL-5Rα 并清除嗜酸性粒细胞。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "Which asthma biologic blocks shared IL-4 and IL-13 signaling?",
+    "options": {
+      "A": "Mepolizumab",
+      "B": "Omalizumab",
+      "C": "Dupilumab",
+      "D": "Rituximab",
+      "E": "Reslizumab"
+    },
+    "answer": "C",
+    "why": "Dupilumab targets IL-4Rα. Type 2 inflammatory features and the approved indication guide its use as an add-on.",
+    "zh": "度普利尤单抗阻断 IL-4Rα，抑制 IL-4 和 IL-13 共同信号。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s20",
+    "type": "s",
+    "context": "",
+    "prompt": "Which severe-asthma add-on targets the epithelial alarmin TSLP?",
+    "options": {
+      "A": "Infliximab",
+      "B": "Benralizumab",
+      "C": "Tezepelumab",
+      "D": "Tocilizumab",
+      "E": "Omalizumab"
+    },
+    "answer": "C",
+    "why": "Tezepelumab acts upstream at TSLP. It is a maintenance biologic for eligible severe asthma, with patient selection based on its indication.",
+    "zh": "特泽利尤单抗靶向 TSLP，用于符合条件的重度哮喘维持治疗。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s21",
+    "type": "s",
+    "context": "",
+    "prompt": "Which patient best fits oral roflumilast as an add-on?",
+    "options": {
+      "A": "Simple viral rhinitis",
+      "B": "Severe COPD with chronic bronchitis and recurrent exacerbations",
+      "C": "An asymptomatic person with normal spirometry",
+      "D": "Mild intermittent asthma without controller assessment",
+      "E": "An isolated acute wheeze needing immediate rescue"
+    },
+    "answer": "B",
+    "why": "Roflumilast is a PDE4 inhibitor used to reduce exacerbations in a selected chronic-bronchitis COPD phenotype. It is not a direct rescue bronchodilator.",
+    "zh": "罗氟司特用于特定重度慢支表型 COPD 减少加重。",
+    "subject": "pharmacology",
+    "ref": "roflumilast-label"
+  },
+  {
+    "id": "as-s22",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates roflumilast?",
+    "options": {
+      "A": "Normal liver function",
+      "B": "Chronic bronchitis in an otherwise eligible patient",
+      "C": "Normal body weight",
+      "D": "Moderate to severe hepatic impairment",
+      "E": "A history of COPD exacerbations"
+    },
+    "answer": "D",
+    "why": "Roflumilast exposure is increased with hepatic impairment, and Child-Pugh B or C disease is a labeled contraindication. Weight loss and psychiatric symptoms also affect selection.",
+    "zh": "罗氟司特禁用于中重度肝功能损害。",
+    "subject": "pharmacology",
+    "ref": "roflumilast-label"
+  },
+  {
+    "id": "as-s23",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug treats asthma-like wheezing as part of anaphylaxis with hypotension?",
+    "options": {
+      "A": "A theophylline tablet alone",
+      "B": "Oral ketotifen alone",
+      "C": "IM epinephrine",
+      "D": "Oral ephedrine alone",
+      "E": "Inhaled cromolyn alone"
+    },
+    "answer": "C",
+    "why": "Epinephrine supplies α-mediated pressure support and β-mediated cardiac and airway effects in anaphylaxis. Isolated inhaled bronchodilation does not address systemic shock.",
+    "zh": "过敏反应伴低压和喘鸣首选肌注肾上腺素。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s24",
+    "type": "s",
+    "context": "",
+    "prompt": "Why are oral ephedrine and historical nonselective catecholamines poor routine choices for modern asthma control?",
+    "options": {
+      "A": "They lack all adrenergic receptor effects",
+      "B": "They provide complete long-term anti-inflammatory control",
+      "C": "Systemic cardiovascular and CNS effects limit their therapeutic selectivity",
+      "D": "They specifically eradicate allergic sensitization",
+      "E": "They are interchangeable with every ICS–formoterol product"
+    },
+    "answer": "C",
+    "why": "Ephedrine has mixed direct and indirect sympathomimetic actions. Isoproterenol and other nonselective agents carry important cardiovascular effects, supporting the preference for appropriate selective inhaled treatment.",
+    "zh": "麻黄碱及旧式非选择性拟交感药全身不良反应多，不适合常规现代控制。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-s25",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV adjunct may be considered in a severe asthma attack with inadequate response to initial inhaled treatment?",
+    "options": {
+      "A": "Oral ketotifen",
+      "B": "Propranolol",
+      "C": "Cromolyn as the sole immediate drug",
+      "D": "Salmeterol monotherapy",
+      "E": "Magnesium sulfate"
+    },
+    "answer": "E",
+    "why": "Magnesium can provide additional bronchodilation in selected severe exacerbations. It supplements rapid inhaled bronchodilators and systemic anti-inflammatory treatment.",
+    "zh": "硫酸镁可在特定重度发作初始治疗不足时辅助扩支气管。",
+    "subject": "pharmacology",
+    "ref": "gina"
   }
 ]

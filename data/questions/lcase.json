@@ -239,5 +239,58 @@
     "why": "ALT is released with hepatocyte injury and cannot quantify synthesis. Short-lived coagulation factors make INR responsive to acute synthesis changes, although anticoagulants and vitamin K status can confound it. Albumin shifts more slowly and has additional determinants.",
     "zh": "ALT 主要提示肝细胞损伤，凝血因子周转快使 INR 更适于追踪快速合成变化，还需考虑维生素 K 和抗凝影响。",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agents can reduce portal-pressure-related variceal bleeding risk in eligible patients?",
+    "options": {
+      "A": "Amlodipine or nifedipine alone",
+      "B": "Salbutamol or terbutaline",
+      "C": "Ivabradine or digoxin alone",
+      "D": "Propranolol or carvedilol",
+      "E": "Dobutamine or dopamine"
+    },
+    "answer": "D",
+    "why": "Nonselective β blockade lowers cardiac output and splanchnic inflow. Carvedilol also lowers some intrahepatic resistance through α₁ blockade.",
+    "zh": "非选择性 β 阻滞降低门脉入流，卡维地洛另有 α₁ 作用。",
+    "subject": "pharmacology",
+    "ref": "cirr"
+  },
+  {
+    "id": "lcase-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Octreotide is used acutely as an adjunct for which bleeding source?",
+    "options": {
+      "A": "A traumatic external laceration",
+      "B": "An isolated small hemorrhoid without portal hypertension",
+      "C": "An uncomplicated skin abrasion",
+      "D": "Suspected esophageal variceal hemorrhage",
+      "E": "An intracranial aneurysm as sole hemostatic therapy"
+    },
+    "answer": "D",
+    "why": "Octreotide reduces splanchnic inflow and supports early management of suspected variceal bleeding. Definitive endoscopic and broader supportive treatment are also required.",
+    "zh": "奥曲肽减少内脏入流，是疑静脉曲张出血的早期辅助治疗。",
+    "subject": "pharmacology",
+    "ref": "cirr"
+  },
+  {
+    "id": "lcase-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antiviral can treat confirmed clinically significant CMV gastrointestinal disease?",
+    "options": {
+      "A": "Rifaximin",
+      "B": "Allopurinol",
+      "C": "Metronidazole",
+      "D": "Tetracycline",
+      "E": "Ganciclovir"
+    },
+    "answer": "E",
+    "why": "Ganciclovir targets CMV replication. The guide's protein-losing-enteropathy case links improvement to CMV-directed treatment, with blood counts and renal function relevant to dosing and toxicity.",
+    "zh": "更昔洛韦可治疗相应 CMV 胃肠疾病，需关注骨髓及肾功能。",
+    "subject": "pharmacology"
   }
 ]

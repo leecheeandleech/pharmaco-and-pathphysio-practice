@@ -275,5 +275,111 @@
     "zh": "SGLT2 抑制剂使葡萄糖经尿流失，应激与禁食却可促进酮体生成。高间隙酸中毒加高酮血症支持相对正常血糖的 DKA。",
     "ref": "sglt-label",
     "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which nonsteroidal MR antagonist can reduce cardiorenal risk in eligible type 2 diabetes with CKD?",
+    "options": {
+      "A": "Triamterene",
+      "B": "Conivaptan",
+      "C": "Mannitol",
+      "D": "Acetazolamide",
+      "E": "Finerenone"
+    },
+    "answer": "E",
+    "why": "Finerenone has outcome evidence in eligible diabetic CKD. Kidney function, baseline potassium and interacting drugs determine suitability.",
+    "zh": "非奈利酮用于符合条件的糖尿病 CKD，需评估肾功能和钾。",
+    "subject": "pharmacology",
+    "ref": "finerenone-label"
+  },
+  {
+    "id": "ckd-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "According to the US label, finerenone should not be started when serum potassium is above which value?",
+    "options": {
+      "A": "4.0 mEq/L",
+      "B": "4.5 mEq/L",
+      "C": "3.5 mEq/L",
+      "D": "5.0 mEq/L",
+      "E": "3.0 mEq/L"
+    },
+    "answer": "D",
+    "why": "Baseline potassium above 5.0 mEq/L exceeds the labeled initiation threshold. MR blockade can further impair potassium excretion.",
+    "zh": "US 标签规定血钾超过 5.0 mEq/L 不应启动非奈利酮。",
+    "subject": "pharmacology",
+    "ref": "finerenone-label"
+  },
+  {
+    "id": "ckd-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which binder avoids adding calcium in a dialysis patient with hyperphosphatemia and hypercalcemia?",
+    "options": {
+      "A": "Calcium gluconate",
+      "B": "Sevelamer",
+      "C": "Calcitriol",
+      "D": "Calcium acetate",
+      "E": "Calcium carbonate"
+    },
+    "answer": "B",
+    "why": "Sevelamer binds phosphate in the gut without a calcium load. Calcium and phosphate trends influence binder choice.",
+    "zh": "司维拉姆结合肠内磷而不增加钙负荷。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pre-existing finding argues against starting cinacalcet?",
+    "options": {
+      "A": "Hypocalcemia",
+      "B": "Controlled phosphate intake",
+      "C": "Adequate monitoring availability",
+      "D": "High PTH in an otherwise eligible dialysis patient",
+      "E": "Normal calcium after evaluation"
+    },
+    "answer": "A",
+    "why": "Calcimimetics increase calcium-sensing receptor sensitivity and can lower serum calcium. Existing hypocalcemia should be corrected according to the label before initiation.",
+    "zh": "西那卡塞可降血钙，低钙时不应启动。",
+    "subject": "pharmacology",
+    "ref": "cinacalcet"
+  },
+  {
+    "id": "ckd-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Before escalating an ESA for CKD anemia, which reversible problem should be assessed?",
+    "options": {
+      "A": "Isolated urinary calcium excretion",
+      "B": "Only the ABO blood group",
+      "C": "Only gastric acid secretion",
+      "D": "Iron deficiency",
+      "E": "Only salivary amylase"
+    },
+    "answer": "D",
+    "why": "Iron deficiency and inflammation can reduce ESA response. Anemia treatment requires evaluation of iron status and other causes alongside reduced renal EPO.",
+    "zh": "肾性贫血需评估缺铁和炎症，不能一味增加 ESA。",
+    "subject": "pharmacology",
+    "ref": "anemia"
+  },
+  {
+    "id": "ckd-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Calcitriol can be used in selected CKD mineral-bone disease primarily for which purpose?",
+    "options": {
+      "A": "Binding dietary phosphate within the bowel",
+      "B": "Replacing dialysis for refractory pulmonary edema",
+      "C": "Suppressing appropriate secondary hyperparathyroidism",
+      "D": "Restoring all lost kidney endocrine functions",
+      "E": "Immediately removing circulating potassium"
+    },
+    "answer": "C",
+    "why": "Active vitamin D can suppress PTH but increases calcium and phosphate absorption. It is used selectively with biochemical monitoring rather than automatically in every CKD patient.",
+    "zh": "活性维生素 D 可抑 PTH，但升钙磷，需选择性使用并监测。",
+    "subject": "pharmacology"
   }
 ]

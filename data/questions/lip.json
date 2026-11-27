@@ -395,5 +395,230 @@
     "zh": "PCSK9 单抗阻止肝 LDL 受体被送往降解，增加受体再循环及 LDL 清除。",
     "ref": "lip",
     "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug pair can provide high-intensity LDL lowering at suitable doses?",
+    "options": {
+      "A": "Cholestyramine and colestipol",
+      "B": "Niacin and fenofibrate",
+      "C": "Gemfibrozil and bezafibrate",
+      "D": "Pravastatin and fluvastatin",
+      "E": "Atorvastatin and rosuvastatin"
+    },
+    "answer": "E",
+    "why": "Atorvastatin and rosuvastatin have regimens expected to reduce LDL-C by at least about 50%. Intensity is a dose-specific property.",
+    "zh": "阿托伐他汀和瑞舒伐他汀的适当剂量可实现高强度降 LDL。",
+    "subject": "pharmacology",
+    "ref": "lip"
+  },
+  {
+    "id": "lip-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which statin is especially unsuitable with a strong CYP3A4 inhibitor such as clarithromycin?",
+    "options": {
+      "A": "Pravastatin",
+      "B": "Fluvastatin",
+      "C": "Rosuvastatin",
+      "D": "Pitavastatin",
+      "E": "Simvastatin"
+    },
+    "answer": "E",
+    "why": "CYP3A4 inhibition raises simvastatin exposure and myopathy risk. Lovastatin has a similar interaction concern.",
+    "zh": "辛伐他汀和洛伐他汀受 CYP3A4 抑制影响，横纹肌溶解风险增加。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "What is the usual approach to statins during pregnancy under current FDA advice?",
+    "options": {
+      "A": "Treat every prior exposure as an indication for termination",
+      "B": "Discontinue in most pregnant patients, with individualized exceptions for very high risk",
+      "C": "Increase the dose because fetal cholesterol synthesis is irrelevant",
+      "D": "Assume pregnancy potential alone permanently prohibits statin use",
+      "E": "Continue universally without review"
+    },
+    "answer": "B",
+    "why": "FDA removed the blanket pregnancy contraindication while advising discontinuation for most pregnant patients. Exceptional very-high-risk circumstances need individualized assessment.",
+    "zh": "FDA 建议多数妊娠患者停用，极高风险者个体化评估。",
+    "subject": "pharmacology",
+    "ref": "statin-pregnancy"
+  },
+  {
+    "id": "lip-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which oral agent is commonly added when LDL-C remains above the treatment goal on a tolerated statin?",
+    "options": {
+      "A": "Colchicine",
+      "B": "Ivabradine",
+      "C": "Lactulose",
+      "D": "Guaifenesin",
+      "E": "Ezetimibe"
+    },
+    "answer": "E",
+    "why": "Ezetimibe reduces intestinal cholesterol absorption through NPC1L1. Its mechanism complements the reduction in synthesis produced by a statin.",
+    "zh": "依折麦布抑制 NPC1L1，与他汀抑制合成互补。",
+    "subject": "pharmacology",
+    "ref": "lip"
+  },
+  {
+    "id": "lip-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Cholestyramine, colestipol and colesevelam can serve which lipid-lowering role?",
+    "options": {
+      "A": "Rapidly treating ventricular arrhythmia",
+      "B": "Lowering LDL through intestinal bile acid binding",
+      "C": "Directly removing triglycerides from plasma by dialysis",
+      "D": "Blocking hepatic protein synthesis globally",
+      "E": "Producing immediate coronary thrombolysis"
+    },
+    "answer": "B",
+    "why": "These nonabsorbed resins increase fecal bile acid loss and hepatic LDL receptor activity. Constipation, interactions and triglyceride elevation influence selection.",
+    "zh": "胆汁酸树脂促进胆汁酸排出，可降低 LDL，但可能升 TG。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which lipid finding argues against a bile acid sequestrant?",
+    "options": {
+      "A": "Isolated elevation of LDL-C",
+      "B": "Normal serum HDL-C",
+      "C": "An LDL response to a statin",
+      "D": "Normal triglycerides",
+      "E": "Marked hypertriglyceridemia"
+    },
+    "answer": "E",
+    "why": "Bile acid sequestrants can increase hepatic VLDL production and serum triglycerides. A markedly elevated baseline TG is therefore a major selection limitation.",
+    "zh": "树脂可升高 TG，明显高甘油三酯时应避免。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which non-lipid condition can improve with cholestyramine?",
+    "options": {
+      "A": "Complete bowel obstruction",
+      "B": "Bile acid diarrhea",
+      "C": "Acute pancreatitis caused by gallstones",
+      "D": "Opioid-induced respiratory depression",
+      "E": "Acute gout flare"
+    },
+    "answer": "B",
+    "why": "Binding excess luminal bile acids can reduce their colonic secretory effect. Other medicines should be separated because the resin can reduce absorption.",
+    "zh": "考来烯胺结合肠内胆汁酸，可用于胆汁酸性腹泻。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition makes pharmacologic-dose niacin a poor choice?",
+    "options": {
+      "A": "Normal fasting glucose",
+      "B": "Normal serum urate",
+      "C": "Active liver disease",
+      "D": "Isolated low HDL-C without liver disease",
+      "E": "Normal liver enzymes"
+    },
+    "answer": "C",
+    "why": "Niacin can cause hepatotoxicity, hyperglycemia and hyperuricemia. Its ability to raise HDL does not by itself establish incremental clinical benefit.",
+    "zh": "烟酸可肝毒、高糖和高尿酸，活动性肝病应避免。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Fenofibrate, gemfibrozil, bezafibrate and ciprofibrate chiefly target which lipid abnormality?",
+    "options": {
+      "A": "Elevated unconjugated bilirubin",
+      "B": "A prolonged QT interval",
+      "C": "Isolated low circulating calcium",
+      "D": "Elevated triglycerides",
+      "E": "High potassium"
+    },
+    "answer": "D",
+    "why": "Fibrates activate PPARα and enhance clearance of triglyceride-rich particles. Selection depends on TG severity, kidney function and co-medications.",
+    "zh": "贝特类主要降 TG，需结合肾功能和联用药选择。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination has a particularly high myopathy and rhabdomyolysis risk?",
+    "options": {
+      "A": "Evolocumab plus a statin",
+      "B": "Gemfibrozil plus simvastatin",
+      "C": "Colesevelam plus suitable nonresin therapy",
+      "D": "Inclisiran plus a tolerated statin",
+      "E": "Ezetimibe plus a suitable statin"
+    },
+    "answer": "B",
+    "why": "Gemfibrozil interferes with statin handling and markedly increases muscle toxicity with some statins. The choice of fibrate and statin matters.",
+    "zh": "吉非贝齐与辛伐他汀联用肌毒性风险高。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history makes fibrate therapy less attractive?",
+    "options": {
+      "A": "Gallbladder disease with cholesterol stones",
+      "B": "Isolated high triglycerides with normal organ function",
+      "C": "Normal renal clearance",
+      "D": "Normal biliary imaging",
+      "E": "No muscle symptoms"
+    },
+    "answer": "A",
+    "why": "Fibrates can increase cholesterol content of bile and promote gallstones. Existing gallbladder disease is an important restriction for agents such as fenofibrate.",
+    "zh": "贝特类可增加胆石风险，胆囊疾病需重点考虑。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Evolocumab, alirocumab and tafolecimab are used for which therapeutic goal?",
+    "options": {
+      "A": "Treatment of acute bronchospasm",
+      "B": "Treatment of acute bacterial sepsis",
+      "C": "Immediate urate clearance during tumor lysis",
+      "D": "Additional LDL-C reduction through preservation of hepatic LDL receptors",
+      "E": "Reversal of neuromuscular paralysis"
+    },
+    "answer": "D",
+    "why": "These antibodies inhibit extracellular PCSK9, preserving LDL receptor recycling. Indications and clinical-outcome evidence are agent-specific.",
+    "zh": "抗 PCSK9 单抗保留 LDLR 回收，用于进一步降低 LDL。",
+    "subject": "pharmacology",
+    "ref": "repatha"
+  },
+  {
+    "id": "lip-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent provides LDL lowering through infrequent injections that suppress hepatic PCSK9 synthesis?",
+    "options": {
+      "A": "Alirocumab",
+      "B": "Ezetimibe",
+      "C": "Colestipol",
+      "D": "Inclisiran",
+      "E": "Evolocumab"
+    },
+    "answer": "D",
+    "why": "Inclisiran is a hepatocyte-targeted siRNA. It reduces PCSK9 production, while antibodies neutralize circulating PCSK9.",
+    "zh": "英克司兰通过 siRNA 抑制肝 PCSK9 合成。",
+    "subject": "pharmacology"
   }
 ]

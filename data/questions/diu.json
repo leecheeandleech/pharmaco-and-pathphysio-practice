@@ -340,5 +340,314 @@
     "why": "Loop and thiazide-type therapy increase renal potassium loss, and loop therapy can increase magnesium loss. Chloride depletion and distal hydrogen secretion help sustain the alkalosis. Persistent edema can coexist with clinically important electrolyte depletion, so the regimen and replacement needs should be reassessed.",
     "zh": "仍有水肿不能排除电解质耗竭。联合利尿导致低钾、低镁及低氯性碱中毒时，应纠正缺失并重新评估利尿强度。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which diuretic is used to prevent acute mountain sickness?",
+    "options": {
+      "A": "Acetazolamide",
+      "B": "Mannitol",
+      "C": "Spironolactone",
+      "D": "Conivaptan",
+      "E": "Triamterene"
+    },
+    "answer": "A",
+    "why": "Acetazolamide increases bicarbonate excretion and induces a mild metabolic acidosis that stimulates ventilation. This mechanism supports acclimatization.",
+    "zh": "乙酰唑胺排碳酸氢盐，轻度代谢性酸中毒可促进通气。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates acetazolamide because it can precipitate hepatic encephalopathy?",
+    "options": {
+      "A": "Cirrhosis",
+      "B": "Idiopathic intracranial hypertension",
+      "C": "Diuretic-associated metabolic alkalosis",
+      "D": "Primary open-angle glaucoma",
+      "E": "Acute mountain sickness risk"
+    },
+    "answer": "A",
+    "why": "Acetazolamide alters renal ammonia handling and is contraindicated in cirrhosis. Marked kidney dysfunction and existing hyperchloremic acidosis are additional important limitations.",
+    "zh": "乙酰唑胺可促发肝性脑病，肝硬化禁用。",
+    "subject": "pharmacology",
+    "ref": "acetazolamide-label"
+  },
+  {
+    "id": "diu-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Topical dorzolamide and brinzolamide are used primarily to treat which problem?",
+    "options": {
+      "A": "Syndrome of inappropriate antidiuresis",
+      "B": "Elevated intraocular pressure",
+      "C": "Severe hyperkalemia",
+      "D": "Resistant hypertension with marked fluid overload",
+      "E": "Acute cardiogenic pulmonary edema"
+    },
+    "answer": "B",
+    "why": "These topical carbonic anhydrase inhibitors decrease bicarbonate-dependent aqueous humor secretion. Their ocular delivery distinguishes them from systemic diuretic regimens.",
+    "zh": "多佐胺和布林佐胺局部减少房水生成，用于降低眼压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV osmotic agent can reduce raised intracranial pressure in selected patients?",
+    "options": {
+      "A": "Eplerenone",
+      "B": "Amiloride",
+      "C": "Tolvaptan",
+      "D": "Mannitol",
+      "E": "Hydrochlorothiazide"
+    },
+    "answer": "D",
+    "why": "Mannitol raises plasma osmolality, drawing water from tissue into the circulation, and is filtered as an osmotic diuretic. Volume status and kidney function affect its suitability.",
+    "zh": "甘露醇提高血浆渗透压并渗透利尿，可用于特定颅内压增高场景。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates IV mannitol?",
+    "options": {
+      "A": "Established anuria with severe pulmonary congestion",
+      "B": "Normal serum potassium",
+      "C": "A history of uncomplicated hypertension",
+      "D": "Raised intraocular pressure with preserved renal function",
+      "E": "Raised intracranial pressure in a suitable monitored patient"
+    },
+    "answer": "A",
+    "why": "Mannitol initially expands the intravascular compartment. With anuria, osmotic clearance is ineffective and worsening volume overload or pulmonary edema is a major risk.",
+    "zh": "无尿及严重肺淤血时甘露醇可加重容量负荷。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which class best provides rapid decongestion in acute cardiogenic pulmonary edema when renal response is present?",
+    "options": {
+      "A": "IV loop diuretics such as furosemide",
+      "B": "Oral ENaC blockers alone",
+      "C": "Bile acid sequestrants",
+      "D": "Oral mineralocorticoid antagonists alone",
+      "E": "Topical carbonic anhydrase inhibitors"
+    },
+    "answer": "A",
+    "why": "Loops inhibit NKCC2 and produce strong natriuresis, reducing filling pressures and congestion. Their role here depends on usable renal delivery and response.",
+    "zh": "袢利尿药强效排钠，降低充盈压并缓解肺淤血。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which loop diuretic lacks a sulfonamide group?",
+    "options": {
+      "A": "Bumetanide",
+      "B": "Furosemide",
+      "C": "Ethacrynic acid",
+      "D": "Chlorthalidone",
+      "E": "Torsemide"
+    },
+    "answer": "C",
+    "why": "Ethacrynic acid is the non-sulfonamide loop option. It retains ototoxicity and volume-depletion risks, so a drug's structure does not remove the need to assess the actual reaction history.",
+    "zh": "依他尼酸是非磺胺类袢利尿药，但仍有耳毒性及容量风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug combination most increases concern for additive ototoxicity?",
+    "options": {
+      "A": "Furosemide plus gentamicin",
+      "B": "Hydrochlorothiazide plus losartan",
+      "C": "Eplerenone plus amlodipine",
+      "D": "Amiloride plus hydrochlorothiazide",
+      "E": "Acetazolamide plus topical dorzolamide"
+    },
+    "answer": "A",
+    "why": "Loops and aminoglycosides can both damage auditory function. High exposure and impaired kidney function strengthen the concern for additive toxicity.",
+    "zh": "袢利尿药与氨基糖苷可叠加耳毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug can reduce recurrence of calcium stones in a patient with persistent hypercalciuria?",
+    "options": {
+      "A": "Mannitol",
+      "B": "Furosemide",
+      "C": "Conivaptan",
+      "D": "Acetazolamide",
+      "E": "Hydrochlorothiazide"
+    },
+    "answer": "E",
+    "why": "Thiazides reduce urinary calcium excretion. This provides the rationale in selected recurrent hypercalciuric stone formers, alongside attention to diet and electrolyte risks.",
+    "zh": "噻嗪类减少尿钙，可用于选定高尿钙复发性结石患者。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pre-existing disorder can a thiazide worsen?",
+    "options": {
+      "A": "Mild essential hypertension",
+      "B": "Recurrent calcium stones with hypercalciuria",
+      "C": "Nephrogenic diabetes insipidus",
+      "D": "Recurrent gout",
+      "E": "Hypercalciuria"
+    },
+    "answer": "D",
+    "why": "Thiazides reduce net urate clearance and can raise serum urate. Recurrent gout therefore weighs against their use when reasonable alternatives exist.",
+    "zh": "噻嗪类可升高尿酸，反复痛风需慎用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Metolazone is added to a loop diuretic primarily for which purpose?",
+    "options": {
+      "A": "Correcting severe hypovolemic hyponatremia",
+      "B": "Overcoming persistent edema through sequential nephron blockade",
+      "C": "Treating established anuric kidney failure",
+      "D": "Rapidly reversing acute lithium intoxication",
+      "E": "Preventing all potassium loss without monitoring"
+    },
+    "answer": "B",
+    "why": "Metolazone blocks NCC downstream from NKCC2. This limits compensatory distal sodium reclamation but increases the risk of sodium and potassium depletion.",
+    "zh": "美托拉宗与袢类形成序贯阻断，增强去充血并增加电解质丢失风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug directly treats sodium retention from bilateral primary aldosteronism?",
+    "options": {
+      "A": "Mannitol",
+      "B": "Tolvaptan",
+      "C": "Spironolactone",
+      "D": "Ethacrynic acid",
+      "E": "Dorzolamide"
+    },
+    "answer": "C",
+    "why": "Spironolactone antagonizes the mineralocorticoid receptor. It targets aldosterone-mediated sodium retention and potassium wasting.",
+    "zh": "螺内酯拮抗 MR，直接针对醛固酮驱动的潴钠排钾。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which alternative may retain MR blockade when spironolactone causes troublesome gynecomastia?",
+    "options": {
+      "A": "Triamterene",
+      "B": "Eplerenone",
+      "C": "Conivaptan",
+      "D": "Furosemide",
+      "E": "Acetazolamide"
+    },
+    "answer": "B",
+    "why": "Eplerenone is more selective for the mineralocorticoid receptor and causes fewer antiandrogenic effects. Hyperkalemia remains a class-related concern.",
+    "zh": "依普利酮 MR 选择性更高，较少抗雄激素作用，但仍可高钾。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which laboratory finding argues against starting spironolactone or eplerenone?",
+    "options": {
+      "A": "Normal sodium with edema",
+      "B": "Significant hyperkalemia",
+      "C": "Congestion in eligible HFrEF",
+      "D": "Mild hypokalemia",
+      "E": "Elevated aldosterone with suppressed renin"
+    },
+    "answer": "B",
+    "why": "MR antagonism reduces distal potassium secretion. Existing hyperkalemia can worsen, especially with kidney impairment or other potassium-raising drugs.",
+    "zh": "MR 拮抗剂减少排钾，明显高钾时应避免启动。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug can reduce polyuria caused by lithium-associated nephrogenic diabetes insipidus?",
+    "options": {
+      "A": "Mannitol",
+      "B": "Acetazolamide",
+      "C": "Furosemide",
+      "D": "Amiloride",
+      "E": "Conivaptan"
+    },
+    "answer": "D",
+    "why": "Amiloride blocks ENaC, reducing lithium entry into collecting-duct principal cells. This addresses a cause of lithium-related renal resistance to vasopressin.",
+    "zh": "阿米洛利阻断 ENaC，减少锂进入主细胞。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which supplement should generally be avoided with triamterene unless specifically indicated and monitored?",
+    "options": {
+      "A": "Oral iron",
+      "B": "Vitamin B₁₂",
+      "C": "Calcium carbonate",
+      "D": "Potassium chloride",
+      "E": "Psyllium"
+    },
+    "answer": "D",
+    "why": "ENaC blockade reduces the lumen-negative gradient supporting potassium secretion. Adding potassium can produce dangerous hyperkalemia.",
+    "zh": "氨苯蝶啶和阿米洛利减少排钾，补钾需明确指征和监测。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Tolvaptan and conivaptan can be used in selected patients with which disorder?",
+    "options": {
+      "A": "Severe hypernatremic dehydration",
+      "B": "Euvolemic hyponatremia from SIADH",
+      "C": "Hypovolemic hyponatremia from profuse diarrhea",
+      "D": "Hyponatremic seizures needing urgent correction",
+      "E": "Established anuria"
+    },
+    "answer": "B",
+    "why": "Vasopressin antagonists increase electrolyte-free water excretion. Selected SIADH is an appropriate setting, with close sodium monitoring to avoid overly rapid correction.",
+    "zh": "Vaptan 排自由水，可用于特定 SIADH，但需严密监测血钠。",
+    "subject": "pharmacology",
+    "ref": "tolvaptan-label"
+  },
+  {
+    "id": "diu-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates tolvaptan for hyponatremia?",
+    "options": {
+      "A": "Preserved urine production",
+      "B": "Persistent SIADH despite appropriate initial treatment",
+      "C": "Ability to respond normally to thirst",
+      "D": "Hypovolemia",
+      "E": "Selected hypervolemic hyponatremia"
+    },
+    "answer": "D",
+    "why": "Tolvaptan causes aquaresis and can worsen intravascular volume depletion. Urgent neurologic hyponatremia and anuria also require a different management approach.",
+    "zh": "低容量时托伐普坦排水可进一步恶化灌注。",
+    "subject": "pharmacology",
+    "ref": "tolvaptan-label"
   }
 ]

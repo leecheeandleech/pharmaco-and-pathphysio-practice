@@ -92,7 +92,7 @@ function readQuestion(record, topic, tag, cases, sources) {
   requireValue(object(record), tag + ' must be an object.');
   const { id, type, context, prompt, options, answer, why, zh, ref, subject, answerRevision } = record;
   requireValue(text(id) && idPattern.test(id), tag + ' has an invalid ID.');
-  requireValue(type === 'm' || type === 'c' || Object.hasOwn(cases, type), tag + ' has an unknown question type or case ID.');
+  requireValue(type === 'm' || type === 'c' || type === 's' || Object.hasOwn(cases, type), tag + ' has an unknown question type or case ID.');
   requireValue(text(prompt) && text(why), tag + ' needs a prompt and explanation.');
   requireValue(zh === undefined || typeof zh === 'string', tag + ' has an invalid Chinese takeaway.');
   requireValue(typeof context === 'string', tag + ' needs a context string, which may be empty.');

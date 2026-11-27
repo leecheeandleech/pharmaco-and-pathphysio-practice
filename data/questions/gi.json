@@ -339,5 +339,489 @@
     "why": "Sustained torticollis and an oculogyric crisis after a centrally penetrating D₂ blocker are characteristic of acute dystonia. This adverse effect changes the suitability of a prokinetic that otherwise targets the gastric problem.",
     "zh": "甲氧氯普胺进入中枢并阻断 D₂，可诱发急性肌张力障碍，眼球上翻合并斜颈尤有提示性。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent can improve diabetic gastroparesis while also providing antiemetic activity?",
+    "options": {
+      "A": "Scopolamine",
+      "B": "Loperamide",
+      "C": "Dicyclomine",
+      "D": "Metoclopramide",
+      "E": "Cholestyramine"
+    },
+    "answer": "D",
+    "why": "Metoclopramide facilitates upper-GI motility and blocks emetic dopamine signaling. CNS entry also accounts for extrapyramidal adverse effects.",
+    "zh": "甲氧氯普胺兼促上消化道运动和止吐。",
+    "subject": "pharmacology",
+    "ref": "metoclopramide-label"
+  },
+  {
+    "id": "gi-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates metoclopramide?",
+    "options": {
+      "A": "Absence of extrapyramidal disease",
+      "B": "Diabetic gastroparesis in an eligible patient",
+      "C": "An appropriate short-term upper-GI motility indication",
+      "D": "Normal renal function",
+      "E": "Mechanical gastrointestinal obstruction"
+    },
+    "answer": "E",
+    "why": "Stimulating motility against a mechanical obstruction can be dangerous. GI perforation, hemorrhage and epilepsy are other labeled contraindications.",
+    "zh": "机械性梗阻时促动力可危险，甲氧氯普胺禁用。",
+    "subject": "pharmacology",
+    "ref": "metoclopramide-label"
+  },
+  {
+    "id": "gi-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Why is metoclopramide generally avoided in Parkinson disease?",
+    "options": {
+      "A": "It immediately causes urate nephropathy",
+      "B": "It selectively antagonizes levodopa only in the gut lumen",
+      "C": "It blocks all peripheral catecholamine synthesis",
+      "D": "It irreversibly depletes all serotonin",
+      "E": "Central D₂ blockade can worsen parkinsonism"
+    },
+    "answer": "E",
+    "why": "Central dopamine antagonism can worsen movement symptoms and oppose dopaminergic treatment. More peripheral choices still require their own risk assessment.",
+    "zh": "甲氧氯普胺中枢 D₂ 阻断可加重帕金森症状。",
+    "subject": "pharmacology",
+    "ref": "metoclopramide-label"
+  },
+  {
+    "id": "gi-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which factor makes domperidone a poor prokinetic choice?",
+    "options": {
+      "A": "A normal baseline QT interval",
+      "B": "Prolonged QT with a strong metabolism-inhibiting co-medication",
+      "C": "Preserved renal function alone",
+      "D": "No cardiac disease or interacting drugs",
+      "E": "A suitable indication after local authorization review"
+    },
+    "answer": "B",
+    "why": "Reduced CNS entry does not eliminate domperidone's cardiac risk. Increased exposure and impaired repolarization can cause serious arrhythmia.",
+    "zh": "多潘立酮虽较少入中枢，仍有 QT 及相互作用风险。",
+    "subject": "pharmacology",
+    "ref": "domperidone-ema"
+  },
+  {
+    "id": "gi-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Itopride is used for selected motility symptoms through which combined pharmacology?",
+    "options": {
+      "A": "D₂ antagonism and acetylcholinesterase inhibition",
+      "B": "H₂ antagonism and proton-pump blockade",
+      "C": "NK₁ antagonism and DNase activation",
+      "D": "COX acetylation and uricase activity",
+      "E": "MR antagonism and ENaC blockade"
+    },
+    "answer": "A",
+    "why": "Itopride supports cholinergic GI motor activity and reduces dopamine-mediated inhibition. Cholinergic and prolactin-related effects can limit treatment.",
+    "zh": "伊托必利通过 D₂ 拮抗及 AChE 抑制促进胃肠动力。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which therapeutic pair best matches the guide?",
+    "options": {
+      "A": "Mosapride for gout, prucalopride for AF",
+      "B": "Both for immediate treatment of mechanical bowel obstruction",
+      "C": "Both for opioid overdose reversal",
+      "D": "Mosapride for acid neutralization, prucalopride for platelet inhibition",
+      "E": "Mosapride as a prokinetic, prucalopride for chronic constipation"
+    },
+    "answer": "E",
+    "why": "Both involve 5-HT₄ signaling, but indications and selectivity differ. Sharing a receptor does not make all drugs interchangeable.",
+    "zh": "莫沙必利偏促动力，普芦卡必利常用于慢性便秘。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which feature limits cisapride, especially with CYP3A4 inhibitors?",
+    "options": {
+      "A": "Exclusive topical action without systemic absorption",
+      "B": "QT prolongation and torsades risk",
+      "C": "Predictable protection from hypokalemia",
+      "D": "Complete absence of cardiac ion-channel effects",
+      "E": "A uniquely high therapeutic margin in all patients"
+    },
+    "answer": "B",
+    "why": "Cisapride blocks cardiac repolarizing current as well as acting as a prokinetic. Increased exposure can create dangerous ventricular arrhythmia.",
+    "zh": "西沙必利有 hERG 及 QT 风险，CYP3A4 抑制可加重。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history makes tegaserod a poor choice under its ischemic-risk restrictions?",
+    "options": {
+      "A": "A previously normal blood count",
+      "B": "Uncomplicated constipation without vascular disease",
+      "C": "No ischemic history",
+      "D": "Previous myocardial infarction",
+      "E": "Normal cardiovascular assessment"
+    },
+    "answer": "D",
+    "why": "Tegaserod has had agent-specific ischemic and regulatory restrictions. It should not be treated as interchangeable with every 5-HT₄ agonist.",
+    "zh": "替加色罗需考虑缺血事件史及特定监管限制。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "After mechanical obstruction is excluded, neostigmine may be used under monitoring for which condition?",
+    "options": {
+      "A": "Active bronchospasm requiring β₂ rescue",
+      "B": "Acute colonic pseudo-obstruction",
+      "C": "Severe hyperkalemia with ECG changes",
+      "D": "Acute angle-closure glaucoma as sole therapy",
+      "E": "Complete mechanical bowel obstruction"
+    },
+    "answer": "B",
+    "why": "Acetylcholinesterase inhibition increases cholinergic motor activity. Bradycardia and bronchospasm risks require a suitable monitored setting.",
+    "zh": "新斯的明可用于排除机械梗阻后的急性结肠假性梗阻，需监护。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Ondansetron, granisetron and palonosetron are used for which goal?",
+    "options": {
+      "A": "Treatment of gout crystal deposition",
+      "B": "Prevention or treatment of appropriate chemotherapy-related or postoperative nausea and vomiting",
+      "C": "Correction of mechanical intestinal obstruction",
+      "D": "Reduction of LDL through NPC1L1 inhibition",
+      "E": "Immediate relief of severe asthma"
+    },
+    "answer": "B",
+    "why": "5-HT₃ blockade reduces emetic input from vagal and central pathways. Choice considers the emetic setting, timing and agent-specific adverse effects.",
+    "zh": "5-HT₃ 拮抗剂用于相应化疗或术后恶心呕吐。",
+    "subject": "pharmacology",
+    "ref": "asco"
+  },
+  {
+    "id": "gi-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which finding requires particular caution before ondansetron?",
+    "options": {
+      "A": "An appropriate chemotherapy-emesis indication",
+      "B": "Prolonged QT with hypokalemia",
+      "C": "Normal electrolytes",
+      "D": "No cardiac history",
+      "E": "Normal QT interval"
+    },
+    "answer": "B",
+    "why": "Ondansetron can prolong QT. Correctable electrolyte disturbances and concurrent QT-prolonging drugs increase arrhythmia risk.",
+    "zh": "昂丹司琼可延长 QT，需纠正低钾等危险因素。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Aprepitant is added primarily to address which component of chemotherapy-emesis prevention?",
+    "options": {
+      "A": "Immediate correction of hypovolemia",
+      "B": "Direct treatment of bowel obstruction",
+      "C": "Delayed emesis through substance-P/NK₁ blockade",
+      "D": "Selective elimination of serotonin synthesis",
+      "E": "Gastric acid neutralization"
+    },
+    "answer": "C",
+    "why": "NK₁ blockade complements 5-HT₃ blockade in suitable prophylactic combinations. CYP3A4 interactions can affect corticosteroid and other drug dosing.",
+    "zh": "阿瑞匹坦抑制 P 物质/NK₁，尤其用于迟发期联合预防。",
+    "subject": "pharmacology",
+    "ref": "asco"
+  },
+  {
+    "id": "gi-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Dexamethasone can be used in which antiemetic role?",
+    "options": {
+      "A": "A treatment that eliminates every infection risk",
+      "B": "A direct prokinetic for mechanical obstruction",
+      "C": "A universal replacement for all other antiemetic classes",
+      "D": "An adjunct in risk-adapted chemotherapy prophylaxis",
+      "E": "An oral rehydration substitute"
+    },
+    "answer": "D",
+    "why": "Dexamethasone adds antiemetic efficacy through complementary pathways. Steroid exposure, metabolic effects and interacting drugs remain relevant.",
+    "zh": "地塞米松可作联合止吐辅助，需控制系统激素暴露。",
+    "subject": "pharmacology",
+    "ref": "asco"
+  },
+  {
+    "id": "gi-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug group best matches prevention of motion sickness?",
+    "options": {
+      "A": "A bile acid-binding resin",
+      "B": "A cardiac sodium-channel blocker",
+      "C": "A potassium-competitive acid blocker",
+      "D": "A xanthine oxidase inhibitor",
+      "E": "A suitable H₁ antagonist or scopolamine"
+    },
+    "answer": "E",
+    "why": "Vestibular emetic pathways use histamine and muscarinic signaling. Sedation, blurred vision and urinary retention influence selection.",
+    "zh": "前庭性晕动病可用 H₁ 或毒蕈碱阻断药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history makes scopolamine less suitable?",
+    "options": {
+      "A": "No anticholinergic co-medication",
+      "B": "A suitable motion-sickness indication",
+      "C": "Angle-closure glaucoma with urinary retention",
+      "D": "Preserved cognition",
+      "E": "Normal vision and bladder function"
+    },
+    "answer": "C",
+    "why": "Scopolamine's antimuscarinic action can raise angle-closure risk and impair bladder emptying. CNS effects can further limit use in susceptible patients.",
+    "zh": "东莨菪碱抗胆碱作用可加重闭角风险及尿潴留。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "What is the primary drug-related intervention for uncomplicated diarrhea with mild dehydration and intact oral intake?",
+    "options": {
+      "A": "Maximal-dose loperamide alone",
+      "B": "A loop diuretic",
+      "C": "Routine empiric broad-spectrum antibiotic for every patient",
+      "D": "A stimulant laxative",
+      "E": "Oral rehydration solution"
+    },
+    "answer": "E",
+    "why": "Sodium–glucose cotransport supports water and salt absorption even in many secretory diarrheas. Replacing losses addresses the main immediate complication.",
+    "zh": "口服补液利用 Na–葡萄糖共转运补水盐。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Which presentation argues against loperamide without further assessment?",
+    "options": {
+      "A": "Bloody diarrhea with high fever",
+      "B": "Preserved hydration",
+      "C": "A short uncomplicated travel-related loose stool episode",
+      "D": "Afebrile nonbloody diarrhea in a suitable adult",
+      "E": "No abdominal distension or inflammatory warning signs"
+    },
+    "answer": "A",
+    "why": "Slowing transit in invasive or severe inflammatory diarrhea can retain pathogens and toxins and raise complication risk. Warning findings require cause-directed assessment.",
+    "zh": "血便和高热提示侵袭或炎症，避免未经评估抑制肠运动。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Why does diphenoxylate–atropine require caution in a patient taking other sedatives?",
+    "options": {
+      "A": "It invariably blocks all anticoagulant activity",
+      "B": "It directly corrects fluid deficits",
+      "C": "It is a selective NMDA antagonist without opioid activity",
+      "D": "It prevents sedation through peripheral restriction",
+      "E": "Additive opioid CNS and respiratory effects"
+    },
+    "answer": "E",
+    "why": "Diphenoxylate has opioid effects with more central exposure than usual-dose loperamide. Atropine also adds anticholinergic toxicity.",
+    "zh": "地芬诺酯有中枢阿片作用，镇静药可叠加毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s19",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history argues against bismuth subsalicylate for diarrhea?",
+    "options": {
+      "A": "A brief nonbloody diarrheal episode",
+      "B": "Lactose intolerance",
+      "C": "Salicylate hypersensitivity",
+      "D": "An isolated remote tension headache",
+      "E": "Normal renal function"
+    },
+    "answer": "C",
+    "why": "The salicylate component creates allergy and bleeding-related considerations. Dark stool can occur, and bismuth does not replace fluid therapy.",
+    "zh": "次水杨酸铋含水杨酸成分，相关过敏者应避免。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s20",
+    "type": "s",
+    "context": "",
+    "prompt": "Diosmectite is used in diarrhea chiefly as which kind of adjunct?",
+    "options": {
+      "A": "A systemic antibiotic",
+      "B": "A local adsorbent",
+      "C": "A selective SGLT2 inhibitor",
+      "D": "A direct plasma-volume expander",
+      "E": "An opioid receptor agonist"
+    },
+    "answer": "B",
+    "why": "Diosmectite acts locally as an adsorbent. It can bind other medicines, and its symptomatic role accompanies appropriate rehydration.",
+    "zh": "蒙脱石局部吸附，可影响合用药吸收，应结合补液。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s21",
+    "type": "s",
+    "context": "",
+    "prompt": "Which approach to diarrhea is inappropriate?",
+    "options": {
+      "A": "Considering strain-specific probiotic evidence",
+      "B": "Reviewing inflammatory warning symptoms",
+      "C": "Assuming all probiotic strains and all diarrheal causes respond identically",
+      "D": "Assessing dehydration before treatment",
+      "E": "Selecting an antibiotic for an identified appropriate pathogen"
+    },
+    "answer": "C",
+    "why": "Probiotic benefit depends on strain and disease. Antibiotics also require a suitable infectious indication rather than automatic treatment of every diarrhea.",
+    "zh": "益生菌效果依菌株和病种，抗菌药也需明确适用病因。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s22",
+    "type": "s",
+    "context": "",
+    "prompt": "Which factor limits a bulk-forming laxative such as psyllium?",
+    "options": {
+      "A": "Adequate fluid intake",
+      "B": "Dysphagia or suspected obstruction",
+      "C": "Uncomplicated chronic constipation",
+      "D": "No abdominal distension",
+      "E": "Normal swallowing"
+    },
+    "answer": "B",
+    "why": "Bulk agents absorb water and expand. Inadequate swallowing or a narrowed lumen can make this hazardous.",
+    "zh": "容积性泻药吸水膨胀，吞咽困难或疑梗阻时需避免。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s23",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pair provides osmotic treatment for suitable constipation?",
+    "options": {
+      "A": "Codeine and pholcodine",
+      "B": "Scopolamine and dicyclomine",
+      "C": "Polyethylene glycol and lactulose",
+      "D": "Loperamide and diphenoxylate",
+      "E": "Cholestyramine and colestipol"
+    },
+    "answer": "C",
+    "why": "PEG retains luminal water, while lactulose adds osmotic and fermentation effects. Excess dosing can cause diarrhea and electrolyte or volume problems.",
+    "zh": "PEG 与乳果糖属渗透性治疗，过量可腹泻及失水。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s24",
+    "type": "s",
+    "context": "",
+    "prompt": "Bisacodyl, senna and castor oil are grouped as which agents?",
+    "options": {
+      "A": "Bulk-forming fibers",
+      "B": "Opioid antidiarrheals",
+      "C": "Bile acid sequestrants",
+      "D": "Histamine antiemetics",
+      "E": "Stimulant laxatives"
+    },
+    "answer": "E",
+    "why": "They increase motility and secretion, helping selected constipation. Cramping and excessive diarrhea depend on dose and indication.",
+    "zh": "比沙可啶、番泻叶、蓖麻油属刺激性泻药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s25",
+    "type": "s",
+    "context": "",
+    "prompt": "Which laxative should be avoided when aspiration risk is high?",
+    "options": {
+      "A": "An appropriate rectal glycerin preparation",
+      "B": "A properly selected stool-softening regimen",
+      "C": "Mineral oil",
+      "D": "Polyethylene glycol in a suitable formulation",
+      "E": "A non-oil alternative chosen for the patient"
+    },
+    "answer": "C",
+    "why": "Aspirated mineral oil can cause lipoid pneumonia. Glycerin and other passage-assisting options have different routes and risk profiles.",
+    "zh": "液状石蜡误吸可致脂质性肺炎。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s26",
+    "type": "s",
+    "context": "",
+    "prompt": "Which pair increases epithelial secretion to treat appropriate chronic constipation or IBS-C?",
+    "options": {
+      "A": "Linaclotide and lubiprostone",
+      "B": "Cholestyramine and diosmectite",
+      "C": "Dicyclomine and atropine",
+      "D": "Loperamide and diphenoxylate",
+      "E": "Ondansetron and scopolamine"
+    },
+    "answer": "A",
+    "why": "Linaclotide stimulates GC-C-related secretion and lubiprostone promotes chloride and water secretion. Indications and age restrictions are product-specific.",
+    "zh": "利那洛肽与鲁比前列酮促进分泌，用于合适慢性便秘或 IBS-C。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-s27",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates linaclotide or lubiprostone?",
+    "options": {
+      "A": "Normal fluid intake",
+      "B": "Uncomplicated eligible chronic constipation",
+      "C": "Known or suspected mechanical GI obstruction",
+      "D": "No active diarrhea",
+      "E": "An appropriate constipation-predominant IBS indication"
+    },
+    "answer": "C",
+    "why": "Increasing secretion into an obstructed gut is inappropriate. Mechanical obstruction is a labeled restriction for these agents.",
+    "zh": "已知或疑机械性梗阻时禁用这些促分泌药。",
+    "subject": "pharmacology",
+    "ref": "secretagogue-label"
+  },
+  {
+    "id": "gi-s28",
+    "type": "s",
+    "context": "",
+    "prompt": "Pinaverium or an appropriate antimuscarinic such as dicyclomine targets which IBS symptom?",
+    "options": {
+      "A": "Bacterial bloodstream infection",
+      "B": "Mechanical obstruction",
+      "C": "Acute GI hemorrhage",
+      "D": "Painful intestinal spasm",
+      "E": "Severe dehydration"
+    },
+    "answer": "D",
+    "why": "Antispasmodics reduce excessive motor contraction or cholinergic drive. Constipation, retention and other drug-specific effects influence phenotype-based selection.",
+    "zh": "匹维溴铵或适当抗毒蕈碱药用于痉挛性腹痛，需结合 IBS 表型。",
+    "subject": "pharmacology"
   }
 ]

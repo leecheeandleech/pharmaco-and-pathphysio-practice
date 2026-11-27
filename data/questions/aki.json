@@ -272,5 +272,74 @@
     "why": "Calcium is used for rapid cardiac stabilization and insulin-based treatment redistributes potassium temporarily. Kidney replacement can remove potassium and volume and correct severe acidosis when those problems persist despite temporizing therapy.",
     "zh": "静脉钙护心、胰岛素等使钾暂时内移；肾替代治疗可去除体内钾和液体，并处理难治性酸中毒。",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which immediate medication stabilizes the myocardium in severe hyperkalemia with ECG changes?",
+    "options": {
+      "A": "IV calcium",
+      "B": "Oral colchicine",
+      "C": "Oral iron",
+      "D": "Oral sevelamer",
+      "E": "IV mannitol"
+    },
+    "answer": "A",
+    "why": "Calcium counteracts membrane excitability changes without removing potassium. Additional shifting and elimination measures address the potassium burden.",
+    "zh": "静脉钙稳定心肌膜，但不降低体内钾总量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Insulin with glucose is used acutely in hyperkalemia for which objective?",
+    "options": {
+      "A": "Directly eliminating potassium through the gut",
+      "B": "Shifting potassium into cells",
+      "C": "Permanently restoring damaged nephrons",
+      "D": "Replacing the cardiac membrane effect of calcium in every case",
+      "E": "Dissolving an obstructing urinary stone"
+    },
+    "answer": "B",
+    "why": "Insulin stimulates cellular potassium uptake. Glucose and subsequent glucose monitoring reduce hypoglycemia risk, while potassium removal may still be required.",
+    "zh": "胰岛素促钾入细胞，需配合防低糖和监测。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "What is an appropriate goal of a loop diuretic in responsive, overloaded AKI?",
+    "options": {
+      "A": "Controlling fluid overload",
+      "B": "Treating complete urinary obstruction without relief",
+      "C": "Guaranteeing reversal of tubular injury",
+      "D": "Proving that GFR has normalized",
+      "E": "Preventing all need for dialysis"
+    },
+    "answer": "A",
+    "why": "A loop can help remove sodium and water when there is renal response. Increased urine output does not establish structural recovery.",
+    "zh": "袢类在有反应的 AKI 中用于控容量，不代表肾损伤逆转。",
+    "subject": "pharmacology",
+    "ref": "aki"
+  },
+  {
+    "id": "aki-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antimicrobial history warrants particular renal-toxicity review in new AKI?",
+    "options": {
+      "A": "A topical emollient",
+      "B": "An appropriate oral rehydration preparation",
+      "C": "A normally tolerated stool-bulking fiber",
+      "D": "Dornase alfa inhalation",
+      "E": "Gentamicin exposure, especially with other renal or potassium risks"
+    },
+    "answer": "E",
+    "why": "Gentamicin can injure proximal tubular cells. TMP-SMX adds separate risks, including interstitial or crystal injury and trimethoprim-related hyperkalemia, so exposures must be assessed together.",
+    "zh": "庆大霉素可伤近端小管，TMP-SMX 另有结晶、间质和高钾等风险。",
+    "subject": "pharmacology"
   }
 ]

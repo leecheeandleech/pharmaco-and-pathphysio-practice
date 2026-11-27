@@ -347,5 +347,289 @@
     "zh": "ARNI 可影响 BNP 的降解及早期趋势。NT-proBNP 不受同一降解机制影响，下降连同症状改善支持心壁应力降低。",
     "ref": "hf",
     "subject": "pharmacology"
+  },
+  {
+    "id": "hf-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which group has established outcome benefit in stable HFrEF?",
+    "options": {
+      "A": "Esmolol, labetalol and guanethidine",
+      "B": "Propranolol, timolol and pindolol",
+      "C": "Sotalol, carteolol and betaxolol",
+      "D": "Atenolol, acebutolol and penbutolol",
+      "E": "Carvedilol, bisoprolol and metoprolol succinate"
+    },
+    "answer": "E",
+    "why": "Evidence in HFrEF is agent- and formulation-specific. These three β blockers reduce adverse remodeling and improve outcomes when introduced in clinically stable patients.",
+    "zh": "稳定 HFrEF 的循证 β 阻滞剂包括卡维地洛、比索洛尔和琥珀酸美托洛尔。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "When should initiation of a beta blocker for HFrEF usually be deferred?",
+    "options": {
+      "A": "After congestion has resolved and perfusion is stable",
+      "B": "During cardiogenic shock requiring inotropic support",
+      "C": "During stable chronic symptomatic HFrEF",
+      "D": "When resting sinus rate is persistently elevated in a stable patient",
+      "E": "After recovery from an uncomplicated myocardial infarction"
+    },
+    "answer": "B",
+    "why": "Starting β blockade during shock can worsen output because of its immediate negative inotropic effect. Long-term benefit follows initiation after stabilization.",
+    "zh": "心源性休克需正性肌力支持时通常暂缓启动 β 阻滞。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "How long should elapse after the last ACE inhibitor dose before starting sacubitril/valsartan?",
+    "options": {
+      "A": "At least 36 hours",
+      "B": "At least 6 hours",
+      "C": "At least 2 hours",
+      "D": "At least 12 hours",
+      "E": "No interval is needed"
+    },
+    "answer": "A",
+    "why": "Concurrent ACE and neprilysin inhibition increases bradykinin-related angioedema risk. A washout of at least 36 hours is required.",
+    "zh": "ACEI 与 ARNI 切换需至少 36 小时，降低血管性水肿风险。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug combination can replace an ACE inhibitor in eligible symptomatic HFrEF?",
+    "options": {
+      "A": "Spironolactone plus potassium as routine therapy",
+      "B": "Sacubitril/valsartan",
+      "C": "Valsartan plus aliskiren in diabetes",
+      "D": "Sacubitril plus lisinopril",
+      "E": "Verapamil plus diltiazem"
+    },
+    "answer": "B",
+    "why": "The ARNI combines neprilysin inhibition with AT₁ blockade. It replaces existing ACE inhibitor or ARB therapy, with appropriate transition and monitoring.",
+    "zh": "ARNI 用于替代原 ACEI 或 ARB，并按要求切换和监测。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which HFrEF treatment can improve outcomes even without diabetes?",
+    "options": {
+      "A": "Acarbose or miglitol",
+      "B": "Sitagliptin or linagliptin",
+      "C": "Dapagliflozin or empagliflozin",
+      "D": "Glipizide or glyburide",
+      "E": "Repaglinide or nateglinide"
+    },
+    "answer": "C",
+    "why": "Dapagliflozin and empagliflozin have HF benefits that extend beyond glucose lowering. Their selection depends on the clinical indication and kidney function.",
+    "zh": "达格列净和恩格列净的心衰获益不依赖是否有糖尿病。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Why are SGLT2 inhibitors temporarily withheld during prolonged fasting or major surgery?",
+    "options": {
+      "A": "Inevitable immune hemolysis",
+      "B": "Rapid accumulation of unconjugated bilirubin",
+      "C": "Rebound AV block from withdrawal",
+      "D": "Risk of immediate severe hypercalcemia",
+      "E": "Risk of ketoacidosis despite modest blood glucose"
+    },
+    "answer": "E",
+    "why": "Fasting and surgical stress can promote SGLT2-associated ketoacidosis, sometimes with near-normal glucose. Temporary interruption follows the agent's perioperative instructions.",
+    "zh": "禁食和手术应激可诱发 SGLT2 相关正常或轻度高糖性酮症酸中毒。",
+    "subject": "pharmacology",
+    "ref": "sglt-label"
+  },
+  {
+    "id": "hf-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which stable adult HFrEF patient best fits ivabradine use?",
+    "options": {
+      "A": "LVEF 30%, sinus rhythm 78/min despite maximally tolerated beta blockade",
+      "B": "LVEF 30% with exclusively pacemaker-driven heart rate",
+      "C": "LVEF 30% during cardiogenic shock",
+      "D": "LVEF 30% with sinus rhythm at 48/min",
+      "E": "LVEF 60% with atrial fibrillation at 78/min"
+    },
+    "answer": "A",
+    "why": "Ivabradine slows SA nodal funny current. Its adult HF role requires stable symptomatic HFrEF, sinus rhythm and a persistently elevated resting rate despite appropriate background treatment.",
+    "zh": "伊伐布雷定适合稳定 HFrEF、窦律且充分 β 阻滞后心率仍偏快者。",
+    "subject": "pharmacology",
+    "ref": "ivabradine-label"
+  },
+  {
+    "id": "hf-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates ivabradine?",
+    "options": {
+      "A": "Acute decompensated heart failure",
+      "B": "Maximally tolerated beta blocker treatment",
+      "C": "Stable symptomatic HFrEF in sinus rhythm",
+      "D": "Preserved hepatic function",
+      "E": "Resting sinus rate of 76/min"
+    },
+    "answer": "A",
+    "why": "The label contraindicates ivabradine in acute decompensated HF. Its benefit is established in a stable population and depends on an active sinus-node rhythm.",
+    "zh": "伊伐布雷定禁用于急性失代偿心衰。",
+    "subject": "pharmacology",
+    "ref": "ivabradine-label"
+  },
+  {
+    "id": "hf-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which combination provides complementary venous and arteriolar dilation in selected HFrEF?",
+    "options": {
+      "A": "Verapamil plus propranolol",
+      "B": "Lisinopril plus sacubitril/valsartan",
+      "C": "Nitroglycerin plus sildenafil",
+      "D": "Amiloride plus triamterene",
+      "E": "Isosorbide dinitrate plus hydralazine"
+    },
+    "answer": "E",
+    "why": "Isosorbide dinitrate reduces preload, while hydralazine reduces afterload. The combination has a defined role in selected symptomatic HFrEF populations.",
+    "zh": "硝酸异山梨酯降低前负荷，肼屈嗪降低后负荷。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "Which benefit best describes digoxin in selected chronic HFrEF patients?",
+    "options": {
+      "A": "Reduced symptoms or HF hospitalizations",
+      "B": "Prevention of all ventricular arrhythmias",
+      "C": "Immediate replacement of all foundational therapy",
+      "D": "Proven reduction in overall mortality for every HFrEF patient",
+      "E": "Reversal of myocardial infarction scar"
+    },
+    "answer": "A",
+    "why": "Digoxin can improve symptoms and reduce HF hospitalization in selected patients. Its narrow therapeutic window requires attention to renal function, electrolytes and interactions.",
+    "zh": "地高辛可改善症状或减少住院，治疗窗窄。",
+    "subject": "pharmacology",
+    "ref": "hf"
+  },
+  {
+    "id": "hf-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which arrhythmia is a contraindication to AV nodal slowing with digoxin?",
+    "options": {
+      "A": "Persistent AF with a narrow QRS and no accessory pathway",
+      "B": "Atrial fibrillation without preexcitation in a selected stable patient",
+      "C": "Preexcited atrial fibrillation",
+      "D": "Controlled atrial flutter without an accessory pathway",
+      "E": "Stable sinus rhythm with symptomatic HFrEF"
+    },
+    "answer": "C",
+    "why": "In preexcited AF, AV nodal inhibition can favor rapid accessory-pathway conduction and precipitate ventricular fibrillation. Use a strategy directed at the accessory pathway or electrical cardioversion as appropriate.",
+    "zh": "预激性房颤禁用地高辛等单纯房室结阻滞药。",
+    "subject": "pharmacology",
+    "ref": "af"
+  },
+  {
+    "id": "hf-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Which treatment specifically binds digoxin in life-threatening digoxin toxicity?",
+    "options": {
+      "A": "Vitamin K",
+      "B": "Protamine",
+      "C": "Flumazenil",
+      "D": "Digoxin immune Fab",
+      "E": "Naloxone"
+    },
+    "answer": "D",
+    "why": "Digoxin-specific antibody fragments bind free digoxin and promote removal from its cardiac target. They are used for severe toxicity with dangerous arrhythmia or other major indications.",
+    "zh": "地高辛特异性抗体片段用于严重地高辛中毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Which IV agent can provide short-term inotropic support for severe low-output cardiac failure?",
+    "options": {
+      "A": "Ivabradine",
+      "B": "Diltiazem",
+      "C": "Propranolol",
+      "D": "Verapamil",
+      "E": "Dobutamine"
+    },
+    "answer": "E",
+    "why": "Dobutamine increases β₁-mediated calcium handling and contractility. It can improve short-term output, while tachyarrhythmia and increased oxygen demand limit use.",
+    "zh": "多巴酚丁胺可短期增强收缩、提高低输出状态的心排量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Why should low-dose dopamine not be prescribed solely to prevent AKI?",
+    "options": {
+      "A": "Renal vasodilation has not established a kidney-protection benefit",
+      "B": "It always blocks renal D₁ receptors",
+      "C": "It reliably normalizes filtration during complete obstruction",
+      "D": "It is a selective carbonic anhydrase inhibitor",
+      "E": "Its only action is direct potassium removal"
+    },
+    "answer": "A",
+    "why": "An increase in renal flow or urine output does not establish preservation of kidney function. Dopamine also adds arrhythmia and hemodynamic risks.",
+    "zh": "所谓肾剂量多巴胺不能可靠预防 AKI。",
+    "subject": "pharmacology",
+    "ref": "aki"
+  },
+  {
+    "id": "hf-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which factor makes milrinone accumulation and toxicity more likely?",
+    "options": {
+      "A": "Normal sinus rhythm",
+      "B": "Short exposure at an adjusted dose",
+      "C": "Normal kidney function",
+      "D": "Substantial renal impairment",
+      "E": "Preserved blood pressure"
+    },
+    "answer": "D",
+    "why": "Milrinone is predominantly renally cleared. Reduced clearance prolongs its inodilator effect and increases concern for hypotension and ventricular arrhythmia.",
+    "zh": "米力农主要经肾清除，肾功能下降时需调整用药并监测低压及心律失常。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Levosimendan is used for which pharmacologic objective in selected acute cardiac failure settings?",
+    "options": {
+      "A": "Permanently ablating an accessory pathway",
+      "B": "Replacing anticoagulation in atrial fibrillation",
+      "C": "Blocking intestinal cholesterol uptake",
+      "D": "Increasing contractile performance through calcium sensitization",
+      "E": "Removing potassium directly from the body"
+    },
+    "answer": "D",
+    "why": "Levosimendan sensitizes troponin C to calcium and also causes vasodilation. Selection requires adequate pressure and consideration of hypotension and arrhythmia.",
+    "zh": "左西孟旦通过钙增敏增强收缩，同时可扩血管。",
+    "subject": "pharmacology"
   }
 ]

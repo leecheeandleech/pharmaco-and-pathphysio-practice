@@ -288,5 +288,314 @@
     "why": "Urinary alkalinization creates ion trapping of the weak acid and limits tubular reabsorption. Hypokalemia can promote renal hydrogen ion secretion and make the urine pH goal difficult to reach. Severe features or failure of elimination require separate escalation assessment.",
     "zh": "碱性尿使弱酸性水杨酸解离并滞留于尿液。低钾可加强肾排氢、妨碍碱化，须同时监测和处理。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which low-dose agent is used for irreversible platelet inhibition in appropriate cardiovascular prevention settings?",
+    "options": {
+      "A": "Meloxicam",
+      "B": "Acetaminophen",
+      "C": "Aspirin",
+      "D": "Celecoxib",
+      "E": "Nabumetone"
+    },
+    "answer": "C",
+    "why": "Aspirin irreversibly acetylates platelet COX-1 and reduces thromboxane formation. Cardiovascular use requires an indication and assessment of bleeding risk.",
+    "zh": "低剂量阿司匹林不可逆抑制血小板 COX-1，用于有适应证的抗血小板治疗。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which analgesic should generally be avoided in a child with influenza because of Reye syndrome risk?",
+    "options": {
+      "A": "Ibuprofen",
+      "B": "Naproxen",
+      "C": "Aspirin",
+      "D": "Acetaminophen",
+      "E": "Diclofenac"
+    },
+    "answer": "C",
+    "why": "Salicylate exposure during childhood viral illness is associated with Reye syndrome. This restriction differs from specific specialist-directed pediatric indications.",
+    "zh": "儿童病毒感染通常避免阿司匹林，以防瑞氏综合征。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Ibuprofen, ketoprofen and naproxen are commonly used for which goal?",
+    "options": {
+      "A": "Prevention of rheumatoid joint destruction as sole DMARD therapy",
+      "B": "Selective inhibition of bacterial cell-wall synthesis",
+      "C": "Relief of inflammatory musculoskeletal pain",
+      "D": "Long-term suppression of urate production",
+      "E": "Rapid reversal of opioid respiratory depression"
+    },
+    "answer": "C",
+    "why": "These propionic-acid NSAIDs reduce prostaglandin-mediated pain and inflammation. Symptomatic improvement does not establish disease modification.",
+    "zh": "丙酸类 NSAID 缓解炎性疼痛，但不等同于改变病程。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which option can reduce systemic exposure when treating localized osteoarthritis pain?",
+    "options": {
+      "A": "Topical diclofenac",
+      "B": "Daily systemic corticosteroids as automatic first-line therapy",
+      "C": "Concurrent oral diclofenac and naproxen",
+      "D": "Regular oral aspirin plus ibuprofen without review",
+      "E": "High-dose oral ketorolac for several months"
+    },
+    "answer": "A",
+    "why": "Topical diclofenac can deliver NSAID effect near a painful joint with lower systemic exposure. Skin reactions and some systemic risk remain possible.",
+    "zh": "局部双氯芬酸可用于局限性骨关节炎疼痛并减少全身暴露。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Indomethacin can be used for which indication when GI, kidney and cardiovascular risks permit?",
+    "options": {
+      "A": "Treatment of hepatic encephalopathy",
+      "B": "An acute gout flare",
+      "C": "Immediate correction of severe hypovolemic hyponatremia",
+      "D": "Long-term enzymatic degradation of urate",
+      "E": "Maintenance prevention of all asthma exacerbations"
+    },
+    "answer": "B",
+    "why": "Indomethacin suppresses acute inflammation through COX inhibition. It relieves a flare but does not lower the long-term urate crystal burden.",
+    "zh": "吲哚美辛可治疗急性痛风炎症，不负责长期降尿酸。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which proposed use of systemic ketorolac is inappropriate?",
+    "options": {
+      "A": "A carefully selected brief postoperative analgesic course",
+      "B": "Reviewing bleeding risk before treatment",
+      "C": "Continuous treatment of chronic arthritis pain for several weeks",
+      "D": "Assessment of kidney function before a short course",
+      "E": "Short-term adult acute-pain treatment within labeling"
+    },
+    "answer": "C",
+    "why": "Systemic ketorolac is limited to short-term adult treatment, with a combined IV, IM and oral duration of at most five days under US labeling. GI bleeding and renal toxicity drive this restriction.",
+    "zh": "酮咯酸系统用药仅限短期，US 标签总疗程不超过 5 天。",
+    "subject": "pharmacology",
+    "ref": "ketorolac-label"
+  },
+  {
+    "id": "inf-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which history contraindicates systemic ketorolac?",
+    "options": {
+      "A": "A healed skin abrasion",
+      "B": "Previous peptic ulcer bleeding",
+      "C": "Normal renal function",
+      "D": "Stable seasonal rhinitis",
+      "E": "Brief postoperative pain without bleeding risk"
+    },
+    "answer": "B",
+    "why": "Ketorolac is contraindicated with a history of peptic ulcer disease or GI bleeding. Advanced renal impairment and volume depletion are additional major restrictions.",
+    "zh": "既往消化性溃疡或胃肠出血是酮咯酸禁忌。",
+    "subject": "pharmacology",
+    "ref": "ketorolac-label"
+  },
+  {
+    "id": "inf-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Piroxicam and tenoxicam are long-acting NSAIDs. Which risk remains important?",
+    "options": {
+      "A": "GI ulceration and bleeding",
+      "B": "Permanent elimination of platelet effects",
+      "C": "Selective absence of cardiovascular effects",
+      "D": "Predictable protection from NSAID-induced kidney injury",
+      "E": "Loss of all anti-inflammatory efficacy because of long half-life"
+    },
+    "answer": "A",
+    "why": "A long duration of action does not remove prostaglandin-dependent mucosal or renal toxicity. Piroxicam, tenoxicam and meloxicam still require indication-based risk assessment.",
+    "zh": "长效昔康类仍有胃肠、肾及心血管风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Does prodrug status make sulindac or nabumetone suitable during active GI bleeding?",
+    "options": {
+      "A": "Yes, hepatic conversion guarantees renal safety",
+      "B": "Yes, activation permanently eliminates COX inhibition",
+      "C": "Yes, all prodrugs selectively protect platelets",
+      "D": "Yes, both directly neutralize gastric acid",
+      "E": "No, their active NSAID metabolites retain bleeding and mucosal risks"
+    },
+    "answer": "E",
+    "why": "Conversion to an active metabolite changes kinetics, not the fundamental NSAID hazards. Active bleeding remains a strong reason to avoid routine systemic NSAID treatment.",
+    "zh": "前药仍产生有活性的 NSAID，不能据此认为活动性出血时安全。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s10",
+    "type": "s",
+    "context": "",
+    "prompt": "What can favor celecoxib over a traditional nonselective NSAID in an otherwise suitable patient?",
+    "options": {
+      "A": "Irreversible platelet inhibition equivalent to low-dose aspirin",
+      "B": "Lower risk of some upper-GI injury",
+      "C": "Absence of cardiovascular thrombotic risk",
+      "D": "Complete prevention of acute kidney injury",
+      "E": "No need to review concomitant anticoagulation"
+    },
+    "answer": "B",
+    "why": "COX-2 selectivity can reduce some GI harm. Meloxicam and etodolac are preferential agents, while celecoxib is more selective. Kidney and cardiovascular risks still influence selection.",
+    "zh": "COX-2 选择性可减少部分胃肠损伤，但肾及血栓风险仍需评估。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s11",
+    "type": "s",
+    "context": "",
+    "prompt": "Which statement is appropriate when studying etoricoxib and valdecoxib from a lecture list?",
+    "options": {
+      "A": "COX-2 selectivity guarantees safety in coronary disease",
+      "B": "These drugs replace aspirin for platelet inhibition",
+      "C": "Historical lecture inclusion proves current availability",
+      "D": "Every listed COX-2 agent is approved in every country",
+      "E": "Agent-specific cardiovascular risk and local authorization must be checked"
+    },
+    "answer": "E",
+    "why": "The guide includes both region-dependent and historical COX-2 examples. Pharmacologic classification does not establish current authorization or suitability for a patient with vascular risk.",
+    "zh": "课程中的地区性或历史 COX-2 药不能直接视为当前可用且普遍适合。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s12",
+    "type": "s",
+    "context": "",
+    "prompt": "Mefenamic acid and flufenamic acid belong to which therapeutic group in the guide?",
+    "options": {
+      "A": "Antibodies for eosinophilic asthma",
+      "B": "Biologic DMARDs for erosive arthritis",
+      "C": "Antimuscarinics for motion sickness",
+      "D": "Xanthine oxidase inhibitors for chronic gout",
+      "E": "NSAIDs used for analgesic and anti-inflammatory effects"
+    },
+    "answer": "E",
+    "why": "Fenamates inhibit prostaglandin synthesis and share NSAID indications and hazards. GI and renal risks require the same clinical attention as other systemic NSAIDs.",
+    "zh": "芬那酸类属于 NSAID，保留镇痛抗炎作用及胃肾风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s13",
+    "type": "s",
+    "context": "",
+    "prompt": "Why are phenylbutazone and oxyphenbutazone mainly historical examples in human anti-inflammatory therapy?",
+    "options": {
+      "A": "Serious hematologic and other toxicity limits their use",
+      "B": "They have no anti-inflammatory action",
+      "C": "They are first-line biologic disease modifiers",
+      "D": "They are purely local antacids",
+      "E": "They selectively remove urate crystals without toxicity"
+    },
+    "answer": "A",
+    "why": "The pyrazolone examples carry important marrow and other systemic toxicity. Their historical efficacy does not support routine modern selection.",
+    "zh": "保泰松和羟布宗的严重血液等毒性限制临床使用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s14",
+    "type": "s",
+    "context": "",
+    "prompt": "Which agent treats pain and fever with relatively weak peripheral anti-inflammatory activity?",
+    "options": {
+      "A": "Naproxen",
+      "B": "Diclofenac",
+      "C": "Indomethacin",
+      "D": "Acetaminophen",
+      "E": "Piroxicam"
+    },
+    "answer": "D",
+    "why": "Acetaminophen is mainly analgesic and antipyretic. It is not a substitute for a DMARD or substantial anti-inflammatory treatment, and excessive dosing causes liver injury.",
+    "zh": "对乙酰氨基酚主要解热镇痛，过量可肝毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s15",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is an antidote for acetaminophen overdose?",
+    "options": {
+      "A": "N-acetylcysteine",
+      "B": "Carbocisteine",
+      "C": "Dornase alfa",
+      "D": "Guaifenesin",
+      "E": "Bromhexine"
+    },
+    "answer": "A",
+    "why": "N-acetylcysteine supports glutathione availability and detoxification of the reactive metabolite NAPQI. Timing and overdose assessment determine treatment urgency.",
+    "zh": "NAC 补充谷胱甘肽相关防御，促进 NAPQI 解毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s16",
+    "type": "s",
+    "context": "",
+    "prompt": "Which setting makes systemic NSAID use especially hazardous to renal perfusion?",
+    "options": {
+      "A": "A short musculoskeletal complaint without renal risk",
+      "B": "A localized joint complaint with preserved renal function",
+      "C": "Normal perfusion without interacting medication",
+      "D": "Normal potassium and stable blood pressure",
+      "E": "Volume depletion while taking a diuretic and an ACE inhibitor"
+    },
+    "answer": "E",
+    "why": "NSAIDs remove compensatory afferent arteriolar dilation. Diuresis lowers perfusion while ACE inhibition dilates the efferent arteriole, compounding filtration loss.",
+    "zh": "利尿、RAAS 阻断及 NSAID 的入球效应可叠加导致 AKI。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s17",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug should generally be avoided in aspirin-exacerbated respiratory disease?",
+    "options": {
+      "A": "Salbutamol",
+      "B": "Ipratropium",
+      "C": "Budesonide",
+      "D": "Montelukast",
+      "E": "Ibuprofen"
+    },
+    "answer": "E",
+    "why": "Cross-reacting COX-1 inhibitors can provoke bronchospasm and upper-airway symptoms in this phenotype. A previous respiratory reaction should guide analgesic selection.",
+    "zh": "阿司匹林加重性呼吸道病常对其他 COX-1 抑制剂交叉反应。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-s18",
+    "type": "s",
+    "context": "",
+    "prompt": "Which routine analgesic exposure is concerning from about 20 weeks of pregnancy onward because of fetal renal effects?",
+    "options": {
+      "A": "Inhaled budesonide for asthma",
+      "B": "Appropriately indicated prenatal iron",
+      "C": "Systemic NSAIDs such as naproxen",
+      "D": "Lactulose for a suitable indication",
+      "E": "Oral rehydration solution"
+    },
+    "answer": "C",
+    "why": "NSAIDs can impair fetal renal function and cause oligohydramnios from about 20 weeks. Later gestation adds ductal risks. Specific low-dose obstetric aspirin indications require separate assessment.",
+    "zh": "孕约 20 周后 NSAID 可影响胎肾和羊水，特定低剂量产科阿司匹林适应证另论。",
+    "subject": "pharmacology",
+    "ref": "nsaid"
   }
 ]

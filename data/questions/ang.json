@@ -253,5 +253,159 @@
     "why": "The pressure gradient is about 76 − 22 = 54 mm Hg before and 55 − 11 = 44 mm Hg after. Reduced filling pressure can lower wall stress and demand even while a larger systemic pressure fall reduces the estimated perfusion gradient.",
     "zh": "估算舒张灌注压从 54 降至 44 mm Hg。硝酸酯可减壁应力及耗氧，但过大的动脉压下降仍可能使冠脉灌注压下降。",
     "subject": "pathophysiology"
+  },
+  {
+    "id": "ang-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which nitrate formulation is suitable for rapid relief of an acute anginal episode?",
+    "options": {
+      "A": "Transdermal nitroglycerin patch",
+      "B": "Sublingual nitroglycerin",
+      "C": "Extended-release isosorbide dinitrate",
+      "D": "Sustained-release oral nitroglycerin",
+      "E": "Extended-release isosorbide mononitrate"
+    },
+    "answer": "B",
+    "why": "Sublingual delivery bypasses extensive first-pass metabolism and acts within minutes. Maintenance formulations have slower onset.",
+    "zh": "舌下硝酸甘油起效快，适于急性心绞痛缓解。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is primarily used for longer-term prevention of angina?",
+    "options": {
+      "A": "IV adenosine",
+      "B": "IV lidocaine",
+      "C": "Extended-release isosorbide mononitrate",
+      "D": "Sublingual nitroglycerin as a one-time rescue dose",
+      "E": "IV magnesium sulfate"
+    },
+    "answer": "C",
+    "why": "Extended-release isosorbide mononitrate provides sustained nitrate exposure. Formulation timing and a suitable low-nitrate interval help balance control and tolerance.",
+    "zh": "缓释单硝酸异山梨酯主要用于长期预防，需注意耐受。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which recent exposure contraindicates giving a nitrate because of profound hypotension risk?",
+    "options": {
+      "A": "Guaifenesin",
+      "B": "Sildenafil",
+      "C": "Psyllium",
+      "D": "Budesonide inhalation",
+      "E": "Ezetimibe"
+    },
+    "answer": "B",
+    "why": "Nitrates increase cGMP formation while PDE5 inhibition reduces its breakdown. The combined vasodilator effect can cause severe hypotension.",
+    "zh": "硝酸酯与 PDE5 抑制剂叠加 cGMP，可能导致严重低压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which setting makes nitrate-induced preload reduction especially hazardous?",
+    "options": {
+      "A": "Stable exertional angina with adequate pressure",
+      "B": "Hypotensive right ventricular infarction",
+      "C": "Stable chronic angina requiring prophylaxis",
+      "D": "Vasospastic angina with preserved pressure",
+      "E": "Controlled hypertension"
+    },
+    "answer": "B",
+    "why": "An injured right ventricle can depend on filling pressure to maintain forward flow. Venodilation may worsen hypotension and output.",
+    "zh": "低压右室梗死依赖前负荷，硝酸酯可进一步降低心排量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which dosing principle limits tolerance to maintenance organic nitrates, including PETN?",
+    "options": {
+      "A": "Switching all doses to rapid IV boluses",
+      "B": "Routine addition of a PDE5 inhibitor",
+      "C": "Doubling the patch dose when headache appears",
+      "D": "A formulation-appropriate daily low-nitrate interval",
+      "E": "Uninterrupted maximal exposure every day"
+    },
+    "answer": "D",
+    "why": "Continuous nitrate exposure favors tolerance. A planned interval of reduced exposure supports responsiveness, with timing chosen to match symptoms and preparation.",
+    "zh": "长期硝酸酯需安排适当低暴露间期以减少耐受。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antianginal strategy directly lowers heart rate and myocardial oxygen demand?",
+    "options": {
+      "A": "A beta blocker such as metoprolol",
+      "B": "A mucoregulator such as carbocisteine",
+      "C": "A bile acid sequestrant such as colesevelam",
+      "D": "An osmotic laxative such as PEG",
+      "E": "A leukotriene blocker such as montelukast"
+    },
+    "answer": "A",
+    "why": "β blockade reduces rate and force, helping exertional angina when pressure and conduction permit. It can also prolong diastolic perfusion time.",
+    "zh": "β 阻滞降低心率和收缩力，适合特定劳力性心绞痛。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s07",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is appropriate for preventing coronary vasospastic angina?",
+    "options": {
+      "A": "Propranolol alone",
+      "B": "Digoxin",
+      "C": "Diltiazem",
+      "D": "Ivabradine alone",
+      "E": "Reserpine"
+    },
+    "answer": "C",
+    "why": "Calcium channel blockers relax coronary smooth muscle and prevent spasm. Propranolol can worsen pure vasospasm and is a poor isolated choice.",
+    "zh": "CCB 可预防冠脉痉挛，普萘洛尔单药可能加重。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s08",
+    "type": "s",
+    "context": "",
+    "prompt": "Why is immediate-release nifedipine a poor choice for abruptly treating ischemic chest pain?",
+    "options": {
+      "A": "It directly increases platelet thromboxane synthesis",
+      "B": "It invariably causes irreversible AV block",
+      "C": "It acts only after several weeks",
+      "D": "It causes complete inhibition of coronary flow in all patients",
+      "E": "Rapid hypotension and reflex tachycardia may worsen ischemia"
+    },
+    "answer": "E",
+    "why": "A rapid fall in pressure can lower coronary perfusion and trigger tachycardia. Long-acting DHP preparations have a different clinical profile.",
+    "zh": "短效硝苯地平骤降压及反射性心动过速可加重缺血。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-s09",
+    "type": "s",
+    "context": "",
+    "prompt": "Which antianginal should generally be avoided in significant HFrEF because of negative inotropy?",
+    "options": {
+      "A": "Isosorbide dinitrate with hydralazine in an eligible patient",
+      "B": "A suitable beta blocker after stabilization",
+      "C": "Amlodipine",
+      "D": "Sublingual nitroglycerin when pressure permits",
+      "E": "Verapamil"
+    },
+    "answer": "E",
+    "why": "Verapamil can depress myocardial contraction and worsen systolic failure. Its rate-slowing value does not remove this constraint.",
+    "zh": "维拉帕米负性肌力明显，显著 HFrEF 应避免。",
+    "subject": "pharmacology",
+    "ref": "hf"
   }
 ]

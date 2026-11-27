@@ -239,5 +239,110 @@
     "why": "Rifaximin acts largely in the gut and can reduce recurrence when added to lactulose in selected people with recurrent overt hepatic encephalopathy. The longitudinal endpoint is recurrence of clinical episodes, with continued evaluation for precipitating illness.",
     "zh": "显性肝性脑病反复发生时可在乳果糖基础上加利福昔明，评估是否减少临床复发，并持续处理诱因。",
     "subject": "pharmacology"
+  },
+  {
+    "id": "liv-s01",
+    "type": "s",
+    "context": "",
+    "prompt": "Which drug is a standard initial treatment for overt hepatic encephalopathy?",
+    "options": {
+      "A": "Loperamide",
+      "B": "Cholestyramine",
+      "C": "Dicyclomine",
+      "D": "Lactulose",
+      "E": "Codeine"
+    },
+    "answer": "D",
+    "why": "Lactulose acidifies colonic contents, increases ammonium trapping and promotes stool passage. Treatment also addresses triggers such as bleeding, infection and constipation.",
+    "zh": "乳果糖酸化并促进排便，减少肠源性氨吸收。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-s02",
+    "type": "s",
+    "context": "",
+    "prompt": "Which response to lactulose should prompt dose reassessment?",
+    "options": {
+      "A": "Improvement in asterixis",
+      "B": "Stable electrolytes with adequate stools",
+      "C": "A useful improvement in alertness",
+      "D": "Profuse diarrhea with dehydration and hypokalemia",
+      "E": "Effective stool passage without volume loss"
+    },
+    "answer": "D",
+    "why": "Excessive catharsis can reduce perfusion and potassium, potentially worsening encephalopathy. The aim is effective stool passage with preserved volume and electrolytes.",
+    "zh": "乳果糖过量腹泻造成失水低钾，反可恶化脑病。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-s03",
+    "type": "s",
+    "context": "",
+    "prompt": "Which poorly absorbed antibiotic is added to lactulose for suitable recurrent hepatic encephalopathy?",
+    "options": {
+      "A": "Rifaximin",
+      "B": "Trimethoprim",
+      "C": "Gentamicin",
+      "D": "Ganciclovir",
+      "E": "Clarithromycin"
+    },
+    "answer": "A",
+    "why": "Rifaximin reduces gut microbial contributions to the ammonia burden and helps prevent recurrence. Its gut-focused role differs from treatment of systemic infection.",
+    "zh": "利福昔明可加用于反复肝性脑病，减少肠源性负荷。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-s04",
+    "type": "s",
+    "context": "",
+    "prompt": "Which diuretic combination is commonly used for suitable cirrhotic ascites?",
+    "options": {
+      "A": "Amiloride plus triamterene as routine dual ENaC therapy",
+      "B": "Hydrochlorothiazide plus metolazone without volume review",
+      "C": "Mannitol plus conivaptan for every patient",
+      "D": "Spironolactone plus furosemide",
+      "E": "Acetazolamide plus high-dose potassium"
+    },
+    "answer": "D",
+    "why": "MR blockade targets secondary aldosterone-mediated retention, while the loop provides complementary natriuresis. Sodium, potassium, kidney function and volume guide adjustment.",
+    "zh": "螺内酯加呋塞米互补排钠，需监测钠钾、肾功能及容量。",
+    "subject": "pharmacology",
+    "ref": "cirr"
+  },
+  {
+    "id": "liv-s05",
+    "type": "s",
+    "context": "",
+    "prompt": "Which condition contraindicates starting terlipressin for HRS-AKI?",
+    "options": {
+      "A": "Preserved respiratory status",
+      "B": "Hypoxia or worsening respiratory symptoms",
+      "C": "A suitable HRS-AKI indication after full assessment",
+      "D": "Adequate oxygenation without ischemic disease",
+      "E": "Close monitoring in an appropriate setting"
+    },
+    "answer": "B",
+    "why": "Terlipressin carries a serious respiratory-failure warning and is contraindicated with hypoxia or worsening respiratory symptoms. Ischemic disease is another important restriction.",
+    "zh": "特利加压素有严重呼衰风险，低氧或呼吸症状恶化时禁启用。",
+    "subject": "pharmacology",
+    "ref": "terli"
+  },
+  {
+    "id": "liv-s06",
+    "type": "s",
+    "context": "",
+    "prompt": "Albumin is used after which procedure in appropriate cirrhotic patients?",
+    "options": {
+      "A": "All episodes of mild constipation",
+      "B": "Every blood test showing mildly low albumin",
+      "C": "Large-volume paracentesis",
+      "D": "Routine treatment of all oliguria regardless of congestion",
+      "E": "Every uncomplicated viral upper-respiratory infection"
+    },
+    "answer": "C",
+    "why": "Albumin can reduce circulatory dysfunction after large-volume paracentesis. Selection depends on the drained volume and clinical indication, with attention to overload.",
+    "zh": "大量放腹水后按适应证补白蛋白，预防循环障碍。",
+    "subject": "pharmacology",
+    "ref": "cirr"
   }
 ]
