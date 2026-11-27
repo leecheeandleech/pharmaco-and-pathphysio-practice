@@ -1,0 +1,348 @@
+[
+  {
+    "id": "acid-01",
+    "type": "m",
+    "context": "",
+    "prompt": "Which receptor on a parietal cell directly increases cAMP in response to histamine?",
+    "options": {
+      "A": "H1",
+      "B": "H2",
+      "C": "CCK2",
+      "D": "M3",
+      "E": "EP3"
+    },
+    "answer": "B",
+    "why": "Histamine from enterochromaffin-like cells activates H2–Gs and raises cAMP. ACh via M3 and gastrin via CCK2 raise calcium-dependent signaling and can stimulate ECL histamine release.",
+    "zh": "组胺经 H₂–Gs 升高 cAMP，乙酰胆碱及胃泌素主要经钙信号促泌酸。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "acid-02-r2",
+    "type": "m",
+    "context": "",
+    "prompt": "Which reaction helps Helicobacter pylori buffer its local environment in the gastric mucus layer?",
+    "options": {
+      "A": "Cleavage of phospholipids into lysophospholipids and free fatty acids",
+      "B": "Conversion of lactate into pyruvate by lactate dehydrogenase",
+      "C": "Hydrolysis of urea into ammonia and carbon dioxide by urease",
+      "D": "Reduction of nitrate to nitrite by nitrate reductase",
+      "E": "Conversion of bicarbonate into carbon dioxide by carbonic anhydrase"
+    },
+    "answer": "C",
+    "why": "Urease hydrolyzes urea, producing ammonia and carbon dioxide. Ammonia accepts protons, which helps buffer the bacterium’s local environment even though the stomach remains acidic. The reaction also provides the basis for detecting labeled exhaled carbon dioxide in a urea breath test.",
+    "zh": "幽门螺杆菌的脲酶水解尿素，释放氨和二氧化碳。氨接受质子，有助于局部缓冲。标记二氧化碳也是尿素呼气试验的检测依据。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "acid-03",
+    "type": "c",
+    "context": "A patient with poor kidney function develops lethargy and depressed reflexes after frequent self-treatment for heartburn. Magnesium is markedly elevated. The patient has been taking several doses each day during a week of worsening renal function. A family member brings two products that look similar on the shelf. The clinician reviews which neutralizing salt may accumulate and connect the conduction findings, weakness and depressed tendon reflexes.",
+    "prompt": "Which antacid is the likely source?",
+    "options": {
+      "A": "Calcium carbonate",
+      "B": "Aluminum hydroxide",
+      "C": "Sodium bicarbonate",
+      "D": "Famotidine",
+      "E": "Magnesium hydroxide"
+    },
+    "answer": "E",
+    "why": "Magnesium salts neutralize acid and often cause diarrhea. Reduced kidney clearance can allow accumulation. Aluminum salts tend to cause constipation, and calcium carbonate can cause hypercalcemia.",
+    "zh": "肾功能差时含镁抗酸药可蓄积致高镁，铝盐偏便秘，钙盐过量可致高钙。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-04",
+    "type": "c",
+    "context": "A man treated for nocturnal acid symptoms develops breast tenderness. His previously stable warfarin exposure increases after starting the same drug. He also reports reduced sexual function after several weeks, and the follow-up INR is above its usual range without a dose change. The symptoms began after his over-the-counter regimen changed. The clinician compares common receptor blockers by interactions and endocrine effects as well as acid suppression.",
+    "prompt": "Which drug best explains both findings?",
+    "options": {
+      "A": "Famotidine",
+      "B": "Cimetidine",
+      "C": "Calcium carbonate",
+      "D": "Misoprostol",
+      "E": "Sucralfate"
+    },
+    "answer": "B",
+    "why": "Cimetidine suppresses histamine-mediated secretion through H2 blockade and inhibits multiple cytochrome P450 enzymes. It also has antiandrogenic effects. Famotidine has substantially fewer of these interactions.",
+    "zh": "西咪替丁阻断 H₂，也可抑制多种 CYP 并有抗雄激素作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-05",
+    "type": "c",
+    "context": "A patient with intermittent nocturnal reflux initially responds to an over-the-counter H2 blocker but obtains less suppression during repeated nightly dosing. Her initial improvement occurred on the first few nights. Adherence and timing are unchanged, but symptoms return during the second week and the measured acid effect is smaller. There is no new offending medication or increase in late meals. The comparison concerns a class effect during repeated dosing.",
+    "prompt": "Which phenomenon best explains the course?",
+    "options": {
+      "A": "Loss of gastric carbon dioxide due to intestinal chelation",
+      "B": "Activation of CYP2C19 by a bismuth salt",
+      "C": "Permanent stimulation of vagal muscarinic transmission by the drug",
+      "D": "Tolerance to sustained H2-receptor blockade",
+      "E": "Irreversible loss of all proton pumps"
+    },
+    "answer": "D",
+    "why": "With repeated H2 antagonist dosing, acid suppression can diminish from tolerance. H2 blockade is especially effective against histamine-dependent basal nocturnal secretion early in treatment.",
+    "zh": "连续使用 H₂ 拮抗药可发生耐受，初期对夜间基础泌酸作用较明显。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-06",
+    "type": "c",
+    "context": "A patient takes enteric-coated omeprazole at bedtime long after eating and reports inconsistent relief. The clinician asks him to align dosing with a meal. He takes the conventional delayed-release capsule reliably. The prescriber explains that absorption must occur before the drug reaches its target, and that the target's availability varies around food intake. The patient is asked to connect the brief plasma exposure with the conditions in activated parietal cells.",
+    "prompt": "Which feature makes the timing relevant?",
+    "options": {
+      "A": "Immediate acid neutralization by unabsorbed omeprazole in the lumen",
+      "B": "Requirement for simultaneous binding to the basolateral H2 receptor",
+      "C": "Acid activation in secretory canaliculi of active parietal cells",
+      "D": "Direct stimulation of the mucus barrier by a prostaglandin analogue",
+      "E": "Reversible competition with cytosolic ATP in a resting pump"
+    },
+    "answer": "C",
+    "why": "After absorption, an acid-activated PPI concentrates in active secretory canaliculi and covalently inactivates proton pumps. Conventional PPIs are usually given before meals to align exposure with pump recruitment.",
+    "zh": "常规 PPI 餐前用药有利于遇到进餐激活的质子泵。泵共价失活使作用超过血浆半衰期。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-07",
+    "type": "c",
+    "context": "A patient on clopidogrel after coronary stenting needs gastroprotection. The team selects pantoprazole over omeprazole to reduce a relevant metabolic interaction. The ulcer risk remains substantial, and the goal is to preserve needed acid suppression and avoid unnecessarily interfering with antiplatelet activity. The pharmacist identifies a conversion step required for activity of the antiplatelet drug and compares the two proposals for the most relevant enzyme interaction.",
+    "prompt": "Which process is most affected by omeprazole?",
+    "options": {
+      "A": "CYP2C19-dependent activation of clopidogrel",
+      "B": "Conversion of clopidogrel into aspirin by the proton pump",
+      "C": "Renal secretion of intact clopidogrel by NKCC2",
+      "D": "Platelet thromboxane receptor activation by clopidogrel",
+      "E": "Mucosal binding of clopidogrel by gastric bicarbonate"
+    },
+    "answer": "A",
+    "why": "Clopidogrel requires metabolic activation, including CYP2C19. Omeprazole can inhibit this step. A PPI with less effect on CYP2C19 may be selected when acid protection is indicated.",
+    "zh": "奥美拉唑可抑制 CYP2C19 并减少氯吡格雷活化，需考虑 PPI 间相互作用差异。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which electrolyte abnormality is recognized during prolonged proton pump inhibitor therapy and can present with muscle cramps?",
+    "options": {
+      "A": "Acute hyperkalemia from mineralocorticoid blockade",
+      "B": "Hypercalcemia from thyroid hormone release",
+      "C": "Hypomagnesemia during sustained therapy",
+      "D": "Symptomatic hypernatremia from sodium bicarbonate overload",
+      "E": "Hypermagnesemia from absorption of the PPI as a magnesium antacid"
+    },
+    "answer": "C",
+    "why": "Hypomagnesemia is a recognized adverse effect in some long-term PPI users. Sustained acid suppression can also affect nutrient and drug absorption and raises the risk of some enteric infections.",
+    "zh": "长期 PPI 可伴低镁，胃内 pH 改变也可影响部分药物、营养素吸收和肠道感染风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-09",
+    "type": "c",
+    "context": "A clinician selects an acid-suppressant that acts rapidly, is stable in gastric acid, and reversibly competes with potassium at the luminal face of the proton pump. The clinician compares the drug with conventional PPIs that require conversion to a reactive intermediate. Both classes ultimately reduce proton pumping, but in this case rapid first-dose suppression is desired. The patient asks how the inhibitor can bind at a luminal ion site without covalent activation.",
+    "prompt": "Which drug has this mechanism?",
+    "options": {
+      "A": "Famotidine",
+      "B": "Esomeprazole",
+      "C": "Sucralfate",
+      "D": "Pantoprazole",
+      "E": "Vonoprazan"
+    },
+    "answer": "E",
+    "why": "Vonoprazan is a potassium-competitive acid blocker. It inhibits the same pump targeted by PPIs but binds reversibly at the potassium pathway and needs no acid activation.",
+    "zh": "伏诺拉生在管腔侧与钾竞争且无需酸活化，故可较快抑酸。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-10",
+    "type": "c",
+    "context": "A patient with multiple distal duodenal ulcers, secretory diarrhea, fasting hypergastrinemia and a low gastric pH is diagnosed with a gastrinoma. She has also had recurrent ulcers despite routine antacids. Endoscopy shows involvement beyond the duodenal bulb and testing confirms ongoing acid hypersecretion. The immediate pharmacologic priority is inhibition of gastric output downstream of the excessive stimulatory signal while the underlying tumor is assessed.",
+    "prompt": "Which drug best provides potent sustained acid suppression among these choices?",
+    "options": {
+      "A": "Lansoprazole",
+      "B": "Aluminum hydroxide",
+      "C": "Standard-dose famotidine",
+      "D": "Misoprostol alone",
+      "E": "Sucralfate alone"
+    },
+    "answer": "A",
+    "why": "Acid hypersecretion in Zollinger–Ellison syndrome is treated with potent proton pump inhibition. PPIs block the final secretory step despite upstream gastrin stimulation.",
+    "zh": "胃泌素瘤造成强烈泌酸，PPI 阻断末端质子泵，是抑酸治疗核心。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-11",
+    "type": "c",
+    "context": "A patient with a history of NSAID ulcer is offered a preventive agent that replaces prostaglandin signaling. She reports that she is pregnant. She has been advised to review her NSAID exposure and discuss her prior ulcer before beginning any new medication. The pharmacist checks the proposed drug's mechanism and explains that an effect used in reproductive care creates a safety issue when the same drug is used for gastric protection.",
+    "prompt": "Which drug is unsuitable for ulcer prophylaxis in this situation because it stimulates uterine contraction?",
+    "options": {
+      "A": "Sucralfate",
+      "B": "Famotidine",
+      "C": "Pantoprazole",
+      "D": "Calcium carbonate",
+      "E": "Misoprostol"
+    },
+    "answer": "E",
+    "why": "Misoprostol is a PGE1 analogue that helps restore mucus, bicarbonate and mucosal blood flow. It can cause diarrhea, cramps and uterine contractions, which makes pregnancy a contraindication for NSAID-ulcer prevention.",
+    "zh": "米索前列醇为 PGE₁ 类似物，可保护胃黏膜，但也促宫缩，妊娠时禁用于 NSAID 溃疡预防。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-12",
+    "type": "c",
+    "context": "A patient with a duodenal ulcer receives a medication that polymerizes in acid and adheres to the ulcer surface. He also has advanced kidney disease and takes several oral medicines. He is counseled to avoid taking the product at the same time as several important tablets. Symptom relief reflects formation of a local protective film over the lesion. In renal impairment the team also reviews systemic retention of a constituent even though the therapeutic action is local.",
+    "prompt": "Which medication raises concern about aluminum accumulation and drug binding?",
+    "options": {
+      "A": "Bismuth subcitrate",
+      "B": "Sucralfate",
+      "C": "Tegoprazan",
+      "D": "Rebamipide",
+      "E": "Omeprazole"
+    },
+    "answer": "B",
+    "why": "Sucralfate creates an adherent local barrier against acid and pepsin. It contains aluminum, which may accumulate in kidney impairment, and can bind other oral drugs.",
+    "zh": "硫糖铝在酸性条件下形成局部覆盖层。肾功能差可蓄积铝，且会影响其他口服药吸收。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-13",
+    "type": "nsaidbleed",
+    "context": "",
+    "prompt": "Which loss of defense most directly links naproxen to this ulcer?",
+    "options": {
+      "A": "Reduced prostaglandin-dependent mucus, bicarbonate and mucosal blood flow",
+      "B": "Direct pyloric relaxation from V2 blockade",
+      "C": "Increased endogenous prostacyclin and reduced gastric motility",
+      "D": "Increased epithelial tight-junction repair",
+      "E": "Reduced bacterial urease activity and ammonia production"
+    },
+    "answer": "A",
+    "why": "NSAID-mediated COX inhibition reduces protective PGE2 and prostacyclin. H. pylori can add injury through local colonization and inflammation, so addressing both contributors matters.",
+    "zh": "萘普生抑制前列腺素合成，使黏液、HCO₃⁻ 和血流保护下降，幽门螺杆菌可进一步增加风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-14",
+    "type": "nsaidbleed",
+    "context": "Endoscopic hemostasis of the high-risk duodenal lesion is successful.",
+    "prompt": "Which pharmacologic intervention best supports clot stability and reduces early rebleeding?",
+    "options": {
+      "A": "High-dose proton pump inhibition",
+      "B": "A scheduled stimulant laxative",
+      "C": "Routine IV tranexamic acid as a replacement for acid suppression",
+      "D": "Domperidone monotherapy",
+      "E": "Oral calcium carbonate alone with each meal"
+    },
+    "answer": "A",
+    "why": "High-dose PPI after hemostasis reduces acid exposure at the lesion and lowers rebleeding risk. Resuscitation and endoscopic therapy address hemodynamics and the source directly.",
+    "zh": "高危溃疡内镜止血后给予高剂量 PPI，可改善局部酸环境并降低再出血风险。",
+    "ref": "ugi",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-15",
+    "type": "nsaidbleed",
+    "context": "The patient has never been treated for H. pylori and susceptibility is unavailable. Consider the empiric first-line ACG approach.",
+    "prompt": "Which regimen is the optimized bismuth quadruple regimen?",
+    "options": {
+      "A": "Famotidine, bismuth, doxycycline and ciprofloxacin for 3 days",
+      "B": "PPI, bismuth, amoxicillin and clarithromycin for 7 days",
+      "C": "Vonoprazan, aluminum hydroxide and tetracycline alone for 7 days",
+      "D": "PPI, sucralfate, and clarithromycin alone for 5 days",
+      "E": "PPI, bismuth, tetracycline and metronidazole for 14 days"
+    },
+    "answer": "E",
+    "why": "Optimized BQT combines a PPI, bismuth, tetracycline and metronidazole for 14 days. Clarithromycin-based therapy requires particular attention to susceptibility. Symptoms alone cannot establish eradication.",
+    "zh": "按 ACG 经验方案可选 14 天优化铋剂四联。克拉霉素方案需考虑药敏及耐药。",
+    "ref": "hp",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-16",
+    "type": "c",
+    "context": "A patient feels well after completing H. pylori therapy. She still takes a PPI and requests a test of cure. She completed the prescribed regimen two weeks ago and has no further pain. The gastroenterologist wants an active-infection test after enough time for suppression from treatment to resolve. The team plans the acid-suppressant hold safely and distinguishes eradication from symptomatic improvement.",
+    "prompt": "Which approach provides an appropriate assessment?",
+    "options": {
+      "A": "Repeat H. pylori IgG after one week off antacids",
+      "B": "Serum IgG at the end of antibiotics while still on PPI",
+      "C": "Stool antigen test at least 4 weeks after antibiotics and at least 2 weeks off PPI",
+      "D": "Urea breath test the next morning without holding PPI",
+      "E": "Symptom improvement alone"
+    },
+    "answer": "C",
+    "why": "Urea breath and stool antigen tests detect ongoing infection. Waiting after antimicrobial treatment and briefly holding a PPI or P-CAB helps reduce false negatives. Serology may remain positive after clearance.",
+    "zh": "至少停抗菌药 4 周并停 PPI 或 P-CAB 2 周后，可用粪抗原或尿素呼气试验确认根除。",
+    "ref": "hp",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-17",
+    "type": "c",
+    "context": "A new ulcer protocol includes tranexamic acid for all gastrointestinal bleeds. The team reviews the HALT-IT randomized trial before adoption. The proposal comes from data in trauma rather than from a proven benefit in this bleeding population. The group compares mortality attributable to bleeding, thromboembolic outcomes and the need for endoscopic treatment before recommending changes to their care pathway.",
+    "prompt": "Which finding best supports omitting routine use for this purpose?",
+    "options": {
+      "A": "Rebleeding was eliminated but platelet count fell in every patient",
+      "B": "Effect was established only in H. pylori–positive peptic ulcers",
+      "C": "Only prophylactic use in stable dyspepsia was studied",
+      "D": "Bleeding mortality did not improve and venous thromboembolism increased",
+      "E": "Endoscopic hemostasis became unnecessary in the active arm"
+    },
+    "answer": "D",
+    "why": "HALT-IT found no reduction in death due to bleeding and observed more venous thromboembolic events with the studied tranexamic acid regimen. The result supports cause-specific treatment and endoscopic management.",
+    "zh": "HALT-IT 未显示氨甲环酸降低消化道出血死亡，且静脉血栓栓塞增加，故不作常规治疗。",
+    "ref": "halt",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-x01",
+    "type": "x-acid",
+    "context": "After acute treatment she still needs a PPI. The cardiology team asks for an option that limits inhibition of the enzyme contributing to clopidogrel activation.",
+    "prompt": "Which choice best fits that interaction concern?",
+    "options": {
+      "A": "Pantoprazole",
+      "B": "Esomeprazole",
+      "C": "Sucralfate as the only acid suppression for high-risk secondary prevention",
+      "D": "Omeprazole",
+      "E": "Cimetidine as an interchangeable proton pump inhibitor"
+    },
+    "answer": "A",
+    "why": "Clopidogrel uses CYP2C19 among its activation pathways. Omeprazole and esomeprazole have more potential to inhibit that step. Pantoprazole can provide PPI acid suppression with less effect on clopidogrel activation. The coronary and GI indications both matter to the plan.",
+    "zh": "氯吡格雷活化需要 CYP2C19 参与。需用 PPI 保护时，泮托拉唑较少干扰该通路。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-x02",
+    "type": "x-acid",
+    "context": "The patient is eligible for the standard empiric bismuth-based regimen. Her earlier macrolide courses and unavailable susceptibility data are relevant to the choice.",
+    "prompt": "Which plan best matches the stated regimen and objective?",
+    "options": {
+      "A": "Tetracycline alone continued until a negative serum IgG",
+      "B": "Fourteen days of acid suppression with a PPI, bismuth, tetracycline and metronidazole",
+      "C": "Fourteen days of PPI, amoxicillin and clarithromycin selected solely because symptoms already improved",
+      "D": "Bismuth alone until the stool turns dark, then indefinite PPI",
+      "E": "Seven days of omeprazole and clarithromycin alone"
+    },
+    "answer": "B",
+    "why": "Optimized bismuth quadruple therapy uses four agents for 14 days when selected for empiric treatment. Prior macrolide exposure and unknown susceptibility weaken the rationale for empiric clarithromycin-based therapy. Acid suppression supports healing and eradication but needs the antimicrobial components.",
+    "zh": "经验性优化铋剂四联包括 PPI、铋剂、四环素和甲硝唑 14 天。既往大环内酯暴露和未知药敏使经验性克拉霉素方案不合适。",
+    "ref": "hp",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "acid-x03",
+    "type": "x-acid",
+    "context": "At a follow-up immediately after treatment, she feels well and has a negative stool antigen while still on her PPI. At a later point the team can safely arrange a temporary PPI hold.",
+    "prompt": "Which approach best addresses the potential false-negative result?",
+    "options": {
+      "A": "Repeat with stool antigen or urea breath testing at least four weeks after antibiotics and bismuth and two weeks off PPI",
+      "B": "Use her return to regular stool color as the eradication test",
+      "C": "Repeat serum IgG a week later because it rapidly becomes negative after eradication",
+      "D": "Accept the immediate result because symptom resolution establishes bacterial clearance",
+      "E": "Restart antibiotics and repeat stool testing the following day"
+    },
+    "answer": "A",
+    "why": "Recent antimicrobials or bismuth and ongoing PPI use can suppress the organism enough to create false-negative active-infection tests. Allowing the stated washouts improves interpretation. Symptom improvement can reflect ulcer healing even before eradication is confirmed.",
+    "zh": "抗菌药和铋剂停至少 4 周，并停 PPI 至少 2 周后行粪抗原或呼气试验，早期阴性可能是假阴性。",
+    "ref": "hp",
+    "subject": "pharmacology"
+  }
+]

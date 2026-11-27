@@ -1,0 +1,172 @@
+[
+  {
+    "id": "cvi-01",
+    "type": "c",
+    "context": "A patient taking digoxin has increasing nausea and ventricular ectopy shortly after amiodarone is added. Kidney function and serum potassium are unchanged. A repeat concentration, sampled at an appropriate interval after dosing, is appreciably higher than the previous baseline. The dose and schedule of digoxin have not changed. The team wants to separate an increase in drug exposure from pharmacodynamic potentiation of AV nodal slowing at unchanged exposure.",
+    "prompt": "Which interaction most directly raises digoxin exposure?",
+    "options": {
+      "A": "Increased metabolism by CYP3A4",
+      "B": "Binding of digoxin to bile acids in the gut",
+      "C": "Inhibition of P-glycoprotein handling of digoxin",
+      "D": "Induction of intestinal P-glycoprotein mediated efflux",
+      "E": "Competitive antagonism at the digoxin binding site"
+    },
+    "answer": "C",
+    "why": "Amiodarone can inhibit P-glycoprotein and increase digoxin exposure. Verapamil and quinidine are other important digoxin interactions. Both drug level and cardiac effects deserve attention.",
+    "zh": "胺碘酮抑制 P-糖蛋白，可升高地高辛暴露。维拉帕米和奎尼丁也可发生相互作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-02",
+    "type": "c",
+    "context": "A patient on lisinopril has resistant hypertension and is started on spironolactone. His eGFR is 28 mL/min/1.73 m². He has no potassium supplement or recent increase in dietary intake. The additional agent improves pressure, but both prescriptions reduce effective aldosterone signaling at different points in the same pathway. The clinician schedules repeat kidney and electrolyte studies because filtration is already reduced.",
+    "prompt": "Which laboratory change is most likely from the combination?",
+    "options": {
+      "A": "Rise in hematocrit from erythropoietin stimulation",
+      "B": "Fall in potassium with metabolic alkalosis",
+      "C": "Isolated fall in triglycerides",
+      "D": "Rise in potassium",
+      "E": "Rise in calcium from loop transport blockade"
+    },
+    "answer": "D",
+    "why": "ACE inhibition decreases aldosterone release and MR blockade reduces the action of remaining aldosterone. Reduced kidney function amplifies the risk of potassium retention.",
+    "zh": "ACE 抑制剂减醛固酮释放，MR 拮抗剂减其作用，肾功能差时合用高钾风险更大。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-03-r2",
+    "type": "c",
+    "context": "A 63-year-old woman taking amlodipine develops symmetrical ankle swelling after a dose increase. It is most visible late in the day. She has no dyspnea, her jugular venous pressure is normal, and her morning weight and kidney function are stable. Her blood pressure remains above goal. The clinician lowers the amlodipine dose and adds an ACE inhibitor as a complementary agent.",
+    "prompt": "Which change best accounts for the ankle swelling before the regimen is adjusted?",
+    "options": {
+      "A": "Loss of plasma oncotic pressure from urinary albumin wasting",
+      "B": "Reduced capillary filtration from increased systemic venous capacitance",
+      "C": "Expansion of circulating volume from increased renal sodium retention",
+      "D": "Increased capillary hydrostatic pressure from preferential precapillary arteriolar dilation",
+      "E": "Increased endothelial permeability from bradykinin accumulation"
+    },
+    "answer": "D",
+    "why": "Amlodipine dilates precapillary arterioles more than postcapillary venules. The resulting rise in capillary hydrostatic pressure favors dependent fluid filtration even with stable total volume. Using a lower DHP dose with a complementary ACE inhibitor can preserve blood pressure control and reduce the edema. Bradykinin-mediated angioedema has a different presentation.",
+    "zh": "二氢吡啶类优先扩张毛细血管前小动脉，使毛细血管静水压和依赖部位滤过增加。可通过降低 DHP 剂量并采用互补机制继续控制血压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-04",
+    "type": "c",
+    "context": "A patient on sotalol starts high-dose loop diuresis and develops potassium 2.9 mEq/L, magnesium 1.2 mg/dL, and QTc prolongation. Telemetry shows widening dispersion of repolarization and brief runs of ventricular ectopy after pauses. QRS width remains near baseline. The team considers how electrolyte loss may increase susceptibility to a repolarization-prolonging drug without requiring a new fast sodium channel effect.",
+    "prompt": "Which vulnerability has the combination created?",
+    "options": {
+      "A": "Therapeutic AV nodal slowing without ventricular consequences",
+      "B": "Increased ventricular resting stability with suppressed triggered activity",
+      "C": "Shortened ventricular action potential with loss of all refractory cells",
+      "D": "Reduced repolarization reserve with early afterdepolarizations",
+      "E": "Abrupt atrial conduction block caused by enhanced vagal tone only"
+    },
+    "answer": "D",
+    "why": "Loop-related potassium and magnesium losses heighten proarrhythmic risk during IKr blockade. This favors EADs and torsades. The electrolyte loss and antiarrhythmic exposure are both modifiable.",
+    "zh": "袢利尿造成低钾、低镁，合并 IKr 阻断会减弱复极储备并诱发 EAD。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-05",
+    "type": "c",
+    "context": "A patient needs three agents for severe resistant hypertension. The final regimen includes minoxidil, a beta blocker and a loop diuretic. Blood pressure had remained high despite use of several usual classes. When the direct vasodilator was introduced, monitoring showed a fall in peripheral resistance, followed by an increase in pulse and a gain in weight. The partner drugs were chosen for those different compensatory responses.",
+    "prompt": "Which effects are addressed by the two partner drugs?",
+    "options": {
+      "A": "Aldosterone-independent hyperkalemia and bradycardia",
+      "B": "Hearing loss and tinnitus caused by minoxidil",
+      "C": "Reflex tachycardia and sodium retention",
+      "D": "Acetaminophen-related glutathione depletion and acidosis",
+      "E": "Bradykinin accumulation and cough"
+    },
+    "answer": "C",
+    "why": "The arterial dilator lowers pressure, provoking reflex adrenergic activation and salt retention. The beta blocker limits cardiac reflex activity and the loop agent controls volume.",
+    "zh": "直接扩小动脉可反射增心率并潴钠，用 β 阻断和利尿分别补偿。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-06",
+    "type": "c",
+    "context": "A patient with type 2 diabetes discusses blood pressure therapy after noticing higher triglycerides and lower HDL-C after starting a traditional nonvasodilating beta blocker. The patient has had no major change in diet, glycemic control, or weight. The clinician notes that the lipid changes by themselves cannot identify the drug and reviews the specific class added at the previous visit. The new agent lowers heart rate without directly blocking α1 receptors or increasing vasodilation.",
+    "prompt": "Which drug fits the described class and plausible contribution?",
+    "options": {
+      "A": "Prazosin",
+      "B": "Captopril",
+      "C": "Carvedilol",
+      "D": "Metoprolol",
+      "E": "Amlodipine"
+    },
+    "answer": "D",
+    "why": "Traditional nonvasodilating beta blockers can have adverse metabolic effects in some patients. Metoprolol fits the class. Triglyceride and HDL changes alone are nonspecific.",
+    "zh": "传统非扩血管型 β 阻断剂如美托洛尔可影响血脂，单凭两项变化无法确诊药因。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-07",
+    "type": "c",
+    "context": "Serum potassium is 6.8 mEq/L and QRS complexes are widening. An inhaled agent is added to the emergency bundle because it shifts extracellular potassium into cells. IV calcium is being used to stabilize cardiac excitability, and insulin with glucose is also ordered. The inhaled medication is an adjunct while plans are made for sustained potassium removal. The clinician distinguishes a rapid shift of potassium from an actual reduction in total body potassium.",
+    "prompt": "Which action links the treatment to a familiar adverse effect in asthma?",
+    "options": {
+      "A": "M3 blockade increases collecting duct potassium secretion",
+      "B": "β1 blockade increases potassium uptake by cardiomyocytes",
+      "C": "V2 blockade causes net potassium loss without changing water",
+      "D": "PDE5 inhibition raises muscle calcium influx and releases potassium",
+      "E": "β2 stimulation increases skeletal muscle Na⁺/K⁺-ATPase activity"
+    },
+    "answer": "E",
+    "why": "High-dose inhaled albuterol shifts potassium into cells and is an adjunct in emergency hyperkalemia. Membrane stabilization and potassium removal address separate immediate and sustained needs.",
+    "zh": "β2 激动促骨骼肌摄钾，可辅助降高钾，也解释哮喘大剂量使用后的低钾。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-x01",
+    "type": "x-cvi",
+    "context": "On review, the slow rate appeared within hours of the first verapamil dose, before significant changes in serum digoxin or electrolytes were documented.",
+    "prompt": "Which interaction is most likely to have produced that initial rate change?",
+    "options": {
+      "A": "Distal sodium-transport blockade by both drugs causing immediate hypokalemia",
+      "B": "Competitive antagonism of digoxin at the sodium pump by verapamil",
+      "C": "Additive pharmacodynamic depression of AV nodal transmission from verapamil and carvedilol, on top of digoxin",
+      "D": "Overlapping β₂ agonism from verapamil and carvedilol",
+      "E": "CYP3A4 induction by verapamil causing immediate loss of carvedilol effect"
+    },
+    "answer": "C",
+    "why": "Verapamil decreases calcium-dependent nodal conduction and beta blockade limits sympathetic support of the node. Digoxin adds vagal slowing. A rapid effect at unchanged exposure supports a pharmacodynamic interaction, even though later pharmacokinetic changes are possible.",
+    "zh": "维拉帕米和卡维地洛叠加抑制房室结，地高辛再增强迷走效应。早期剂量和血药未变，先考虑药效学相加。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-x02",
+    "type": "x-cvi",
+    "context": "A later digoxin measurement drawn in the usual sampling window is substantially above his baseline. The pharmacist explains why the added drug can contribute independently of renal deterioration.",
+    "prompt": "Which transport effect best fits this explanation?",
+    "options": {
+      "A": "Verapamil increases the filtered fraction of digoxin and accelerates its renal loss",
+      "B": "Verapamil binds digoxin in the intestine and promotes both absorption and clearance",
+      "C": "Verapamil induces intestinal P-glycoprotein and therefore increases digoxin absorption",
+      "D": "Verapamil inhibits P-glycoprotein-mediated handling of digoxin and can raise exposure",
+      "E": "Verapamil converts digoxin to an active CYP2D6 metabolite"
+    },
+    "answer": "D",
+    "why": "Digoxin is a P-glycoprotein substrate and verapamil can inhibit its transport, increasing circulating exposure. Reduced kidney function can compound the same effect. Neither change is required for the early additive nodal slowing.",
+    "zh": "维拉帕米抑制 P-糖蛋白可升高地高辛暴露，肾功能恶化还可叠加蓄积。早期结区抑制则可以先于血药变化。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cvi-x03",
+    "type": "x-cvi",
+    "context": "Electrolytes and drug exposure are addressed together. The team asks why low potassium makes the ventricular manifestations of digoxin toxicity more likely at a given exposure.",
+    "prompt": "Which interaction at the cardiac target best answers the question?",
+    "options": {
+      "A": "Loss of magnesium protects against ventricular calcium overload by increasing sodium-pump activity",
+      "B": "Loop-induced chloride depletion prevents digoxin from reaching cardiac cells",
+      "C": "Potassium depletion directly activates cardiac V2 signaling and blocks triggered activity",
+      "D": "Less extracellular potassium displaces digoxin from Na⁺/K⁺-ATPase",
+      "E": "Less extracellular potassium competition permits stronger digoxin binding to Na⁺/K⁺-ATPase"
+    },
+    "answer": "E",
+    "why": "Potassium normally competes with digoxin at the pump. Depletion facilitates pump inhibition and increases susceptibility to intracellular calcium loading and ventricular triggered activity. It also increases risk from other proarrhythmic exposure.",
+    "zh": "低钾减少与地高辛竞争，使泵抑制及钙超载更易发生，可解释慢房室传导之外的室性异位冲动。",
+    "subject": "pharmacology"
+  }
+]

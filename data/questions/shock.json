@@ -1,0 +1,261 @@
+[
+  {
+    "id": "shock-01",
+    "type": "c",
+    "context": "After significant acute bleeding, a patient has cool mottled extremities, tachycardia, delayed capillary refill and oliguria. MAP is still 72 mm Hg. He continues to have a narrow pulse pressure and worsening mental status. Bedside assessment shows reduced filling rather than pulmonary congestion, and measured flow is low. The team interprets the recorded pressure together with findings from the skin and kidneys instead of waiting for profound arterial hypotension.",
+    "prompt": "Which hemodynamic response can maintain pressure despite poor flow?",
+    "options": {
+      "A": "Increased systemic vascular resistance during reduced cardiac output",
+      "B": "A fall in plasma volume that directly raises venous return",
+      "C": "Increased renal perfusion from loss of sympathetic tone",
+      "D": "Unchanged cardiac output with loss of all arteriolar tone",
+      "E": "Decreased systemic vascular resistance during reduced cardiac output"
+    },
+    "answer": "A",
+    "why": "In early hemorrhage, sympathetic arteriolar constriction raises SVR and helps preserve MAP while stroke volume and peripheral flow fall. Oliguria and cool skin are perfusion clues.",
+    "zh": "休克早期可由外周阻力升高暂时维持血压，但皮肤及肾灌注已下降。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-02",
+    "type": "c",
+    "context": "A patient develops shock after an extensive anterior myocardial infarction. He has cool skin, bilateral crackles and a markedly elevated pulmonary capillary wedge pressure. Echocardiography shows a new large region of hypokinesis and a reduced forward stroke volume. Neck veins are elevated and the oxygen requirement is increasing. There is no evidence of massive bleeding or mechanical obstruction to venous return. The clinician interprets low output in the presence of high upstream pressure.",
+    "prompt": "Which primary defect explains the hemodynamic profile?",
+    "options": {
+      "A": "Reduced circulating blood volume with low filling pressure",
+      "B": "Isolated cellular oxygen use failure with preserved output",
+      "C": "Loss of left-sided filling due to tension pneumothorax",
+      "D": "Systemic vasoplegia with low resistance and initially high flow",
+      "E": "Reduced left ventricular pump function with elevated upstream filling pressure"
+    },
+    "answer": "E",
+    "why": "Cardiogenic shock from LV failure produces low forward output despite elevated left-sided filling pressure. Reflex vasoconstriction can increase SVR and worsen afterload.",
+    "zh": "大面积心梗使泵出量下降而左心充盈压升高，低灌注与肺淤血并存。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-03",
+    "type": "c",
+    "context": "After central line placement, a ventilated patient abruptly develops severe hypotension, right-sided absent breath sounds, and distended neck veins. The deterioration is abrupt and the ventilator peak pressure rises. A bedside check confirms markedly reduced movement of the affected hemithorax. Before this event the patient had stable pressure and output. The team considers which rapidly reversible mechanical problem can produce high venous pressure with poor forward flow.",
+    "prompt": "Which initiating mechanism best explains the shock?",
+    "options": {
+      "A": "IgE-mediated systemic vasodilation as the sole effect",
+      "B": "Elevated intrathoracic pressure limits venous return",
+      "C": "Left ventricular pressure overload from chronic hypertension",
+      "D": "Loss of fluid through the kidneys lowers stressed blood volume",
+      "E": "Primary renal microthrombosis lowers arterial tone"
+    },
+    "answer": "B",
+    "why": "Tension pneumothorax raises intrathoracic pressure and mechanically impairs venous return. Obstructive shock is treated by promptly relieving the obstruction while providing immediate support.",
+    "zh": "张力性气胸使胸腔压力升高，压迫静脉回流，属于梗阻性休克。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-04",
+    "type": "c",
+    "context": "A patient has wheeze, stridor, urticaria and hypotension minutes after an allergen exposure. Hives spread quickly and she has new hoarseness and poor peripheral refill. She had been comfortable and oxygenating adequately before the exposure. The team needs a drug whose vascular, cardiac and bronchial receptor effects can address more than one component of the reaction at the same time.",
+    "prompt": "Which drug provides first-line effects on vascular tone, mucosal edema and bronchospasm?",
+    "options": {
+      "A": "Oral montelukast",
+      "B": "IV diphenhydramine alone",
+      "C": "Inhaled albuterol alone",
+      "D": "Intramuscular epinephrine",
+      "E": "Subcutaneous omalizumab"
+    },
+    "answer": "D",
+    "why": "Epinephrine provides α1-mediated vasoconstriction, β1 cardiac support and β2 bronchodilation. Its combined effects address life-threatening vascular and airway manifestations of anaphylaxis.",
+    "zh": "过敏性休克首选肌内肾上腺素，α₁ 收缩血管减轻水肿，β₂ 扩张气道。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "shock-05",
+    "type": "c",
+    "context": "After a high spinal cord injury, a patient has hypotension, bradycardia and warm extremities. A major hemorrhage has been excluded. The patient has impaired motor function below the lesion and falling pressure even after circulation is reassessed. He is not tachycardic as expected for a comparable volume loss. Skin below the injury remains warm. The clinician links the cardiac and vascular findings to the loss of a shared neural response.",
+    "prompt": "Which primary mechanism explains these findings?",
+    "options": {
+      "A": "Loss of sympathetic vascular and cardiac tone",
+      "B": "Massive sympathetic discharge from reduced baroreceptor input",
+      "C": "Severe isolated LV failure with pulmonary venous congestion",
+      "D": "Sudden rise in systemic vascular resistance from unopposed α1 activation",
+      "E": "Increased aldosterone causing primary hyponatremia"
+    },
+    "answer": "A",
+    "why": "Neurogenic shock can produce vasodilation and bradycardia from interrupted sympathetic pathways. The combination of warm skin and slow pulse helps differentiate the initiating mechanism.",
+    "zh": "高位脊髓损伤撤去交感张力，血管扩张合并心动过缓，可见温暖皮肤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-06",
+    "type": "c",
+    "context": "During the early compensatory phase of controlled blood loss, capillary hydrostatic pressure decreases and there is a transient transfer of fluid into the vascular space. Temporary enhanced venous tone also moves blood out of capacitance vessels, but it is a separate response. The instructor asks how the capillary pressure change recruits additional volume in the first phase. The question concerns movement of fluid across the capillary wall rather than movement of stored blood.",
+    "prompt": "Which compensatory response directly causes that transfer?",
+    "options": {
+      "A": "A rise in precapillary blood flow that raises capillary pressure",
+      "B": "An increase in capillary permeability pushing protein into plasma",
+      "C": "Venous reservoir constriction moving stored blood as the sole cause of interstitial fluid movement",
+      "D": "A rise in postcapillary resistance with plasma filtration into tissue",
+      "E": "Interstitial fluid recruitment from a fall in capillary hydrostatic pressure"
+    },
+    "answer": "E",
+    "why": "The course calls inward movement of interstitial fluid autoinfusion. Venoconstriction also reduces venous capacitance and mobilizes blood from reservoirs, a separate response termed autotransfusion.",
+    "zh": "毛细血管静水压降低促回吸组织液为自身输液，静脉收缩动员储存血为自身输血。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-07",
+    "type": "c",
+    "context": "In late hypovolemic shock, local hypoxia and acidosis lower precapillary resistance while downstream resistance initially remains high. The skin is mottled and tissue edema worsens despite reduced effective circulating volume. At this stage the local vasodilatory response differs from the downstream resistance. The attending asks how this mismatch can feed back into falling output rather than help restore venous return as in early compensation.",
+    "prompt": "Which change propagates decompensation?",
+    "options": {
+      "A": "All microvascular beds maintain normal flow because arterioles dilate",
+      "B": "Reduced permeability raises effective arterial volume",
+      "C": "Capillary congestion and plasma leak further reduce venous return",
+      "D": "Complete elimination of leukocyte adhesion prevents stasis",
+      "E": "Capillary pressure falls further and persistently restores volume"
+    },
+    "answer": "C",
+    "why": "With more inflow relative to outflow, capillary pressure and pooling increase. Barrier injury permits plasma leakage and worsens circulating volume and tissue perfusion.",
+    "zh": "前阻力下降而后阻力仍高，毛细血管内淤积和渗漏可进一步减少回心血量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-08",
+    "type": "c",
+    "context": "After apparently successful restoration of MAP in prolonged shock, capillary flow in several organs remains poor. Platelets fall and fibrin microthrombi are demonstrated. Capillary refill remains very slow, and the vasopressor requirement continues despite an open large-vessel circulation. Tissue sampling reveals fibrin in small vessels and cells adherent at the microvascular surface. The team separates improvement in central pressure from restoration of perfusion at the actual exchange bed.",
+    "prompt": "Which process best accounts for the remaining perfusion defect?",
+    "options": {
+      "A": "Complete reversal of endothelial injury with pressure restoration",
+      "B": "Microvascular obstruction from thrombi, cell adhesion and swelling",
+      "C": "Persistent absence of systemic arterial pressure as the only cause",
+      "D": "Isolated proximal vasospasm proven by the normal MAP",
+      "E": "Marked increase in oxygen content of every capillary"
+    },
+    "answer": "B",
+    "why": "Macrocirculatory pressure and microvascular patency can diverge. Fibrin and platelet consumption may coexist with bleeding in DIC despite thrombosis in small vessels.",
+    "zh": "大循环压力恢复后仍可因微血栓、黏附和肿胀出现无复流，DIC 可同时出现出血。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-09",
+    "type": "c",
+    "context": "A patient with suspected septic shock has received initial fluids. The team considers whether another bolus would meaningfully increase flow. He remains oliguric after a rise in mean arterial pressure. The neck veins are difficult to assess and the team wants a reversible maneuver before exposing him to another fluid load. Measurements are made during a transient change in venous return to see whether stroke volume rises.",
+    "prompt": "Which bedside response best suggests fluid responsiveness?",
+    "options": {
+      "A": "An unchanged stroke volume during passive leg raising",
+      "B": "A static central venous pressure reading alone",
+      "C": "Increased stroke volume during passive leg raising",
+      "D": "Low urine output by itself",
+      "E": "A single elevated lactate without flow measurement"
+    },
+    "answer": "C",
+    "why": "Passive leg raising temporarily recruits venous volume. A measurable stroke volume increase identifies preload responsiveness. The decision to give further fluid also accounts for congestion and perfusion.",
+    "zh": "被动抬腿后搏出量上升提示前负荷反应性，继续补液仍需考虑淤血及灌注。",
+    "ref": "ssc",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-10",
+    "type": "septic",
+    "context": "",
+    "prompt": "Which IV vasopressor best addresses the dominant initial vascular defect?",
+    "options": {
+      "A": "Nitroglycerin",
+      "B": "Diltiazem",
+      "C": "Milrinone alone",
+      "D": "Norepinephrine",
+      "E": "Dobutamine alone"
+    },
+    "answer": "D",
+    "why": "Norepinephrine raises vascular tone predominantly through α1 activity and is the usual first-line agent for adult septic shock. Treat the infectious source and reassess flow as well as pressure.",
+    "zh": "去甲肾上腺素主要经 α₁ 提高血管张力，是成人脓毒性休克常用一线升压药。",
+    "ref": "ssc",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "shock-11",
+    "type": "septic",
+    "context": "The norepinephrine requirement is rising despite adequate initial volume resuscitation.",
+    "prompt": "Which adjunct uses a distinct V1a-mediated vasoconstrictor pathway?",
+    "options": {
+      "A": "Vasopressin",
+      "B": "Ivabradine",
+      "C": "Tolvaptan",
+      "D": "Desmopressin",
+      "E": "Dobutamine"
+    },
+    "answer": "A",
+    "why": "Vasopressin stimulates vascular V1a receptors and can be added to escalating norepinephrine. Desmopressin predominantly targets V2 and addresses different disorders.",
+    "zh": "加压素经 V1a 收缩血管，可作为去甲肾上腺素需求升高时的辅助。",
+    "ref": "ssc",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "shock-12",
+    "type": "septic",
+    "context": "After blood pressure is restored, echocardiography documents new systolic dysfunction and a low cardiac output. Perfusion remains poor despite adequate pressure and assessed preload.",
+    "prompt": "Which add-on most directly targets the residual pump deficit while norepinephrine continues?",
+    "options": {
+      "A": "Vasopressin as a sole inotrope",
+      "B": "Nicardipine",
+      "C": "Clonidine",
+      "D": "Dobutamine",
+      "E": "Phenylephrine"
+    },
+    "answer": "D",
+    "why": "Dobutamine augments cardiac contractility through β1 signaling in selected cases of septic cardiac dysfunction with persistent hypoperfusion. Its effect is assessed using rate, forward flow, pressure and perfusion.",
+    "zh": "容量和血压已适当但仍低心排、低灌注，可考虑多巴酚丁胺补充正性肌力支持。",
+    "ref": "ssc",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "shock-x01",
+    "type": "x-shock",
+    "context": "During the first episode, before hemorrhage was controlled, a pressure of 70 mm Hg prompted a question about whether systemic flow was adequate.",
+    "prompt": "Which compensatory change explains the seemingly preserved arterial pressure?",
+    "options": {
+      "A": "Falling systemic resistance counters the fall in stroke volume",
+      "B": "Persistent cardiac output rises because circulating blood loss increases filling pressure",
+      "C": "An isolated increase in renal plasma flow allows pressure to remain normal",
+      "D": "Peripheral vasoconstriction raises systemic resistance while reduced venous return lowers output",
+      "E": "Blood loss selectively raises microvascular flow without changing cardiac output"
+    },
+    "answer": "D",
+    "why": "During early hemorrhage baroreceptor unloading increases sympathetic resistance and reduces peripheral flow. The rise in resistance can sustain mean pressure even with low output. Filling pressure, skin perfusion, urine output and trend provide separate evidence of circulatory failure.",
+    "zh": "出血早期交感缩血管可暂保 MAP，回心血量和输出仍下降。低充盈压、凉皮肤和少尿提示低流量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-x02",
+    "type": "x-shock",
+    "context": "For the second episode, the team compares the pressure and output measurements with the new echocardiographic finding.",
+    "prompt": "Which mechanism is now dominant?",
+    "options": {
+      "A": "Isolated right atrial tachycardia increasing atrial contractile work",
+      "B": "Primary vasodilatory shock with high output from systemic loss of resistance",
+      "C": "Pure recurrent hypovolemia from continued blood loss with necessarily low filling pressures",
+      "D": "Histotoxic hypoxia from failure of mitochondrial oxygen use with preserved output",
+      "E": "Obstructive shock from external cardiac compression that impedes diastolic filling"
+    },
+    "answer": "E",
+    "why": "An abrupt fall in output with rising venous pressure and direct echocardiographic evidence of compression points to tamponade physiology. An external impediment to filling produces obstructive shock even in a patient who initially had blood-loss shock.",
+    "zh": "第二次出现静脉压升高、低心排和心房受压，指向心脏填塞所致梗阻性休克，不能沿用首次低血容量解释。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "shock-x03",
+    "type": "x-shock",
+    "context": "After relief of the obstruction, MAP is 68 mm Hg on support, but extremities are still mottled and urine output is falling. A colleague proposes ending reassessment as soon as the target MAP is reached.",
+    "prompt": "Which monitoring approach best addresses the outstanding question?",
+    "options": {
+      "A": "Measure JVP without comparing it with output or perfusion",
+      "B": "Use a single PaO₂ to determine whether both kidneys are adequately perfused",
+      "C": "Follow MAP alone because it directly measures microvascular blood flow",
+      "D": "Measure forward flow and trend capillary refill, urine output and lactate together with pressor requirements",
+      "E": "Track cumulative fluid intake as the only evidence of tissue recovery"
+    },
+    "answer": "D",
+    "why": "Restoring arterial pressure does not establish recovery of regional flow or oxygen delivery. The patient can still have a low-output component, venous congestion or persistent microvascular disturbance. Trends help determine whether support is achieving tissue-level goals.",
+    "zh": "MAP 达标仍须评估组织低灌注，结合前向流量、毛细血管再充盈、尿量、乳酸与所需升压药。",
+    "subject": "pathophysiology"
+  }
+]

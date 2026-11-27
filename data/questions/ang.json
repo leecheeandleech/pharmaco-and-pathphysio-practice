@@ -1,0 +1,257 @@
+[
+  {
+    "id": "ang-01",
+    "type": "c",
+    "context": "A patient develops substernal pressure predictably when walking uphill. Rest relieves it. A fixed coronary stenosis is documented and vasospasm is absent. The exertional threshold has been stable for months, and serial evaluation shows no acute myocardial injury. During exercise, heart rate and systolic pressure increase well before discomfort begins. The clinician explains how improving the relationship between demand and a fixed flow reserve can reduce symptoms without changing the stenosis.",
+    "prompt": "How can beta blockade reduce exertional symptoms?",
+    "options": {
+      "A": "Increase venous return and wall stress",
+      "B": "Reduce heart rate and contractility, lowering myocardial oxygen demand",
+      "C": "Promote α1-mediated epicardial coronary constriction",
+      "D": "Increase afterload and strengthen ventricular contraction",
+      "E": "Increase ventricular work and coronary perfusion pressure"
+    },
+    "answer": "B",
+    "why": "In stable exertional angina, slowing the heart and reducing contractility lower oxygen demand. A longer diastolic interval also increases time available for coronary perfusion.",
+    "zh": "固定狭窄下运动诱发供需失衡，β 阻断降低心率和收缩力，从而降低耗氧。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-02",
+    "type": "c",
+    "context": "A woman has recurrent chest pain at rest in the early morning with transient ST elevation and angiographically demonstrated reversible coronary spasm. The episodes last minutes, with full recovery and no exercise trigger. There is no bradycardia or conduction disease on her resting tracing. The clinician chooses a preventive drug whose direct relaxation of coronary smooth muscle addresses the mechanism documented on angiography, rather than escalating a demand-only strategy.",
+    "prompt": "Which drug is a suitable chronic preventive therapy?",
+    "options": {
+      "A": "Ivabradine",
+      "B": "Hydrochlorothiazide",
+      "C": "Diltiazem",
+      "D": "Digoxin",
+      "E": "Propranolol"
+    },
+    "answer": "C",
+    "why": "Calcium channel blockade relaxes coronary smooth muscle and prevents vasospastic episodes. A nonselective beta blocker such as propranolol may aggravate spasm by removing β2-mediated vasodilation.",
+    "zh": "痉挛型心绞痛可用钙通道阻断药预防，非选择性 β 阻断可能加重痉挛。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-03",
+    "type": "c",
+    "context": "A patient with stable angina uses sublingual nitroglycerin during exertional pain. At usual exposure, the earliest predominant systemic hemodynamic effect is lower ventricular filling pressure. At rest his pressure is adequate, there is no recent exposure to a PDE5 inhibitor, and the pain is typical of his usual stable pattern. In a monitoring exercise, the team relates early changes in filling pressure to ventricular wall stress and the intracellular pathway in vascular smooth muscle.",
+    "prompt": "Which sequence best accounts for this effect?",
+    "options": {
+      "A": "NO activation of soluble guanylyl cyclase, cGMP rise, venous dilation",
+      "B": "PDE3 inhibition, cAMP rise, positive inotropy",
+      "C": "L-type calcium-channel blockade, sinoatrial inhibition, venous constriction",
+      "D": "A1 activation, adenylyl cyclase inhibition, arteriolar dilation",
+      "E": "AT1 blockade, aldosterone rise, reduced ventricular compliance"
+    },
+    "answer": "A",
+    "why": "Nitroglycerin bioactivation yields NO signaling through soluble guanylyl cyclase and PKG. Preferential venodilation reduces preload, wall stress, and myocardial oxygen demand.",
+    "zh": "硝酸甘油经 NO、sGC、cGMP、PKG 扩张容量静脉，降低前负荷和耗氧。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-04",
+    "type": "c",
+    "context": "A patient with known angina accidentally swallows a conventional sublingual nitroglycerin tablet and medication exposure is lower than intended. The patient notices little early relief after swallowing the tablet. A nurse compares this with the expected onset when the same formulation is given under the tongue. The teaching discussion focuses on why two oral routes deliver very different systemic exposure before the drug has had time to clear.",
+    "prompt": "Which property explains the difference?",
+    "options": {
+      "A": "Extensive first-pass hepatic metabolism following swallowing",
+      "B": "Inactivation by plasma esterases before sublingual absorption",
+      "C": "Selective entry through intestinal NPC1L1",
+      "D": "Failure of oral tablets to dissolve in acidic fluid",
+      "E": "Immediate sequestration by plasma HDL after sublingual administration"
+    },
+    "answer": "A",
+    "why": "Sublingual delivery rapidly enters systemic venous drainage and avoids much of the first pass. Oral isosorbide mononitrate is a maintenance option with higher oral bioavailability.",
+    "zh": "舌下硝酸甘油起效快，可绕过大量肝首过代谢。单硝酸异山梨酯可口服维持。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-05",
+    "type": "c",
+    "context": "A nitroglycerin patch initially controls exertional angina. After the patient wears it continuously for several days, the same daily exposure provides much less effect. Before the change in response, the patient had good adherence and no change in exercise, hemoglobin, or resting symptoms. Blood pressure also falls less with the same patch than it did during the first few days. The prescriber asks what property of the dosing schedule could account for the waning effect.",
+    "prompt": "Which dosing principle addresses this problem?",
+    "options": {
+      "A": "Add a PDE5 inhibitor to sustain vascular cGMP",
+      "B": "Increase patch dose whenever any symptom recurs",
+      "C": "Schedule a daily nitrate-free interval",
+      "D": "Use sublingual tablets continuously overnight after removing the patch",
+      "E": "Switch all patch changes to hourly intervals with continuous coverage"
+    },
+    "answer": "C",
+    "why": "Sustained nitrate exposure produces tolerance through altered bioactivation and compensatory responses. A daily low-nitrate or nitrate-free interval restores responsiveness and is scheduled around symptom patterns.",
+    "zh": "持续硝酸酯暴露可出现耐受，应按症状时段安排每日低硝酸酯或无硝酸酯间隔。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-06",
+    "type": "c",
+    "context": "A man uses sildenafil and then takes nitroglycerin during chest discomfort. He develops profound hypotension. The dizziness develops within minutes. There is no new rash or bleeding, and the first ECG does not show a rhythm that would explain the abrupt pressure fall. The team reviews how one exposure increases a vascular second messenger while the other prevents its usual breakdown.",
+    "prompt": "What interaction causes the pressure drop?",
+    "options": {
+      "A": "Combined reduction of bradykinin breakdown",
+      "B": "Competitive inhibition of the same β1 receptor",
+      "C": "Increased formation and reduced degradation of vascular cGMP",
+      "D": "Agonism of vascular angiotensin II receptors by both drugs",
+      "E": "Inhibition of hepatic synthesis of nitric oxide"
+    },
+    "answer": "C",
+    "why": "Nitrates generate cGMP through NO and soluble guanylyl cyclase. PDE5 inhibition slows its breakdown. Combining both can produce marked vasodilation and a dangerous pressure fall.",
+    "zh": "硝酸酯增加 cGMP 合成，PDE5 抑制剂减少其降解，合用可致严重低血压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-07",
+    "type": "c",
+    "context": "A patient with exertional angina takes a nitrate and develops a reflex increase in heart rate. The clinician adds a drug that reduces this demand-raising response. Before treatment his heart rate was 74/min. After a maintenance nitrate is added, repeated checks show a stable but higher rate during symptom-provoking activity. He has no evidence of primary coronary spasm and no conduction disease. The clinician wants to blunt an adrenergic response that can partly offset the nitrate benefit.",
+    "prompt": "Which add-on most directly serves that role?",
+    "options": {
+      "A": "Metoprolol",
+      "B": "Dobutamine",
+      "C": "Sodium nitroprusside",
+      "D": "Short-acting nifedipine",
+      "E": "Hydralazine"
+    },
+    "answer": "A",
+    "why": "β1 blockade blunts reflex tachycardia and contractility after vasodilation. The nitrate lowers filling pressure, making the mechanisms complementary in appropriate stable angina.",
+    "zh": "硝酸酯降前负荷，β 阻断抑制反射性心动过速和收缩增强。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-08",
+    "type": "c",
+    "context": "A patient with angina and resting sinus rate of 52/min needs added blood pressure control while already taking a beta blocker. He has no heart failure or contraindication to a dihydropyridine. He still has exertional symptoms and repeatedly elevated home pressures. The existing beta blocker has lengthened his resting PR interval slightly. The goal is to add arterial smooth-muscle relaxation without compounding AV nodal suppression. The physician compares the vascular-selective agent with several drugs that act directly on nodal tissue.",
+    "prompt": "Which calcium channel blocker adds vasodilation with the least direct AV nodal suppression among the options?",
+    "options": {
+      "A": "Gallopamil",
+      "B": "Amlodipine",
+      "C": "Diltiazem",
+      "D": "Bepridil",
+      "E": "Verapamil"
+    },
+    "answer": "B",
+    "why": "Amlodipine preferentially acts on vascular smooth muscle. Verapamil and diltiazem depress the AV node and can compound beta blocker–associated bradycardia or conduction block.",
+    "zh": "氨氯地平偏血管作用，维拉帕米和地尔硫䓬则可与 β 阻断剂叠加抑制房室结。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-09",
+    "type": "c",
+    "context": "A coronary perfusion exercise gives aortic diastolic pressure 76 mm Hg and LV end-diastolic pressure 24 mm Hg before a vasodilator. After drug administration the two values are 62 and 14 mm Hg. Both values are measured simultaneously before and after treatment. The drug also lowers ventricular wall stress and the patient reports less chest discomfort. The fellow asks whether symptomatic improvement implies that the diastolic pressure gradient for the left ventricular myocardium must have increased. Use the stated pressure approximation.",
+    "prompt": "What happened to the estimated left ventricular diastolic perfusion pressure?",
+    "options": {
+      "A": "It decreased from 76 to 62 mm Hg",
+      "B": "It stayed at 52 mm Hg",
+      "C": "It increased from 52 to 62 mm Hg",
+      "D": "It increased from 100 to 114 mm Hg",
+      "E": "It decreased from 52 to 48 mm Hg"
+    },
+    "answer": "E",
+    "why": "Subendocardial driving pressure is approximated by aortic diastolic pressure minus LV end-diastolic pressure. The fall in aortic pressure exceeded the beneficial fall in LV filling pressure in this example.",
+    "zh": "估算左室舒张期冠脉灌注压用主动脉舒张压减 LVEDP，本例从 52 降至 48。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ang-10",
+    "type": "c",
+    "context": "A patient with right ventricular infarction has a blood pressure of 85/52 mm Hg, distended neck veins, and clear lungs. He has a new inferior infarct with right-sided lead changes. Pulmonary imaging shows no congestion and his right ventricle is dilated and hypokinetic. The team expects total output to be very sensitive to any decrease in venous return, even though neck venous pressure already appears high.",
+    "prompt": "Why can a nitrate further destabilize this patient?",
+    "options": {
+      "A": "Selective V2 blockade causes abrupt loss of total body sodium",
+      "B": "Venoconstriction sharply increases right ventricular filling pressure",
+      "C": "Venodilation can reduce the preload required to maintain right ventricular forward flow",
+      "D": "Coronary constriction raises right ventricular oxygen supply",
+      "E": "Direct fast sodium channel block widens QRS"
+    },
+    "answer": "C",
+    "why": "Right ventricular infarction can leave output highly preload dependent. Nitrate-induced venous pooling can reduce RV filling and both ventricles' forward output, worsening hypotension.",
+    "zh": "右室梗死时心排量可高度依赖前负荷，硝酸酯扩张静脉会减少回流并加重低血压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-11",
+    "type": "c",
+    "context": "A patient with prior exertional angina now has prolonged pain at rest and rising cardiac troponin. Sublingual nitrate relieves some pain. The new episode occurred while he was sitting quietly and lasted much longer than his previous attacks. Serial ECGs and biomarkers are reviewed after symptom relief because the trajectory differs from his usual exertional pattern. The team asks what change in coronary supply most plausibly explains the new injury.",
+    "prompt": "Which process explains the clinical transition?",
+    "options": {
+      "A": "Isolated nitric oxide release caused by exercise",
+      "B": "Improved collateral perfusion with reduced myocardial oxygen demand",
+      "C": "Nitrate tolerance alone with no change in coronary supply",
+      "D": "Acute coronary plaque disruption with thrombus and myocyte injury",
+      "E": "Increased total blood oxygen capacity from acute erythrocytosis"
+    },
+    "answer": "D",
+    "why": "A change to rest pain with troponin dynamics suggests acute myocardial injury in an ACS setting. Plaque disruption and thrombosis can abruptly reduce supply. Symptom relief with nitrate does not establish the etiology or remove the need for evaluation.",
+    "zh": "静息持续胸痛合并肌钙蛋白动态升高提示急性心肌损伤，硝酸酯缓解症状不能排除 ACS。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ang-12",
+    "type": "m",
+    "context": "",
+    "prompt": "At a fixed ventricular systolic pressure, which change decreases circumferential wall stress in the simplified Laplace relationship?",
+    "options": {
+      "A": "An increase in both radius and pressure with stable thickness",
+      "B": "An increase in chamber radius at unchanged wall thickness",
+      "C": "A decrease in chamber radius at unchanged wall thickness",
+      "D": "An increase in radius coupled to a decrease in thickness",
+      "E": "A decrease in wall thickness at unchanged radius"
+    },
+    "answer": "C",
+    "why": "Wall stress rises with pressure and radius and falls as wall thickness increases. Venodilation reduces left ventricular end-diastolic volume and radius and thereby helps lower oxygen demand.",
+    "zh": "简化 Laplace 关系中壁应力随压力及半径升高而增大，硝酸酯减充盈可降低半径与耗氧。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ang-x01",
+    "type": "x-ang",
+    "context": "The team explains why the nocturnal events developed despite limited change in the fixed lesion.",
+    "prompt": "Which mechanism best localizes the new episodic ischemia?",
+    "options": {
+      "A": "Bradykinin accumulates and chronically obstructs a coronary artery",
+      "B": "A primary rise in hemoglobin oxygen affinity during exertion explains the isolated rest ST changes",
+      "C": "Transient epicardial coronary smooth-muscle contraction reduces oxygen supply at rest",
+      "D": "Ventricular wall stress falls during sleep, reducing coronary perfusion by itself",
+      "E": "A higher heart rate during the night consistently raises demand above a fixed supply limit"
+    },
+    "answer": "C",
+    "why": "Reversible angiographic narrowing and transient ST elevation at rest support epicardial vasospasm. The earlier exertional episodes are consistent with demand exceeding flow reserve from fixed disease. Both mechanisms can coexist in one patient.",
+    "zh": "既往劳力症状符合固定狭窄下供需失衡；夜间短暂 ST 抬高及可逆狭窄提示附加冠脉痉挛。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ang-x02",
+    "type": "x-ang",
+    "context": "A calcium channel blocker is selected for spasm prevention. Resting bradycardia and a prolonged PR interval make additional AV nodal suppression undesirable.",
+    "prompt": "Which option fits the vascular goal and those conduction constraints?",
+    "options": {
+      "A": "Adding a second nonselective beta blocker",
+      "B": "Increasing propranolol alone",
+      "C": "Verapamil",
+      "D": "Amlodipine",
+      "E": "Diltiazem"
+    },
+    "answer": "D",
+    "why": "A dihydropyridine such as amlodipine relaxes coronary smooth muscle with far less AV nodal slowing than verapamil or diltiazem. Nonselective beta blockade can aggravate spasm in susceptible patients and warrants review in this context.",
+    "zh": "氨氯地平扩张冠脉而对房室结抑制较弱，适合本例低心率和长 PR 的约束。应复核普萘洛尔等非选择性 β 阻断药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ang-x03",
+    "type": "x-ang",
+    "context": "In a monitored vasodilator challenge, aortic diastolic pressure drops from 76 to 55 mm Hg and LV end-diastolic pressure from 22 to 11 mm Hg.",
+    "prompt": "Which inference about approximate LV diastolic perfusion pressure is best supported?",
+    "options": {
+      "A": "It falls by 21 mm Hg because aortic diastolic pressure is the only relevant pressure",
+      "B": "It rises by 10 mm Hg because the nitrate increases total coronary flow in every case",
+      "C": "It falls by 10 mm Hg despite a lower left ventricular filling pressure",
+      "D": "It remains 54 mm Hg because both pressures change in the same direction",
+      "E": "It rises by 11 mm Hg because LV end-diastolic pressure falls"
+    },
+    "answer": "C",
+    "why": "The pressure gradient is about 76 − 22 = 54 mm Hg before and 55 − 11 = 44 mm Hg after. Reduced filling pressure can lower wall stress and demand even while a larger systemic pressure fall reduces the estimated perfusion gradient.",
+    "zh": "估算舒张灌注压从 54 降至 44 mm Hg。硝酸酯可减壁应力及耗氧，但过大的动脉压下降仍可能使冠脉灌注压下降。",
+    "subject": "pathophysiology"
+  }
+]

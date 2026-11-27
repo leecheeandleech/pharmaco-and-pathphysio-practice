@@ -1,0 +1,296 @@
+[
+  {
+    "id": "resp-01",
+    "type": "trauma",
+    "context": "On room air at sea level during the initial phase, PaO₂ is 56 mm Hg and PaCO₂ is 68 mm Hg. Assume a respiratory quotient of 0.8.",
+    "prompt": "Which mechanism predominates given the estimated A–a gradient?",
+    "options": {
+      "A": "Pure diffusion limitation with PaCO₂-based correction to a negative gradient",
+      "B": "Intrapulmonary shunt with an A–a gradient near 58 mm Hg",
+      "C": "Pulmonary embolic dead space with an A–a gradient near 85 mm Hg",
+      "D": "Anemia decreasing both PAO₂ and PaO₂ equally",
+      "E": "Alveolar hypoventilation with an A–a gradient near 9 mm Hg"
+    },
+    "answer": "E",
+    "why": "Estimated PAO₂ ≈ 0.21(760 − 47) − 68/0.8 ≈ 65. A–a is about 9 mm Hg. Low PaO₂ with high PaCO₂ supports the course definition of type II failure, and the small gradient favors low effective ventilation.",
+    "zh": "初期 A–a 约 9 mm Hg，低氧合并高碳酸，主要考虑肺泡通气不足。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-02",
+    "type": "trauma",
+    "context": "On day 2, while breathing room air at sea level, PaO₂ is 48 mm Hg, PaCO₂ is 28 mm Hg, and the patient is tachypneic.",
+    "prompt": "Which change now best explains the additional reduction in oxygen tension?",
+    "options": {
+      "A": "Reduced inspired oxygen tension at the same altitude and FiO₂",
+      "B": "A widened A–a gradient from new gas-exchange impairment",
+      "C": "Increased alveolar hypoventilation causing CO₂ accumulation",
+      "D": "Metabolic acidosis suppressing ventilatory drive",
+      "E": "Reduced hemoglobin lowering PaO₂ in proportion to content"
+    },
+    "answer": "B",
+    "why": "PAO₂ is about 115 mm Hg and the A–a gradient is about 67 mm Hg. The low PaCO₂ reflects increased effective ventilation. New parenchymal disease can reduce V/Q and increase intrapulmonary shunt.",
+    "zh": "后期 PaCO₂ 降低而 A–a 扩大，提示新发肺内气体交换障碍，而非通气不足加重。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-03",
+    "type": "c",
+    "context": "After sedation, tidal volume falls from 500 to 250 mL while respiratory rate doubles from 12 to 24/min. Dead space stays 150 mL per breath. The nurse notes that minute ventilation calculated from the bedside numbers is identical at the two time points, yet PaCO₂ begins to rise. There is no measured increase in metabolic carbon dioxide production. The resident compares the part of each breath available for gas exchange rather than counting the number of breaths alone.",
+    "prompt": "What happens to alveolar ventilation?",
+    "options": {
+      "A": "It falls from 4.2 to 2.4 L/min",
+      "B": "It rises from 2.4 to 4.2 L/min",
+      "C": "It rises from 4.2 to 6.0 L/min",
+      "D": "It falls from 6.0 to 1.2 L/min",
+      "E": "It stays at 6.0 L/min"
+    },
+    "answer": "A",
+    "why": "Alveolar ventilation is (tidal volume − dead space) × rate. Minute ventilation stays at 6 L/min, but rapid shallow breaths waste a larger fraction on dead space, so PaCO₂ tends to rise.",
+    "zh": "肺泡通气需先从潮气量减每次死腔，浅快呼吸即使维持分钟通气也可蓄积 CO₂。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-04-r2",
+    "type": "c",
+    "context": "A 65-year-old man with pulmonary fibrosis has increasingly limited exercise tolerance. At rest, oxygen saturation is 95%, and pulmonary function testing shows restriction with a reduced diffusing capacity for carbon monoxide. During supervised exercise on room air, saturation falls to 85%. PaCO₂ falls slightly and the alveolar–arterial oxygen gradient increases. Supplemental oxygen improves his saturation at the same workload.",
+    "prompt": "Which change during exercise most directly accentuates diffusion limitation in this patient?",
+    "options": {
+      "A": "Reduced alveolar ventilation and a fall in alveolar oxygen tension",
+      "B": "Shorter pulmonary capillary transit through a thickened alveolar–capillary barrier",
+      "C": "Longer pulmonary capillary transit with a lower pulmonary blood flow",
+      "D": "Increased deoxygenated flow through an intracardiac right-to-left shunt",
+      "E": "Decreased inspired oxygen partial pressure as minute ventilation increases"
+    },
+    "answer": "B",
+    "why": "Exercise increases cardiac output and can shorten pulmonary capillary transit. With a thickened alveolar–capillary barrier, oxygen has less time to equilibrate with blood, widening the A–a gradient. Oxygen increases the driving gradient across the barrier. The falling PaCO₂ argues against primary hypoventilation as the explanation for exercise desaturation.",
+    "zh": "运动增加心排量并缩短肺毛细血管通过时间，纤维化增厚的气血屏障使氧更难及时平衡，A–a 氧梯度升高。给氧可增大弥散驱动力。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-05",
+    "type": "c",
+    "context": "A patient with emphysema has expiratory flow limitation and begins the next breath before complete exhalation. Expiratory flow has not returned to zero on the ventilator tracing. A ventilator waveform confirms that the next inspiratory effort starts while air is still leaving the lungs. The patient must generate additional inspiratory pressure before inspiratory flow appears. Bronchial obstruction and loss of recoil make a long expiratory time especially important in this pattern.",
+    "prompt": "What load does the patient have to overcome on the next inspiration?",
+    "options": {
+      "A": "Intrinsic PEEP from dynamic hyperinflation",
+      "B": "A steep rise in lung compliance from pulmonary edema",
+      "C": "Isolated upper airway collapse only on inspiration",
+      "D": "A reduced physiological dead space from gas trapping",
+      "E": "A loss of all transpulmonary pressure from increased recoil"
+    },
+    "answer": "A",
+    "why": "Incomplete exhalation leaves positive end-expiratory alveolar pressure. The inspiratory muscles must overcome this threshold before flow begins. Loss of recoil favors dynamic expiratory airway compression.",
+    "zh": "呼气未尽造成动态过度充气及内源性 PEEP，增加下一次吸气的阈值负荷。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-06",
+    "type": "c",
+    "context": "A patient with variable airway narrowing has inspiratory stridor. The flow–volume loop has an inspiratory plateau with a relatively preserved expiratory limb. Symptoms are more prominent when the patient takes a forceful breath in. The clinician compares the inspiratory and expiratory limbs before deciding whether the narrowed segment lies inside or outside the chest. At rest there is no pulmonary edema and the peripheral chest examination is normal.",
+    "prompt": "Where is the variable obstruction most likely?",
+    "options": {
+      "A": "Peripheral intrathoracic bronchi during forced expiration",
+      "B": "Alveolar membrane",
+      "C": "Extrathoracic upper airway",
+      "D": "Pulmonary capillaries",
+      "E": "Left ventricular outflow tract"
+    },
+    "answer": "C",
+    "why": "Negative intraluminal pressure during inspiration can narrow a variable extrathoracic obstruction. Variable intrathoracic obstruction more often flattens expiration under positive pleural pressure.",
+    "zh": "可变胸外气道狭窄在吸气时加重，流速容积环吸气支出现平台。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-07",
+    "type": "c",
+    "context": "Spirometry in a patient with obesity and possible COPD shows FEV₁/FVC 0.61 after bronchodilator and FVC below the lower limit of normal. The team suspects mixed disease. The patient has a history of tobacco exposure and a reduced expiratory reserve volume. The physician explains that a low FVC could reflect incomplete emptying as well as a small maximum lung volume. The next measurement should establish reduced total volume rather than simply confirming that flow is slow.",
+    "prompt": "Which added measurement confirms a restrictive component?",
+    "options": {
+      "A": "Residual volume above the upper limit of normal",
+      "B": "Reduced single-breath expiratory time alone",
+      "C": "Total lung capacity below the lower limit of normal",
+      "D": "A reduced peak expiratory flow alone",
+      "E": "Increased FEV₁ after albuterol alone"
+    },
+    "answer": "C",
+    "why": "A low FEV₁/FVC supports obstruction. Low FVC can reflect air trapping. A low measured total lung capacity establishes concomitant restriction.",
+    "zh": "低 FEV₁/FVC 提示阻塞，合并限制须证实 TLC 下降，低 FVC 也可能由气体潴留造成。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-08",
+    "type": "c",
+    "context": "A patient with severe lobar consolidation has a substantial region that remains perfused but receives virtually no ventilation. Hypoxemia improves little with a high inspired oxygen fraction. The patient hyperventilates through the remaining lung, and PaCO₂ remains near baseline. The oxygenation problem persists despite patent large airways and additional inspired oxygen. The clinician asks how blood leaving a region can retain nearly mixed venous oxygen content under these conditions.",
+    "prompt": "Which gas-exchange defect is dominant in that region?",
+    "options": {
+      "A": "Low inspired oxygen partial pressure alone",
+      "B": "Increased dead space with preserved ventilation",
+      "C": "Pure alveolar hypoventilation with matched V/Q",
+      "D": "Intrapulmonary shunt",
+      "E": "Isolated diffusion limitation"
+    },
+    "answer": "D",
+    "why": "At V/Q close to zero, blood traverses unventilated units and fails to equilibrate with inspired oxygen. Low-V/Q units with some ventilation improve more with added oxygen.",
+    "zh": "有灌注、无通气近似真性分流，单纯增加 FiO₂ 改善有限。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-09",
+    "type": "c",
+    "context": "After a pulmonary embolism, an intubated patient has an increase in the PaCO₂ to end-tidal CO₂ difference at the same minute ventilation. The airway circuit, respiratory rate and tidal volume are unchanged. Mean arterial pressure is supported, and the affected regions still receive gas as they did before the event. The clinician considers how a change on the perfusion side of the exchange unit produces the new capnography finding.",
+    "prompt": "Which regional change most directly contributes?",
+    "options": {
+      "A": "Reduced anatomic dead space in the conducting airway",
+      "B": "Increased alveolar dead space from ventilation of poorly perfused units",
+      "C": "Acute uniform improvement in lung perfusion",
+      "D": "A fall in V/Q to zero from pulmonary capillary overperfusion",
+      "E": "Increased oxygen diffusion capacity in blocked segments"
+    },
+    "answer": "B",
+    "why": "Embolism reduces perfusion to ventilated regions, increasing local V/Q and dead space. More minute ventilation is needed to deliver the same effective CO₂ clearance.",
+    "zh": "肺栓塞使通气区灌流下降，V/Q 升高并增加肺泡死腔。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-10",
+    "type": "c",
+    "context": "An alert COPD patient is admitted with pH 7.29, PaCO₂ 68 mm Hg and hypoxemia despite initial therapy. He can protect his airway and is hemodynamically stable. He has received initial bronchodilator therapy, and oxygen is being titrated with repeat blood gas checks. Respiratory effort remains high and he follows commands and handles secretions. The team wants to increase ventilation, so a device offering only more oxygen would address only one part of the disturbance.",
+    "prompt": "Which support directly increases effective ventilation while unloading respiratory muscles?",
+    "options": {
+      "A": "Nebulized mucolytic alone",
+      "B": "Increasing oxygen flow alone",
+      "C": "Continuous oral aminophylline",
+      "D": "Restricting each tidal breath without pressure support",
+      "E": "Bilevel noninvasive ventilation"
+    },
+    "answer": "E",
+    "why": "Inspiratory pressure support increases effective breaths and lowers work in suitable acute hypercapnic COPD. Titrate supplemental oxygen cautiously, commonly to SpO₂ 88–92% in patients at risk, and reassess blood gases.",
+    "zh": "酸中毒型 COPD 急性加重且能保护气道时，双水平无创通气减负并促进排 CO₂。",
+    "ref": "gold",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-11",
+    "type": "c",
+    "context": "A patient with acute bilateral opacities after sepsis has PaO₂ 72 mm Hg at FiO₂ 0.60 with PEEP 8 cm H₂O. Cardiac failure and fluid overload are excluded and the other Berlin criteria are met. The blood gas is sampled after ventilator settings are stable. The lung process began within a week of the insult, and imaging shows bilateral opacities unexplained by effusions or isolated collapse. Although the absolute PaO₂ is above 60 mm Hg, the team uses the actual delivered FiO₂ to grade the impairment.",
+    "prompt": "Which grade follows from the P/F ratio?",
+    "options": {
+      "A": "Moderate ARDS",
+      "B": "Severity is indeterminate because PaO₂ is above 60 mm Hg",
+      "C": "Severe ARDS",
+      "D": "No ARDS oxygenation criterion is met",
+      "E": "Mild ARDS"
+    },
+    "answer": "A",
+    "why": "P/F is 72/0.60 = 120 mm Hg. With qualifying support and the other Berlin elements met, a ratio above 100 and at most 200 defines moderate ARDS.",
+    "zh": "P/F 为 120，PEEP 达要求且其他 Berlin 条件满足，属中度 ARDS。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-12",
+    "type": "c",
+    "context": "A patient with ARDS has low compliance and a small volume of aerated lung on imaging. Ventilator settings are being reviewed to reduce injury. The plateau pressure rises despite a modest tidal volume and measurements are obtained during a passive inspiratory hold. Imaging confirms that much of the lung is not aerated normally. The clinician selects a strategy to limit stretch of the remaining open regions instead of targeting a large tidal volume to normalize gas exchange.",
+    "prompt": "Which strategy best fits the physiology?",
+    "options": {
+      "A": "Remove all PEEP regardless of recruitability and oxygenation",
+      "B": "Match tidal volume to fluid balance in liters",
+      "C": "Low tidal volume indexed to predicted body weight with limitation of plateau pressure",
+      "D": "Set a high tidal volume to reverse all anatomical dead space",
+      "E": "High tidal volume indexed to actual body weight with unrestricted plateau pressure"
+    },
+    "answer": "C",
+    "why": "The aerated lung receives most of each delivered breath and is vulnerable to overdistension. Lower tidal volume and pressure limits reduce ventilator-associated injury. PEEP and prone positioning can be used as clinically appropriate.",
+    "zh": "ARDS 可通气肺容积减小，采用按预测体重设定的低潮气量并限制平台压。",
+    "ref": "ards",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-13",
+    "type": "c",
+    "context": "Despite lung-protective ventilation and prone positioning, a patient has refractory gas-exchange failure. Cardiac function and perfusion are adequate. An expert team considers extracorporeal support. The patient is already receiving a low tidal volume strategy, appropriately titrated PEEP and repeated proning. Marked hypoxemia and impaired carbon dioxide elimination persist. Echocardiography and the clinical assessment show no separate need for mechanical circulatory support. The team reviews which extracorporeal configuration matches the organ support needed.",
+    "prompt": "Which mode provides extracorporeal oxygenation and CO₂ removal for isolated respiratory failure?",
+    "options": {
+      "A": "Venoarterial ECMO primarily to treat circulatory collapse",
+      "B": "Isolated temporary ventricular pacing",
+      "C": "Isolated intermittent hemodialysis",
+      "D": "Intra-aortic balloon pumping alone",
+      "E": "Venovenous ECMO"
+    },
+    "answer": "E",
+    "why": "VV ECMO supports gas exchange, relying on the native heart for systemic flow. VA ECMO also provides direct circulatory support. Selection depends on severity, reversibility and center criteria.",
+    "zh": "VV ECMO 支持气体交换；VA ECMO 同时提供循环支持。",
+    "ref": "ards",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-14",
+    "type": "c",
+    "context": "A patient with advanced COPD receives uncontrolled high-concentration oxygen. Oxygenation rises, but a repeat ABG shows increased PaCO₂ despite little change in measured minute ventilation. The first blood gas was obtained before the oxygen change, so the new hypercapnia can be compared with a documented baseline. The patient has heterogeneous ventilation across lung units from chronic obstruction. The clinician considers a change in regional perfusion that can occur even without a large change in overall breathing.",
+    "prompt": "Which mechanism can contribute to the CO₂ rise?",
+    "options": {
+      "A": "A sudden reduction in dead space increases blood CO₂ at unchanged production",
+      "B": "Activation of erythropoietin changes total hemoglobin within minutes",
+      "C": "Reduced hypoxic vasoconstriction diverts perfusion into poorly ventilated regions",
+      "D": "Increased oxygen binding to hemoglobin increases its capacity to carry CO₂",
+      "E": "Increased hypoxic vasoconstriction reroutes all perfusion to well-ventilated lung"
+    },
+    "answer": "C",
+    "why": "Reduced hypoxic vasoconstriction can worsen V/Q matching. Oxygenation of Hb also reduces its capacity to carry CO₂ through the Haldane effect. Changes in ventilation can contribute in some patients.",
+    "zh": "过高氧浓度可减弱缺氧性肺血管收缩并恶化 V/Q，血红蛋白氧合的 Haldane 效应也可升高 CO₂。",
+    "ref": "gold",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-x01",
+    "type": "x-resp",
+    "context": "The admission bicarbonate is elevated and the team reviews the previous arterial blood gas before classifying the disturbance.",
+    "prompt": "Which interpretation best uses the time course?",
+    "options": {
+      "A": "An acute metabolic acidosis with no meaningful respiratory disorder",
+      "B": "Acute respiratory acidosis on chronic respiratory acidosis with pre-existing renal compensation",
+      "C": "A new isolated metabolic alkalosis with entirely appropriate respiratory compensation",
+      "D": "Mixed respiratory alkalosis and metabolic acidosis with a falsely high arterial CO₂",
+      "E": "Chronic respiratory acidosis with complete compensation for the full CO₂ rise"
+    },
+    "answer": "B",
+    "why": "The baseline high bicarbonate with elevated CO₂ reflects chronic renal compensation. The further CO₂ rise and fall in pH exceed the slower capacity for renal compensation, supporting acute-on-chronic ventilatory failure.",
+    "zh": "基线 PaCO₂ 和 HCO₃⁻ 均高提示已有慢性代偿。急性 CO₂ 再升、pH 明显下降，提示慢性基础上急性呼酸。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-x02",
+    "type": "x-resp",
+    "context": "He remains cooperative, can protect his airway, and has persistent acidosis after initial bronchodilators and appropriately titrated oxygen.",
+    "prompt": "Which added support most directly improves alveolar ventilation under these conditions?",
+    "options": {
+      "A": "Giving continuous low-dose dopamine to stimulate airway muscle contraction",
+      "B": "Using an inhaled mucolytic as a substitute for inspiratory pressure support",
+      "C": "Increasing oxygen concentration alone until PaCO₂ falls",
+      "D": "Starting long-term oxygen therapy as the only intervention during acidosis",
+      "E": "Bilevel noninvasive ventilation with inspiratory pressure support and close reassessment"
+    },
+    "answer": "E",
+    "why": "Inspiratory pressure support can increase effective tidal volume and unload fatigued respiratory muscles in suitable acidotic COPD exacerbations. Titrated oxygen treats hypoxemia separately. Worsening mental status or failure of support would change the airway plan.",
+    "zh": "清醒能保护气道的酸中毒型 COPD 加重可考虑双水平 NIV 促进肺泡通气。补氧与排 CO₂ 是不同目标。",
+    "ref": "gold",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "resp-x03",
+    "type": "x-resp",
+    "context": "On day 2, PaCO₂ is 51 mm Hg but PaO₂ remains 61 mm Hg at FiO₂ 0.55 despite increased ventilatory support. The consolidation has an air bronchogram.",
+    "prompt": "Which change best explains the new dissociation between ventilation and oxygenation?",
+    "options": {
+      "A": "More gas crosses well-ventilated aerated units through high-V/Q dead space, preserving oxygenation efficiency",
+      "B": "More perfusion passes through consolidated, poorly ventilated or unventilated lung units",
+      "C": "A fall in inspired oxygen delivery alone caused the new impairment",
+      "D": "Greater global alveolar hypoventilation must be present because PaO₂ remains low",
+      "E": "A new rise in hemoglobin concentration lowers arterial oxygen tension independently of lung function"
+    },
+    "answer": "B",
+    "why": "Effective ventilation improved enough to lower PaCO₂, yet similar PaO₂ now requires much more inspired oxygen. Consolidation can create low V/Q and shunt. The P/F ratio falls from about 214 to 111, supporting deteriorating oxygen transfer.",
+    "zh": "PaCO₂ 下降而维持相近 PaO₂ 需更高 FiO₂，P/F 约由 214 降至 111。实变区低 V/Q 或分流解释了这一变化。",
+    "subject": "pathophysiology"
+  }
+]

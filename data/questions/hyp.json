@@ -1,0 +1,223 @@
+[
+  {
+    "id": "hyp-01",
+    "type": "c",
+    "context": "A patient with profound iron deficiency has hemoglobin 6.0 g/dL, SaO₂ 99%, and PaO₂ 100 mm Hg. She is breathless on walking and has marked pallor, but lung imaging and the oxygen saturation are reassuring as measurements of gas exchange. The clinician explains that the measured arterial tension describes dissolved oxygen and that the oxygen content calculation must also include the hemoglobin term.",
+    "prompt": "What is the approximate arterial oxygen content in mL O₂/dL?",
+    "options": {
+      "A": "2.0",
+      "B": "20.0",
+      "C": "8.3",
+      "D": "13.4",
+      "E": "6.0"
+    },
+    "answer": "C",
+    "why": "CaO₂ ≈ 1.34 × 6.0 × 0.99 + 0.003 × 100 ≈ 8.3 mL/dL. PaO₂ measures dissolved oxygen tension. The much larger hemoglobin-bound component falls with anemia.",
+    "zh": "CaO₂ 主要由血红蛋白携氧决定。重度贫血时 PaO₂ 和饱和度可正常而氧含量明显下降。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-02",
+    "type": "c",
+    "context": "Cardiac output is 3 L/min, arterial oxygen content is 18 mL/dL, and mixed venous oxygen content is 12 mL/dL. The samples are drawn during steady state from an arterial line and the pulmonary artery. A trainee multiplies flow by arterial oxygen content alone, obtaining the rate at which oxygen is delivered. The attending asks for the quantity actually removed by the tissues each minute, with consistent units.",
+    "prompt": "What is the whole-body oxygen consumption by the Fick principle?",
+    "options": {
+      "A": "36 mL/min",
+      "B": "18 mL/min",
+      "C": "540 mL/min",
+      "D": "180 mL/min",
+      "E": "360 mL/min"
+    },
+    "answer": "D",
+    "why": "Oxygen consumption equals flow times the arterial–venous oxygen content difference. The conversion is 3 × (18 − 12) × 10 = 180 mL/min. Delivery is 3 × 18 × 10 = 540 mL/min.",
+    "zh": "耗氧量等于心排量乘动静脉氧含量差，本例为 180 mL/min。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-03",
+    "type": "c",
+    "context": "Several members of a household develop headache and confusion while using a generator indoors. One has PaO₂ 97 mm Hg and standard pulse oximetry 99%. A second person in the room has similar symptoms. The patient has no focal neurologic deficit and lung auscultation is unremarkable. The clinician suspects that the standard oximeter is unable to differentiate two hemoglobin species and orders a measurement that better represents the actual species in circulation.",
+    "prompt": "Which additional measurement best explains the tissue hypoxia?",
+    "options": {
+      "A": "An isolated arterial bicarbonate concentration",
+      "B": "An elevated alveolar–arterial gradient from the PaO₂ alone",
+      "C": "Blood carboxyhemoglobin by co-oximetry",
+      "D": "Hemoglobin A1c",
+      "E": "Arterial partial pressure of nitrogen"
+    },
+    "answer": "C",
+    "why": "Carbon monoxide reduces available Hb binding sites and raises oxygen affinity at remaining sites. PaO₂ can remain normal and two-wavelength pulse oximetry can overstate oxyhemoglobin. Co-oximetry identifies dyshemoglobin.",
+    "zh": "一氧化碳降低有效携氧并使剩余氧结合位点亲和力升高，需共氧测定识别 COHb。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-04",
+    "type": "c",
+    "context": "A patient develops blue-gray discoloration after topical benzocaine. Blood looks chocolate brown and PaO₂ on oxygen is high. Pulse oximetry remains low despite a substantial increase in inspired oxygen and the lungs have no new focal abnormality. A blood sample has a striking color even though the measured dissolved oxygen tension is adequate. The clinician localizes the limitation to the chemical state of the heme group.",
+    "prompt": "Which change most directly impairs oxygen carriage?",
+    "options": {
+      "A": "Oxidation of heme iron from Fe²⁺ to Fe³⁺",
+      "B": "Formation of carboxyhemoglobin by competitive gas binding",
+      "C": "Reduction in total globin production",
+      "D": "Increased oxygen affinity from reduced erythrocyte 2,3-BPG",
+      "E": "Inhibition of mitochondrial cytochrome c oxidase"
+    },
+    "answer": "A",
+    "why": "Oxidized ferric heme in methemoglobin cannot bind oxygen effectively. A saturation gap and discoloration with preserved dissolved oxygen tension are clues.",
+    "zh": "高铁血红蛋白的 Fe³⁺ 无法有效携氧，PaO₂ 可正常而出现青灰色发绀。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-05",
+    "type": "c",
+    "context": "After acute hemorrhage, a patient has normal arterial oxygen saturation, low cardiac output, and a low mixed venous saturation. Assume oxygen demand is initially maintained. Hemoglobin and arterial oxygen content are assumed unchanged during the short comparison. The patient's extremities become cool, and an independently measured cardiac output decreases. The team uses the venous measurement to reason from oxygen delivery to tissue extraction before severe supply limitation lowers overall oxygen consumption.",
+    "prompt": "Which change follows the reduction in blood flow?",
+    "options": {
+      "A": "An increased arteriovenous oxygen content difference",
+      "B": "A decreased extraction fraction",
+      "C": "An increased mixed venous oxygen content",
+      "D": "An increased CO₂-independent arterial oxygen tension from the bleed",
+      "E": "An obligatory rise in arterial hemoglobin saturation above 100%"
+    },
+    "answer": "A",
+    "why": "With reduced flow and sustained demand, tissues extract more oxygen from each unit of blood. Mixed venous content and saturation fall, widening the arterial–venous difference.",
+    "zh": "低血流而耗氧需求维持时，组织摄氧比例上升，静脉氧含量下降。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-06",
+    "type": "c",
+    "context": "In a patient with a mitochondrial respiratory chain toxin exposure, PaO₂ and arterial oxygen content are preserved. Lactate is very high and mixed venous oxygen content is elevated. Despite restored arterial pressure and adequate cardiac output, confusion and marked acidemia persist. The calculated systemic delivery from flow and arterial content is not low enough to explain the findings. The clinician uses the unusually oxygen-rich venous sample to locate a problem in tissue use rather than arterial uptake.",
+    "prompt": "Which class of hypoxia best fits?",
+    "options": {
+      "A": "Circulatory hypoxia with increased extraction",
+      "B": "Histotoxic hypoxia",
+      "C": "Hypoxemic hypoxia",
+      "D": "High-altitude hypoxemic hypoxia",
+      "E": "Hemic hypoxia from anemia"
+    },
+    "answer": "B",
+    "why": "Tissue cells fail to use delivered oxygen. Less oxygen is extracted per unit blood, so venous oxygen can remain high even while aerobic metabolism fails.",
+    "zh": "组织中毒性缺氧时细胞利用氧受阻，可见静脉氧高而乳酸升高。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-07",
+    "type": "c",
+    "context": "A patient at altitude initially hyperventilates and develops respiratory alkalosis. Several days later vigorous ventilation persists with less alkalemia. Pulse oximetry shows a stable but lower saturation than at sea level. By day four the patient still has a low PaCO₂, although the blood pH has moved closer to baseline. The question concerns the compensatory response that permits ventilatory drive to remain elevated as the alkalosis lessens.",
+    "prompt": "Which adaptation makes continued hyperventilation possible?",
+    "options": {
+      "A": "Renal bicarbonate retention",
+      "B": "Reduced renal ammonium excretion with bicarbonate retention",
+      "C": "Renal bicarbonate excretion",
+      "D": "Reduced carotid-body sensitivity eliminating respiratory drive",
+      "E": "Reduced HIF signaling decreasing hemoglobin synthesis"
+    },
+    "answer": "C",
+    "why": "Low inspired oxygen stimulates carotid-body output. Renal loss of bicarbonate compensates for hypocapnic alkalosis, and slower HIF responses increase erythropoiesis and angiogenesis.",
+    "zh": "高原早期过度通气致呼吸性碱中毒，随后肾排 HCO₃⁻ 帮助维持通气。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-08",
+    "type": "c",
+    "context": "A patient acutely ascends to a high altitude and then develops pulmonary edema. Echocardiography excludes elevated left-sided filling pressure. He was well before ascent, and imaging shows pulmonary edema within days without evidence of new left ventricular failure. The local vascular response to low alveolar oxygen is normally adaptive in a patch of lung. During broad hypoxic exposure, however, the same response is uneven across the circulation.",
+    "prompt": "Which pulmonary vascular response contributes to this edema?",
+    "options": {
+      "A": "Acute left ventricular mitral regurgitation from HIF activation",
+      "B": "Uniform systemic venodilation lowers pulmonary vascular pressure",
+      "C": "Reduced pulmonary vascular resistance from universal hypoxic dilation",
+      "D": "Uneven hypoxic pulmonary vasoconstriction raises local capillary pressure",
+      "E": "Reversal of all pulmonary blood flow into systemic arteries"
+    },
+    "answer": "D",
+    "why": "Regional hypoxic vasoconstriction can improve matching in a focal lung lesion. Diffuse hypoxia at altitude raises pulmonary pressures, and heterogeneous constriction can overperfuse vulnerable regions.",
+    "zh": "缺氧性肺血管收缩局部可调节 V/Q，弥漫且不均匀时可引起肺动脉高压和高原肺水肿。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-09",
+    "type": "m",
+    "context": "",
+    "prompt": "Which combination shifts the hemoglobin oxygen dissociation curve to the right?",
+    "options": {
+      "A": "Carbon monoxide, low temperature and low tissue CO₂",
+      "B": "Lower temperature, lower PaCO₂ and increased pH",
+      "C": "Higher temperature, lower pH and increased 2,3-BPG",
+      "D": "Lower 2,3-BPG, higher pH and lower temperature",
+      "E": "Fetal hemoglobin, lower PaCO₂ and low 2,3-BPG"
+    },
+    "answer": "C",
+    "why": "Higher temperature, acidity, CO₂ and 2,3-BPG decrease Hb affinity and favor tissue unloading. The Bohr effect links higher CO₂ and lower pH to that change.",
+    "zh": "升温、酸化、高 CO₂ 和高 2,3-BPG 使氧解离曲线右移，促进释氧。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-10",
+    "type": "c",
+    "context": "A critically ill patient has received very high inspired oxygen for a prolonged period. The team considers oxygen-related lung injury while reassessing the oxygen target. The team has been using high FiO₂ while managing the original lung injury. The patient's new findings are assessed along with infection, edema and mechanical lung stress. The teaching question is about how sustained high tissue oxygen exposure itself can add injury despite more oxygen being available for diffusion.",
+    "prompt": "Which mechanism contributes to toxicity at high oxygen exposure?",
+    "options": {
+      "A": "Inhibition of oxidative chemistry in the presence of excess oxygen",
+      "B": "Reactive oxygen species that exceed antioxidant defenses",
+      "C": "Selective stimulation of intestinal prostaglandin production",
+      "D": "Formation of carboxyhemoglobin by oxygen binding alone",
+      "E": "Acute loss of erythropoietin causing large-volume hemolysis"
+    },
+    "answer": "B",
+    "why": "Oxygen-related tissue injury depends on tension and exposure duration. Excess oxidants damage epithelium and endothelium. The premature retina and CNS under high oxygen pressure are other susceptible settings.",
+    "zh": "氧毒性受氧张力与暴露时间影响，活性氧过量可损伤屏障，早产儿视网膜亦易受影响。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-x01",
+    "type": "x-hyp",
+    "context": "Use 1.34 mL O₂/g hemoglobin and 0.003 mL O₂/dL/mm Hg for dissolved oxygen.",
+    "prompt": "What is the approximate arterial oxygen content before resuscitation?",
+    "options": {
+      "A": "19.9 mL O₂/dL",
+      "B": "8.9 mL O₂/dL",
+      "C": "13.3 mL O₂/dL",
+      "D": "6.5 mL O₂/dL",
+      "E": "26.7 mL O₂/dL"
+    },
+    "answer": "B",
+    "why": "Bound oxygen is approximately 1.34 × 6.5 × 0.99 = 8.62 mL/dL. The dissolved component is 0.30, giving about 8.9 mL/dL. Normal saturation and tension describe the loading of available hemoglobin and dissolved oxygen, while anemia reduces total content.",
+    "zh": "CaO₂ 约为 1.34×6.5×0.99+0.003×100＝8.9 mL/dL。饱和度正常仍可因 Hb 少而氧含量低。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-x02",
+    "type": "x-hyp",
+    "context": "At a teaching review two hypothetical interventions are contrasted at the original cardiac output and saturation. One raises PaO₂ from 100 to 200 mm Hg with Hb unchanged. The other raises Hb from 6.5 to 8.5 g/dL with PaO₂ unchanged.",
+    "prompt": "Which change gives the larger direct increase in calculated arterial oxygen content under these assumptions?",
+    "options": {
+      "A": "The higher PaO₂, about 3 mL/dL versus 0.3 mL/dL from the hemoglobin increase",
+      "B": "The two increases are equal because saturation is the same",
+      "C": "The hemoglobin increase, about 2.7 mL/dL versus 0.3 mL/dL from higher PaO₂",
+      "D": "The higher PaO₂, because bound oxygen makes no contribution at 99% saturation",
+      "E": "Neither change affects content until saturation falls below 90%"
+    },
+    "answer": "C",
+    "why": "At near-complete saturation, adding hemoglobin increases the bound term by 1.34 × 2 × 0.99, about 2.7 mL/dL. Raising PaO₂ by 100 adds only 0.3 mL/dL in dissolved oxygen. This calculation addresses oxygen content under fixed conditions.",
+    "zh": "饱和度已接近平台时，Hb 增加 2 g/dL 使氧含量多约 2.7 mL/dL，PaO₂ 升高 100 只增约 0.3。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "hyp-x03",
+    "type": "x-hyp",
+    "context": "After hemostasis and support, measured arterial content is 12 mL/dL and cardiac output is 4.2 L/min. He is warmer and venous oxygen saturation has risen.",
+    "prompt": "By approximately how much has estimated systemic oxygen delivery increased from baseline?",
+    "options": {
+      "A": "From 27 to 50 mL/min, an increase of about 23 mL/min",
+      "B": "From 89 to 120 mL/min, an increase of about 31 mL/min",
+      "C": "From 504 to 267 mL/min, a decrease of about 240 mL/min",
+      "D": "From 270 to 500 mL/min, an increase of about 230 mL/min",
+      "E": "From 300 to 420 mL/min, an increase of about 120 mL/min"
+    },
+    "answer": "D",
+    "why": "Systemic delivery is output times arterial content times 10 dL/L. Initial delivery is about 3.0 × 8.9 × 10 = 267 mL/min and follow-up delivery about 4.2 × 12 × 10 = 504. An unchanged PaO₂ misses the improvements in content and flow.",
+    "zh": "DO₂＝心排量×CaO₂×10。本例由约 270 增至 500 mL/min，PaO₂ 稳定并不排除供氧显著改善。",
+    "subject": "pathophysiology"
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "diu-01",
+    "type": "c",
+    "context": "A patient hospitalized with volume-overloaded heart failure receives an IV diuretic and promptly produces sodium-rich urine. Urinary calcium and magnesium excretion also rise. Over the next hour, urine output rises despite little change in filtration measurements. The attending notes that the loss of both divalent cations points to a reduction in an electrical driving force for paracellular reabsorption. The effect is much greater than expected from blocking a distal sodium–chloride transporter alone.",
+    "prompt": "Which site is inhibited?",
+    "options": {
+      "A": "NKCC2 in the thick ascending limb",
+      "B": "NCC in the distal convoluted tubule",
+      "C": "ENaC in the collecting duct",
+      "D": "SGLT2 in the proximal tubule",
+      "E": "V2 signaling in the collecting duct"
+    },
+    "answer": "A",
+    "why": "Loop diuretics block NKCC2 and reduce the lumen-positive potential sustained by K recycling. This reduces paracellular calcium and magnesium reabsorption and weakens the medullary gradient.",
+    "zh": "袢利尿药抑制 NKCC2，使管腔正电位减弱，故增加钙、镁排泄。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-02",
+    "type": "c",
+    "context": "A patient with recurrent calcium stones and idiopathic hypercalciuria is also being treated for hypertension. The clinician chooses a drug that reduces urinary calcium. A 24-hour collection confirms increased urinary calcium despite a normal serum calcium and adequate fluid intake. The stones have been analyzed as calcium oxalate. The choice should treat chronic blood pressure elevation and shift tubular calcium handling in a direction that helps this recurrent-stone phenotype.",
+    "prompt": "Which drug fits this purpose?",
+    "options": {
+      "A": "Furosemide",
+      "B": "Mannitol",
+      "C": "Chlorthalidone",
+      "D": "Tolvaptan",
+      "E": "Acetazolamide"
+    },
+    "answer": "C",
+    "why": "Thiazide-type blockade of NCC lowers urinary calcium through distal calcium handling and volume-dependent proximal reabsorption. Loop blockade instead promotes calcium loss.",
+    "zh": "噻嗪类减少尿钙，可用于部分高尿钙结石患者；袢利尿剂增加尿钙。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-03",
+    "type": "c",
+    "context": "A patient starts a prophylactic drug before ascending to high altitude. Urine becomes alkaline and serum bicarbonate falls. Before departure, the patient compares the initial urine and blood changes with those of an agent that mainly blocks sodium chloride reabsorption distal to the macula densa. The prophylactic drug increases urinary bicarbonate and causes a mild nongap acidosis, a change that can increase ventilatory drive at altitude.",
+    "prompt": "Which transporter or enzyme is the direct target?",
+    "options": {
+      "A": "Mineralocorticoid receptors",
+      "B": "Epithelial sodium channels",
+      "C": "NKCC2",
+      "D": "Carbonic anhydrase",
+      "E": "NCC"
+    },
+    "answer": "D",
+    "why": "Acetazolamide inhibits proximal tubular carbonic anhydrase and produces bicarbonaturia and hyperchloremic metabolic acidosis. The mild acidosis stimulates ventilation at altitude. The diuretic effect wanes as filtered bicarbonate falls.",
+    "zh": "乙酰唑胺使碳酸氢盐尿和轻度代谢性酸中毒，刺激高原通气。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-04",
+    "type": "c",
+    "context": "A 61-year-old patient with open-angle glaucoma is started on dorzolamide eye drops after a rise in intraocular pressure. Ophthalmic examination shows an open drainage angle, and the clinician wants to reduce fluid formation in the ciliary epithelium. In discussing the alternatives, she explains that some agents improve aqueous drainage while the selected drops act upstream on aqueous production.",
+    "prompt": "Which process explains the eye drop's therapeutic effect?",
+    "options": {
+      "A": "Increased uveoscleral outflow through FP receptor activation",
+      "B": "Increased aqueous production through β2 stimulation",
+      "C": "Aqueous drainage after α1-mediated mydriasis",
+      "D": "Reduced bicarbonate-dependent aqueous humor secretion",
+      "E": "Pupillary muscle contraction through M3 activation"
+    },
+    "answer": "D",
+    "why": "Carbonic anhydrase inhibition reduces aqueous humor production. Systemic acetazolamide also alkalinizes urine and may impair NH3 trapping as NH4⁺, a concern in advanced liver disease.",
+    "zh": "碳酸酐酶抑制减少房水生成。肝硬化患者使用全身用药须注意氨处理。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-05",
+    "type": "c",
+    "context": "A patient with heart failure receives mannitol for elevated intracranial pressure and shortly afterward develops worsening pulmonary edema. The change occurs early, before the anticipated rise in urine output. New crackles appear and the patient requires more oxygen. The team asks how an agent that eventually promotes water loss could first increase the load presented to a ventricle that was already operating at a high filling pressure.",
+    "prompt": "Which event precedes the increase in pulmonary filling pressure?",
+    "options": {
+      "A": "Inhibition of vascular α1-mediated venous return",
+      "B": "Direct blockade of renal sodium reabsorption at NCC",
+      "C": "A rapid fall in plasma osmolarity",
+      "D": "Immediate extrarenal loss of isotonic fluid",
+      "E": "Osmotic recruitment of water into the extracellular and intravascular compartments"
+    },
+    "answer": "E",
+    "why": "Filtered mannitol causes osmotic diuresis if filtration and urine flow are adequate. The early rise in extracellular osmolarity recruits water into the circulation and can aggravate congestion first.",
+    "zh": "甘露醇早期先扩充细胞外液和血容量，可加重心衰肺水肿。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-06",
+    "type": "c",
+    "context": "A patient with edema has a documented immediate hypersensitivity reaction to several sulfonamide loop diuretics. A loop agent without a sulfonamide group is desired. The reactions involved the loop drugs themselves and included rapid-onset swelling and urticaria. Volume overload still requires an agent acting at the usual loop target. The pharmacist distinguishes this history from an unrelated allergy and also reminds the team that a structural substitute can still cause dose-related hearing effects.",
+    "prompt": "Which agent fits that description?",
+    "options": {
+      "A": "Ethacrynic acid",
+      "B": "Chlorthalidone",
+      "C": "Torsemide",
+      "D": "Bumetanide",
+      "E": "Furosemide"
+    },
+    "answer": "A",
+    "why": "Ethacrynic acid is a non-sulfonamide loop diuretic that inhibits NKCC2. Ototoxicity remains an important risk. The history here specifies reactions to loop drugs themselves.",
+    "zh": "依他尼酸是非磺胺结构的袢利尿剂，仍应警惕耳毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-07",
+    "type": "c",
+    "context": "A patient receiving gentamicin develops tinnitus and hearing loss after rapid infusion of another drug for edema. The diuretic produces brisk sodium excretion during treatment of pulmonary congestion. Kidney function had recently declined, and the symptoms begin shortly after the infusion. The team identifies a toxicity that can be amplified by combining two drugs with adverse effects on the inner ear during the same admission.",
+    "prompt": "Which additional drug best fits the adverse interaction?",
+    "options": {
+      "A": "Furosemide",
+      "B": "Amiloride",
+      "C": "Tolvaptan",
+      "D": "Hydrochlorothiazide",
+      "E": "Spironolactone"
+    },
+    "answer": "A",
+    "why": "High loop-diuretic exposure, especially rapid IV delivery, can disturb cochlear ion transport. Concurrent aminoglycoside exposure increases the risk of ototoxicity.",
+    "zh": "大剂量快速静注袢利尿药合用氨基糖苷，可增加耳毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-08",
+    "type": "c",
+    "context": "A patient taking oral furosemide has inconsistent diuresis during episodes of bowel edema. His clinician reviews alternative oral loop agents. At the same oral dose he shows a predictable response when near his dry weight and a delayed, much smaller response during congestion. Renal function remains stable across these episodes. The prescriber wants to compare oral agents before assuming that the differing urine output represents pharmacodynamic resistance.",
+    "prompt": "Which agent generally has a longer duration and more predictable oral bioavailability than furosemide?",
+    "options": {
+      "A": "Torsemide",
+      "B": "A higher dose of furosemide with food",
+      "C": "Ethacrynic acid as an otoprotective agent",
+      "D": "Acetazolamide",
+      "E": "Chlorothiazide"
+    },
+    "answer": "A",
+    "why": "Torsemide typically has more reliable oral absorption and a longer duration than furosemide. Bumetanide also has relatively reliable oral absorption. These are pharmacokinetic distinctions.",
+    "zh": "托拉塞米口服吸收通常更稳定、作用更长。布美他尼的口服吸收也较可靠。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-09-r2",
+    "type": "c",
+    "context": "A 71-year-old woman starts chlorthalidone for hypertension. Two weeks later she reports nausea and mild unsteadiness. Her sodium has fallen from 139 to 124 mEq/L and potassium from 4.0 to 3.2 mEq/L. Serum osmolality is 261 mOsm/kg and urine osmolality is 420 mOsm/kg. Kidney function has not changed. She has been drinking extra water since starting the medication.",
+    "prompt": "Which change in tubular transport most directly contributes to the fall in serum sodium?",
+    "options": {
+      "A": "Increased water reabsorption through direct activation of collecting-duct V₂ receptors",
+      "B": "Reduced glucose reabsorption through inhibition of proximal tubular SGLT2",
+      "C": "Reduced sodium chloride reabsorption in the water-impermeable distal convoluted tubule",
+      "D": "Reduced sodium reabsorption through blockade of collecting-duct ENaC",
+      "E": "Loss of the medullary osmotic gradient through inhibition of NKCC2"
+    },
+    "answer": "C",
+    "why": "Chlorthalidone inhibits NCC in the water-impermeable distal convoluted tubule, reducing the kidney’s capacity to excrete a dilute urine. Increased water intake and nonosmotic vasopressin release in some patients compound water retention relative to solute. NKCC2 inhibition describes a loop diuretic and reduces the medullary gradient needed to concentrate urine.",
+    "zh": "氯噻酮抑制不透水远曲小管的 NCC，尿液最大稀释能力下降。摄水增加及部分患者的加压素升高可促使水相对潴留，出现低渗性低钠。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-10",
+    "type": "c",
+    "context": "After a diuretic is increased, a patient develops hypokalemic metabolic alkalosis. Urine chloride remains high while the medication is active. Serum chloride has fallen and blood pressure is lower than before the dose change. The patient has had no vomiting or gastric drainage. The trainee initially attributes the alkali change to direct bicarbonate delivery but is asked to trace the sodium that still arrives at the collecting duct.",
+    "prompt": "Which downstream process helps explain the potassium and hydrogen loss?",
+    "options": {
+      "A": "Blockade of collecting duct ENaC",
+      "B": "Increased proximal bicarbonate excretion from carbonic anhydrase inhibition",
+      "C": "Reduced principal-cell sodium reabsorption after MR blockade",
+      "D": "Increased distal sodium delivery together with aldosterone-dependent transport",
+      "E": "Activation of the vasopressin V2 receptor"
+    },
+    "answer": "D",
+    "why": "Loop and thiazide diuretics deliver more sodium downstream and activate RAAS through volume loss. Distal sodium uptake supports K⁺ and H⁺ secretion, and chloride depletion helps sustain alkalosis.",
+    "zh": "袢或噻嗪促远端钠递送并激活醛固酮，促进排钾、排氢。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-11",
+    "type": "c",
+    "context": "A patient beginning hydrochlorothiazide returns with a painful red first metatarsophalangeal joint. Aspiration shows needle-shaped negatively birefringent crystals. Blood pressure improved after the recent medication change. Creatinine is close to baseline, and the patient reports no new alcohol intake or change in diet. The team links the crystal flare to a tubular consequence of therapy rather than to a direct rise in purine synthesis.",
+    "prompt": "Which renal change contributed to the flare?",
+    "options": {
+      "A": "Increased urinary urate loss due to URAT1 inhibition",
+      "B": "Increased uricase activity",
+      "C": "Suppression of hepatic xanthine oxidase",
+      "D": "Inhibition of aldosterone synthesis",
+      "E": "Reduced net renal urate clearance"
+    },
+    "answer": "E",
+    "why": "Thiazide-related volume contraction and altered proximal tubular transport can reduce renal urate clearance. Thiazides can also cause hyponatremia, hypokalemia and impaired glucose tolerance.",
+    "zh": "噻嗪可减少尿酸清除并诱发痛风，同时留意低钠、低钾及血糖改变。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-12",
+    "type": "c",
+    "context": "A child has early severe hypertension, hypokalemia, suppressed renin, and low aldosterone. Genetic testing shows gain of function of a collecting-duct sodium channel. Several relatives developed similar blood pressure elevation at a young age. Renal imaging and cortisol evaluation are unrevealing. The specialist wants to inhibit the channel through which sodium is entering principal cells, since the low circulating aldosterone makes targeting aldosterone action alone a poor match for the inherited defect.",
+    "prompt": "Which drug directly treats the transport abnormality?",
+    "options": {
+      "A": "Amiloride",
+      "B": "Mannitol",
+      "C": "Spironolactone",
+      "D": "Tolvaptan",
+      "E": "Acetazolamide"
+    },
+    "answer": "A",
+    "why": "Liddle syndrome involves excess ENaC activity independent of aldosterone. Amiloride and triamterene inhibit ENaC directly. The low aldosterone makes mineralocorticoid receptor antagonism poorly suited to the mechanism.",
+    "zh": "Liddle 综合征由 ENaC 过度开放所致，首要药理靶点是 ENaC 本身。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-13",
+    "type": "c",
+    "context": "A man with primary aldosteronism develops tender breast enlargement while taking spironolactone. His clinician wants a more selective drug in the same class. His pressure and potassium improved on the original regimen and renin became detectable. He has no liver disease or new medication that affects sex hormones. The new agent should retain mineralocorticoid receptor antagonism while reducing the off-target endocrine effect identified during follow-up.",
+    "prompt": "Which replacement would best fit?",
+    "options": {
+      "A": "Eplerenone",
+      "B": "Indapamide",
+      "C": "Tolvaptan",
+      "D": "Amiloride",
+      "E": "Triamterene"
+    },
+    "answer": "A",
+    "why": "Eplerenone is a more selective mineralocorticoid receptor antagonist with fewer antiandrogenic effects. It can still cause hyperkalemia, particularly with reduced filtration or other RAAS blockade.",
+    "zh": "依普利酮对 MR 更具选择性，较少出现抗雄激素副作用，仍有高钾风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-14",
+    "type": "c",
+    "context": "A euvolemic patient with persistent inappropriate vasopressin activity is given a selective V2 antagonist under sodium monitoring. Urine that had previously remained concentrated becomes much more dilute after therapy, although sodium excretion increases little. The treatment team emphasizes checking serum sodium during the first response. They want to distinguish a drug that causes free-water loss from a tubular agent that primarily increases natriuresis.",
+    "prompt": "Which renal effect accounts for the resulting aquaresis?",
+    "options": {
+      "A": "Greater NKCC2-mediated medullary hypertonicity",
+      "B": "Increased urea reabsorption in proximal tubules",
+      "C": "Increased collecting-duct ENaC expression",
+      "D": "Inhibition of sodium-glucose transport in proximal tubules",
+      "E": "Reduced aquaporin-2 insertion in collecting-duct principal cells"
+    },
+    "answer": "E",
+    "why": "Tolvaptan blocks V2 signaling and lowers aquaporin-2 insertion, increasing free-water excretion. Excessively rapid correction of hyponatremia is a central risk. Conivaptan blocks V1a and V2 receptors.",
+    "zh": "V2 拮抗减少 AQP2 入膜，主要排自由水，须防血钠上升过快。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-15",
+    "type": "m",
+    "context": "",
+    "prompt": "How do highly protein-bound loop diuretics reach their luminal transporter in the thick ascending limb?",
+    "options": {
+      "A": "V2-dependent transcytosis in collecting ducts",
+      "B": "Active reabsorption through distal NCC",
+      "C": "Free glomerular filtration of the albumin-bound fraction",
+      "D": "Proximal tubular organic anion secretion",
+      "E": "Uptake into red cells followed by passive release"
+    },
+    "answer": "D",
+    "why": "Organic anion transport in the proximal tubule delivers loop drug to the lumen. Reduced renal function or competition for secretion can decrease delivery at a given plasma exposure.",
+    "zh": "袢利尿药主要靠近端有机阴离子分泌进入管腔，才能抑制 NKCC2。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "diu-16",
+    "type": "c",
+    "context": "A patient starts a thiazide for hypertension. Plasma volume falls early. Several weeks later volume has partly recovered, yet arterial pressure remains below baseline. Measurements made during the first days showed reduced cardiac output along with natriuresis. At the later visit resting cardiac output is close to its pretreatment value, even though the blood pressure effect persists. The fellow uses this time course to distinguish the early volume effect from the dominant chronic hemodynamic change.",
+    "prompt": "Which later hemodynamic change best accounts for the sustained response?",
+    "options": {
+      "A": "Lower systemic vascular resistance",
+      "B": "Higher systemic vascular resistance from renal autoregulation",
+      "C": "Persistent venous pooling from nitrate activation",
+      "D": "Progressively falling plasma potassium as the sole sustained effect",
+      "E": "Progressively rising cardiac output as the sole sustained effect"
+    },
+    "answer": "A",
+    "why": "Early natriuresis lowers plasma volume and cardiac output. During continued treatment, cardiac output often returns toward baseline while peripheral resistance falls. The later vascular changes have several proposed contributors.",
+    "zh": "噻嗪早期通过利钠减容量，长期血压仍下降常与外周阻力降低相关。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-17",
+    "type": "c",
+    "context": "A patient taking lithium develops nephrogenic diabetes insipidus with polyuria and dilute urine. A drug is chosen to directly reduce lithium entry into the affected collecting-duct cells. Serum sodium rises when access to water is limited, and urine concentrates poorly despite desmopressin. His psychiatrist plans to continue lithium for now. The renal team distinguishes blocking the route of lithium entry from other measures that reduce urine volume through proximal sodium and water handling.",
+    "prompt": "Which drug accomplishes this?",
+    "options": {
+      "A": "Hydrochlorothiazide",
+      "B": "Mannitol",
+      "C": "Tolvaptan",
+      "D": "Acetazolamide",
+      "E": "Amiloride"
+    },
+    "answer": "E",
+    "why": "Lithium enters principal cells in part through ENaC. Amiloride closes this route. Thiazides can also reduce urine volume through mild volume contraction and greater proximal reabsorption, but can increase serum lithium exposure.",
+    "zh": "阿米洛利阻断 ENaC，减少锂进入主细胞。噻嗪另可减少尿量，但需留意锂蓄积。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-x01",
+    "type": "x-diu",
+    "context": "He is still congested and there is concern that intestinal edema is impairing absorption. The team wants a more predictable onset of natriuresis during initial treatment.",
+    "prompt": "Which change best addresses the route-dependent limitation and the clinical goal?",
+    "options": {
+      "A": "Use oral spironolactone alone to obtain rapid high-ceiling sodium loss",
+      "B": "Use vasopressin to increase water reabsorption before diuresis",
+      "C": "Use a titrated IV loop diuretic to achieve predictable early tubular delivery",
+      "D": "Use oral hydrochlorothiazide alone at an equivalent tablet count",
+      "E": "Use IV mannitol to increase venous return and filtration"
+    },
+    "answer": "C",
+    "why": "IV administration avoids uncertain gut absorption, although the loop drug still must be secreted into the proximal lumen to reach NKCC2. The preserved perfusion and clear overload favor decongestion. NSAID withdrawal also removes a drug that can blunt renal perfusion and natriuresis.",
+    "zh": "肠壁水肿可使口服药吸收不稳定。静脉袢利尿可较可预测地实现减充血，药物仍须经小管分泌到达管腔靶点。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-x02",
+    "type": "x-diu",
+    "context": "After escalation, serial measurements confirm a loop response, but net sodium and fluid loss remain inadequate. Potassium and sodium are currently normal and close laboratory monitoring is available.",
+    "prompt": "Which partner blocks a compensatory segment downstream of the loop site?",
+    "options": {
+      "A": "Desmopressin, increasing V2-dependent water recovery",
+      "B": "A second loop drug, simultaneously targeting the same NKCC2 site",
+      "C": "Tolvaptan, decreasing collecting-duct water permeability through V2 antagonism",
+      "D": "Mannitol, acting primarily as a filtered osmole",
+      "E": "Metolazone, inhibiting NCC in the distal convoluted tubule"
+    },
+    "answer": "E",
+    "why": "Distal sodium uptake can reclaim sodium delivered by NKCC2 blockade. Metolazone adds distinct NCC inhibition and can increase natriuresis. The response can be abrupt, so sodium, potassium, renal function and volume status need reassessment.",
+    "zh": "袢利尿后递送到远端的钠可被代偿重吸收。美托拉宗联合阻断 NCC 可增加排钠，但要警惕低钠、低钾和容量不足。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "diu-x03",
+    "type": "x-diu",
+    "context": "The next morning he remains edematous, but has brisk urine output, potassium 2.7 mEq/L, magnesium 1.4 mg/dL, chloride 89 mEq/L, and bicarbonate 37 mEq/L. Telemetry now shows frequent premature ventricular beats.",
+    "prompt": "Which interpretation best guides the immediate reassessment of the regimen?",
+    "options": {
+      "A": "The alkalosis establishes that acetazolamide has accumulated as the principal cause",
+      "B": "A V2-driven aquaresis explains the combined hypokalemia and hypomagnesemia",
+      "C": "Loss of distal sodium delivery has produced potassium wasting independent of the loop",
+      "D": "Dilutional values from congestion establish that the current doses should be increased unchanged",
+      "E": "Sequential blockade has produced electrolyte depletion that can amplify ventricular ectopy"
+    },
+    "answer": "E",
+    "why": "Loop and thiazide-type therapy increase renal potassium loss, and loop therapy can increase magnesium loss. Chloride depletion and distal hydrogen secretion help sustain the alkalosis. Persistent edema can coexist with clinically important electrolyte depletion, so the regimen and replacement needs should be reassessed.",
+    "zh": "仍有水肿不能排除电解质耗竭。联合利尿导致低钾、低镁及低氯性碱中毒时，应纠正缺失并重新评估利尿强度。",
+    "subject": "pharmacology"
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "sepsis-01",
+    "type": "c",
+    "context": "A patient develops bacterial pneumonia with a new rise in SOFA score of three points from hypoxemia and thrombocytopenia. There is no need for vasopressors after initial treatment. Before the infection there was no respiratory or hematologic organ dysfunction. Cultures grow a plausible pathogen and the patient now needs supplemental oxygen. The clinician compares new organ injury with the separate hemodynamic criteria for the shock subgroup, rather than interpreting fever and tachycardia alone.",
+    "prompt": "Which classification best fits?",
+    "options": {
+      "A": "Septic shock by the Sepsis-3 clinical criteria",
+      "B": "Sepsis",
+      "C": "Uncomplicated infection with no new organ dysfunction",
+      "D": "Primary cardiogenic shock",
+      "E": "Sterile SIRS unrelated to infection"
+    },
+    "answer": "B",
+    "why": "Sepsis-3 defines sepsis as life-threatening organ dysfunction due to a dysregulated response to infection. An acute SOFA rise of at least two helps operationalize the definition. Septic shock has additional hemodynamic and lactate criteria.",
+    "zh": "感染伴新发 SOFA 升高 ≥2 支持脓毒症。脓毒性休克还需满足循环及乳酸条件。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-02",
+    "type": "c",
+    "context": "After adequate fluid resuscitation for a confirmed infection, a patient requires vasopressors to maintain MAP 65 mm Hg and lactate remains 3.1 mmol/L. The team has reassessed preload and starts antibiotics and source control. The elevated lactate persists during repeated draws and the present pressure requires support. A trainee asks whether blood pressure at the target on medication makes the clinical shock criteria inapplicable. The attending reviews what each measurement represents.",
+    "prompt": "Which classification follows from these findings?",
+    "options": {
+      "A": "Septic shock by Sepsis-3 criteria",
+      "B": "Isolated type II respiratory failure",
+      "C": "Sterile systemic inflammation alone",
+      "D": "Sepsis without shock because MAP is now 65 mm Hg",
+      "E": "Compensated hypovolemia by definition despite the infection"
+    },
+    "answer": "A",
+    "why": "Sepsis-3 identifies septic shock by vasopressor dependence to maintain MAP at least 65 and lactate above 2 despite adequate resuscitation. The supported MAP must be interpreted with the drug requirement.",
+    "zh": "充分复苏后仍需升压药维持 MAP ≥65 且乳酸 >2 mmol/L，符合 Sepsis-3 脓毒性休克判据。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-03",
+    "type": "c",
+    "context": "A patient with extensive burns has fever, tachycardia, tachypnea and leukocytosis on day 1. A careful assessment finds no evidence of infection. Cultures and serial examinations are reassessed, but the early syndrome begins close to the time of the tissue injury. The team explains that activated innate immunity can respond to material released by damaged host cells as well as to microbial products. Fever and tachycardia have more than one possible trigger.",
+    "prompt": "Which framework can explain the initial response?",
+    "options": {
+      "A": "Sterile systemic inflammation driven by damage signals",
+      "B": "Histotoxic hypoxia established by tachycardia",
+      "C": "Septic shock established by temperature alone",
+      "D": "Sepsis established by leukocytosis alone",
+      "E": "Immune paralysis established by any fever"
+    },
+    "answer": "A",
+    "why": "Tissue injury releases DAMPs and can cause SIRS without infection. Sepsis requires suspected or established infection with attributable acute organ dysfunction.",
+    "zh": "烧伤可经损伤相关信号产生无菌性全身炎症；脓毒症需结合感染及器官功能障碍。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-04",
+    "type": "c",
+    "context": "A patient survives the initial inflammatory phase of sepsis. A week later, persistent lymphopenia, poor monocyte responses, and a new opportunistic infection emerge while some inflammatory markers remain elevated. There was earlier evidence of a strong inflammatory and coagulation response. During apparent hemodynamic recovery, antigen presentation remains impaired even as some inflammatory markers stay high. The clinician considers simultaneous changes across different immune pathways rather than assuming the patient moves cleanly from one single immune state to another.",
+    "prompt": "Which mechanism is most consistent with the combined pattern?",
+    "options": {
+      "A": "A drug-induced rise in glomerular filtration alone",
+      "B": "Exclusive activation of cardiac beta receptors",
+      "C": "Complete resolution of all host response before the second infection",
+      "D": "A selective increase in antigen presentation in every monocyte",
+      "E": "Concurrent immune suppression and ongoing inflammatory activation"
+    },
+    "answer": "E",
+    "why": "Proinflammatory and compensatory anti-inflammatory pathways can coexist. Lymphocyte loss and impaired antigen presentation increase the risk of secondary infection while tissue inflammation may persist.",
+    "zh": "促炎与免疫抑制可同时存在，淋巴细胞减少及抗原呈递弱化可提高继发感染风险。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-05",
+    "type": "c",
+    "context": "A patient with major trauma has early organ dysfunction, improves after initial stabilization, and then develops progressive lung, renal and coagulation failure following an abdominal infection. Respiratory support had been reduced and urine output had improved before the second event. Several new organ failures emerge together after the infection is recognized. The team considers whether the late pattern is a direct uninterrupted effect of the original injury or a systemic response to a later insult.",
+    "prompt": "Which framework best describes the later deterioration?",
+    "options": {
+      "A": "Secondary MODS after a second hit",
+      "B": "Uncomplicated localized infection",
+      "C": "Early compensated hemorrhagic shock alone",
+      "D": "Isolated hepatopulmonary syndrome",
+      "E": "Primary direct single-phase MODS"
+    },
+    "answer": "A",
+    "why": "A delayed second insult can amplify systemic inflammation and produce secondary multiple organ dysfunction after partial initial recovery. Track organ function and the amount of support each requires.",
+    "zh": "初次损伤后短暂稳定，再因感染出现多器官障碍，符合二次打击后的继发性 MODS。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-06",
+    "type": "c",
+    "context": "A sepsis patient has an arterial PaO₂ near 82 mm Hg on two successive days. FiO₂ rises from 0.35 to 0.65, and PEEP is unchanged. The ventilator alarm settings did not change and the samples are compared at steady state. Although the absolute oxygen tension is similar, the bedside team has had to deliver more oxygen to maintain it. They use both the measured tension and the inspired fraction to interpret the change.",
+    "prompt": "Which interpretation best reflects lung trajectory?",
+    "options": {
+      "A": "Dead space decreased because PaO₂ remained stable",
+      "B": "Oxygenation efficiency improved because FiO₂ rose",
+      "C": "Oxygen delivery necessarily fell in exact proportion to FiO₂",
+      "D": "Oxygenation efficiency deteriorated despite similar PaO₂",
+      "E": "Both ventilation and oxygenation are unchanged because PaO₂ is unchanged"
+    },
+    "answer": "D",
+    "why": "P/F fell from about 234 to 126. An apparently stable oxygen tension can require substantially more support. Setpoints and support intensity are part of the trend.",
+    "zh": "PaO₂ 稳定但所需 FiO₂ 上升，P/F 从约 234 降至 126，提示氧合能力恶化。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-07",
+    "type": "c",
+    "context": "A patient with severe sepsis develops thrombocytopenia, falling fibrinogen, prolonged PT, elevated D-dimer, and simultaneous digital ischemia and oozing from puncture sites. The laboratory changes are progressive during ongoing infection rather than present before admission. No medication explains all abnormalities at once. The clinician looks for a mechanism that can reduce small-vessel flow and deplete the substrates required to maintain hemostasis elsewhere during the same period.",
+    "prompt": "Which process explains both findings?",
+    "options": {
+      "A": "Uncomplicated dilutional anemia without coagulation activation",
+      "B": "Isolated inhibition of platelet COX-1 by low-dose aspirin",
+      "C": "Disseminated activation of coagulation with factor and platelet consumption",
+      "D": "Isolated vitamin K deficiency as the entire process",
+      "E": "Hemolysis without thrombin generation"
+    },
+    "answer": "C",
+    "why": "Sepsis can activate endothelial and tissue-factor–dependent coagulation, producing microvascular fibrin and consumptive bleeding. Coagulation trends and context help distinguish DIC from isolated thrombocytopenia.",
+    "zh": "脓毒症可激活凝血形成微血栓，并消耗血小板及凝血因子，出现缺血与出血并存。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-08",
+    "type": "c",
+    "context": "A patient in septic shock has MAP 68 mm Hg while the norepinephrine requirement increases. Capillary refill is prolonged, urine output falls, and lactate rises. There is no clear bleeding and a repeat preload assessment does not show a large stroke-volume response. Despite a pressure close to the target, she remains somnolent and her extremities are mottled. The team compares the pressure trend with the intensity of support and the response of individual organs.",
+    "prompt": "Which conclusion best integrates the trends?",
+    "options": {
+      "A": "Oliguria establishes that blood pressure measurement is erroneous",
+      "B": "Adequate-looking pressure coexists with persistent or worsening organ hypoperfusion",
+      "C": "Shock has resolved as long as MAP exceeds 65 mm Hg",
+      "D": "Higher norepinephrine dose establishes normal regional flow",
+      "E": "Rising lactate alone proves new myocardial infarction"
+    },
+    "answer": "B",
+    "why": "Blood pressure can be maintained with escalating drugs while flow distribution, cell metabolism, or organ perfusion worsens. Integrate perfusion signs, lactate kinetics, and support needs.",
+    "zh": "升压药维持的 MAP 不能单独代表组织灌注恢复，要结合毛细血管再充盈、尿量及乳酸趋势。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-09",
+    "type": "c",
+    "context": "An ICU patient has septic shock from a drainable intra-abdominal abscess. Antibiotics and initial hemodynamic support have been started. Imaging shows that the collection persists and is accessible to the treating team. Fluid and vasopressor support have improved measured pressure but organ function has not returned to baseline. The clinicians want to address the ongoing infection directly while continuing antimicrobials and careful reassessment.",
+    "prompt": "Which next intervention most directly reduces the ongoing initiating burden?",
+    "options": {
+      "A": "Empiric beta blockade to reduce heart rate instead of treating the lesion",
+      "B": "Elevation of MAP alone to ensure bacterial clearance",
+      "C": "Substitution of norepinephrine for all antibiotics",
+      "D": "Prompt drainage or other definitive source control as feasible",
+      "E": "Escalation of supplemental oxygen as the sole treatment of infection"
+    },
+    "answer": "D",
+    "why": "Source control reduces continued pathogen and inflammatory stimulus. Vasoactive and respiratory support preserve function while antibiotics and definitive source management address the cause.",
+    "zh": "可引流脓肿应及时控制感染源，抗菌药与器官支持承担不同作用。",
+    "ref": "ssc",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-x01",
+    "type": "x-sepsis",
+    "context": "The norepinephrine dose is rising to maintain MAP 65 mm Hg. A preload reassessment still shows limited volume responsiveness and no evidence of low cardiac contractility.",
+    "prompt": "Which adjunct best addresses the vascular component through a separate receptor pathway?",
+    "options": {
+      "A": "Furosemide solely to increase blood pressure through urinary sodium loss",
+      "B": "Vasopressin added to norepinephrine",
+      "C": "Desmopressin to induce V2-dependent aquaresis",
+      "D": "Dobutamine alone because the ventricle is hyperdynamic",
+      "E": "Nitroprusside to lower systemic resistance further"
+    },
+    "answer": "B",
+    "why": "Persistent vasoplegia despite initial volume assessment and norepinephrine supports adding a vasopressor such as vasopressin. It acts through vascular V1a and can reduce dependence on escalating adrenergic doses. Reassessment remains important because a MAP target is only one goal.",
+    "zh": "容量反应差、心肌收缩尚强且升压药需求增加，提示持续血管麻痹，可经 V1a 路径加用加压素。",
+    "ref": "ssc",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "sepsis-x02",
+    "type": "x-sepsis",
+    "context": "A trainee argues that antibiotics and an acceptable MAP already address all urgent drivers of illness. Biliary imaging continues to show obstruction.",
+    "prompt": "Which next action most directly reduces the continuing infectious stimulus?",
+    "options": {
+      "A": "Add a renal vasodilator as definitive treatment of the obstructed biliary system",
+      "B": "Replace antibiotics with a prolonged course of corticosteroid for bilirubin reduction",
+      "C": "Urgent coordination of biliary decompression and source control while continuing supportive treatment",
+      "D": "Withhold any drainage until lactate and all organ markers normalize",
+      "E": "Escalate vasopressors as the sole substitute for removing the obstruction"
+    },
+    "answer": "C",
+    "why": "An obstructed infected biliary system continues to generate infectious and inflammatory burden. Antibiotics and hemodynamic support accompany timely decompression when feasible. A supported MAP does not demonstrate infection control.",
+    "zh": "有明确感染性胆道梗阻时，应在抗菌及支持治疗同时尽快协调胆道引流，解除持续感染源。",
+    "ref": "ssc",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "sepsis-x03",
+    "type": "x-sepsis",
+    "context": "With MAP held at 65–69 mm Hg, the platelet count falls from 178,000 to 53,000/µL, PT prolongs, fibrinogen drops, and D-dimer rises. There is now oozing from two puncture sites and new distal mottling.",
+    "prompt": "Which process best integrates the hematologic and perfusion findings?",
+    "options": {
+      "A": "Aspirin alone causes severe depletion of clotting factors while preserving platelet function",
+      "B": "Warfarin effect alone explains both falling platelets and new microvascular occlusion",
+      "C": "Systemic coagulation activation produces microthrombi and consumes platelets and clotting factors",
+      "D": "An isolated dilutional change lowers fibrinogen and proves microvascular patency",
+      "E": "Increased renal erythropoietin restores microvascular flow and causes the bleeding"
+    },
+    "answer": "C",
+    "why": "Sepsis-associated DIC can cause both microvascular thrombosis and bleeding from consumption. The falling platelet and fibrinogen trends plus elevated fibrin breakdown markers support this pattern. Macrovascular pressure can improve while microvascular injury progresses.",
+    "zh": "血小板和纤维蛋白原下降、D-二聚体升高，合并缺血与渗血，支持脓毒症相关 DIC 的微血栓与凝血消耗。",
+    "ref": "ssc",
+    "subject": "pathophysiology"
+  }
+]

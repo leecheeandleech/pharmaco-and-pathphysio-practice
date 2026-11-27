@@ -1,0 +1,241 @@
+[
+  {
+    "id": "ep-01",
+    "type": "m",
+    "context": "",
+    "prompt": "What carries the main phase 0 inward current in an AV nodal action potential?",
+    "options": {
+      "A": "Inward rectifier potassium current",
+      "B": "L-type calcium current",
+      "C": "Fast sodium current",
+      "D": "Transient outward potassium current",
+      "E": "Rapid delayed rectifier potassium current"
+    },
+    "answer": "B",
+    "why": "Calcium channels drive the nodal upstroke. Fast Nav1.5-mediated sodium influx drives the upstroke in working ventricular muscle and Purkinje tissue.",
+    "zh": "结区 0 相主要靠 L 型钙流，工作心肌快速 0 相主要靠钠流。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-02",
+    "type": "m",
+    "context": "",
+    "prompt": "Which current helps hold a normal working ventricular myocyte near a stable negative resting potential during phase 4?",
+    "options": {
+      "A": "If",
+      "B": "Ito",
+      "C": "IK1",
+      "D": "ICa,L",
+      "E": "IKr alone"
+    },
+    "answer": "C",
+    "why": "Inward rectifier potassium conductance stabilizes phase 4 near the potassium equilibrium potential. Pacemaker cells have weaker IK1 and use If and other currents to generate spontaneous diastolic depolarization.",
+    "zh": "心室肌 IK1 稳定静息电位。起搏细胞 IK1 较弱并有 4 相自动去极化。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-03",
+    "type": "m",
+    "context": "",
+    "prompt": "Selective suppression of the ventricular L-type calcium current changes which feature most directly?",
+    "options": {
+      "A": "The amplitude of late outward IKr in isolation",
+      "B": "Inward current during the phase 2 plateau",
+      "C": "The fast sodium upstroke in phase 0",
+      "D": "The potassium-dominant resting phase 4 conductance",
+      "E": "The early transient outward phase 1 current"
+    },
+    "answer": "B",
+    "why": "Phase 2 reflects inward calcium current balancing outward potassium currents. Calcium entry also triggers SR calcium release and links the action potential to contraction.",
+    "zh": "心室 2 相平台有内向钙流与外向钾流平衡，L 型钙流也触发肌浆网释放钙。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-04",
+    "type": "c",
+    "context": "A patient exposed to a drug with potent fast sodium channel blockade develops rate-dependent QRS widening with little change in AV nodal conduction. A baseline tracing at rest had a narrow QRS. During atrial pacing the new widening increases at shorter cycle lengths, while the PR interval varies little. The attending asks the team to separate a delay in ventricular depolarization from a change in the AV nodal calcium-dependent interval.",
+    "prompt": "Which tissue action best explains the QRS finding?",
+    "options": {
+      "A": "Enhanced IK1 in the sinus node",
+      "B": "Earlier recovery of inactivated ventricular sodium channels",
+      "C": "Slower calcium-dependent conduction confined to the AV node",
+      "D": "Slower phase 0 and conduction in His–Purkinje and ventricular tissue",
+      "E": "Accelerated ventricular phase 0 depolarization"
+    },
+    "answer": "D",
+    "why": "The QRS records the spread of ventricular depolarization. Fast sodium channel blockade slows that spread, especially if channels have insufficient time to unbind drug or recover between beats.",
+    "zh": "快钠通道阻断使心室除极传播变慢，QRS 可随心率加快而增宽。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ep-05-r2",
+    "type": "c",
+    "context": "A 64-year-old man presents with two hours of palpitations. Blood pressure is 122/78 mm Hg. The ECG shows a narrow-complex rhythm with a ventricular rate of 150/min and nearly constant R–R intervals. During a brief increase in AV nodal block, additional uniform negative deflections become visible in leads II, III and aVF. These deflections continue at 300/min while the ventricular response slows.",
+    "prompt": "Which rhythm best explains the tracing before the increase in AV nodal block?",
+    "options": {
+      "A": "Atrial flutter with 2:1 AV conduction",
+      "B": "Atrial fibrillation with rapid ventricular response",
+      "C": "Sinus tachycardia with 1:1 AV conduction",
+      "D": "Multifocal atrial tachycardia",
+      "E": "AV nodal reentrant tachycardia"
+    },
+    "answer": "A",
+    "why": "Uniform rapid atrial activity at about 300/min with a regular ventricular rate of 150/min indicates atrial flutter with 2:1 conduction. Increasing AV nodal block exposes flutter waves without stopping the atrial circuit. Atrial fibrillation and multifocal atrial tachycardia usually produce irregular ventricular timing. In AV nodal reentry, the AV node is part of the tachycardia circuit.",
+    "zh": "规则房率约 300/min、室率约 150/min，对应房扑 2∶1 下传。房室结阻滞加深时扑动波显露，心房折返仍持续。",
+    "ref": "af",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-06",
+    "type": "c",
+    "context": "A 76-year-old with syncope has conducted beats with identical PR intervals, a wide QRS, and intermittent P waves without QRS complexes. Atrial rate stays regular. During a second captured episode the P waves continue on schedule even when the QRS is absent. Conducted beats have no progressive prolongation of the PR interval, and there is no premature P wave hidden in the T wave. Electrolytes are normal and symptoms occur during pauses.",
+    "prompt": "Where is the conduction failure most likely?",
+    "options": {
+      "A": "His–Purkinje system",
+      "B": "AV node showing progressive decremental delay",
+      "C": "Left atrial appendage",
+      "D": "Ventricular free wall distal to all conduction tissue",
+      "E": "Sinus node"
+    },
+    "answer": "A",
+    "why": "A stable PR before sudden dropped beats with wide QRS favors Mobitz II and infranodal disease. This pattern carries a risk of progression to complete block.",
+    "zh": "PR 固定却突然漏传且 QRS 宽，提示希浦系统病变及进展风险。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-07",
+    "type": "m",
+    "context": "",
+    "prompt": "What type of triggered activity interrupts the late ventricular plateau before repolarization is complete in long-QT conditions?",
+    "options": {
+      "A": "Delayed afterdepolarization",
+      "B": "Sustained complete AV block",
+      "C": "Accelerated phase 1 repolarization",
+      "D": "Early afterdepolarization",
+      "E": "Increased normal sinus automaticity"
+    },
+    "answer": "D",
+    "why": "Prolonged repolarization allows inward currents, including reactivated L-type calcium current, to generate early afterdepolarizations in phases 2 or 3.",
+    "zh": "复极未完成即再次去极化为 EAD，长 QT 提供触发条件。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which current can produce a delayed afterdepolarization when spontaneous sarcoplasmic reticulum calcium release occurs after ventricular repolarization?",
+    "options": {
+      "A": "Outward Ito during phase 1",
+      "B": "Reverse Na⁺/Ca²⁺ exchange during calcium entry",
+      "C": "Forward Na⁺/Ca²⁺ exchange during calcium extrusion",
+      "D": "Closure of all HCN channels during diastole",
+      "E": "Outward IK1 during phase 4"
+    },
+    "answer": "C",
+    "why": "Forward NCX extrudes one Ca²⁺ while bringing in three Na⁺, creating net inward charge. A sufficiently large delayed afterdepolarization can trigger a premature beat.",
+    "zh": "自发释钙激活正向 NCX，3 钠入、1 钙出形成净内向电流并触发 DAD。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-09",
+    "type": "c",
+    "context": "An electrophysiology study identifies dual AV nodal pathways. A premature atrial beat blocks in a fast pathway, travels down a slow pathway, and returns up the recovered fast pathway. Under monitoring, the premature beat initiates a regular narrow-complex rhythm that stops when the AV nodal circuit is interrupted. The timing study shows that the earlier fast pathway has recovered by the time the impulse returns. The electrophysiologist asks which arrangement lets the activation front circulate repeatedly.",
+    "prompt": "Which mechanism maintains the resulting tachycardia?",
+    "options": {
+      "A": "Delayed afterdepolarization from ventricular calcium release",
+      "B": "Early afterdepolarization during ventricular phase 2",
+      "C": "Enhanced sinus-node automaticity after adrenergic stimulation",
+      "D": "Complete bidirectional block in both pathways",
+      "E": "Reentry using unidirectional block and delayed conduction"
+    },
+    "answer": "E",
+    "why": "The recovery window allows the wavefront to return to excitable tissue and circulate. A closed conduction loop with unidirectional block and sufficient delay is the substrate for reentry.",
+    "zh": "单向阻滞加慢传导使先前阻滞通路恢复，形成折返回路。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-10",
+    "type": "c",
+    "context": "An asymptomatic young adult has a short PR interval, a slurred initial QRS upstroke, and a mildly wide QRS on a resting ECG. The patient has normal ventricular structure and no prior myocardial infarction. During atrial pacing the beginning of ventricular activation consistently precedes the earliest activation expected through the AV node, although later QRS forces include normally conducted tissue. The team explains how the timing produces a fused ventricular complex.",
+    "prompt": "Which pathway produces the initial ventricular activation?",
+    "options": {
+      "A": "A blocked right bundle with delayed transseptal propagation",
+      "B": "Atrial conduction through the coronary sinus alone",
+      "C": "A ventricular escape focus competing with atrial pacing",
+      "D": "An AV nodal slow pathway conducting earlier than the fast pathway",
+      "E": "An atrioventricular accessory pathway that bypasses the AV nodal delay"
+    },
+    "answer": "E",
+    "why": "A manifest accessory pathway depolarizes part of the ventricle early, producing a delta wave. The remaining ventricle is activated through the normal conduction system.",
+    "zh": "旁路绕过房室结延迟，提前激动部分心室，形成短 PR 和 δ 波。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-11",
+    "type": "c",
+    "context": "A 69-year-old man develops intermittent palpitations after several days of poor sleep. His blood pressure is 124/76 mm Hg. On telemetry, the QRS complexes are narrow and the average ventricular rate is 110/min. Individual R–R intervals vary without a repeating pattern. There are no reproducible P waves or consistent atrial deflections before the QRS complexes.",
+    "prompt": "Which atrial rhythm best fits?",
+    "options": {
+      "A": "Typical atrial flutter with fixed 2:1 conduction",
+      "B": "Atrioventricular nodal reentrant tachycardia",
+      "C": "Atrial fibrillation",
+      "D": "Monomorphic ventricular tachycardia",
+      "E": "Sinus tachycardia"
+    },
+    "answer": "C",
+    "why": "Disorganized atrial activation produces no consistent P waves, and variable AV nodal transmission gives irregular RR intervals. Fixed-conduction atrial flutter typically has regular ventricular spacing.",
+    "zh": "房颤无固定 P 波，房室结不规则下传使 RR 间期绝对不齐。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-x01",
+    "type": "x-ep",
+    "context": "The early strip shows PR intervals of 180, 220, 260, and 290 ms before a P wave fails to conduct. The QRS complexes that do conduct are narrow.",
+    "prompt": "Which explanation best fits that early strip?",
+    "options": {
+      "A": "Acceleration through an accessory pathway with a short, stable PR",
+      "B": "Fixed failure of His–Purkinje transmission with unchanged PR intervals",
+      "C": "Complete AV dissociation with an independent ventricular rhythm",
+      "D": "Decremental AV nodal conduction producing a Wenckebach sequence",
+      "E": "Regular ventricular reentry producing progressively delayed atrial activation"
+    },
+    "answer": "D",
+    "why": "The progressive PR lengthening followed by a dropped beat is the Mobitz I pattern and the narrow conducted QRS supports nodal involvement. Beta blockade and verapamil can compound nodal slowing. The next tracing still needs separate localization.",
+    "zh": "PR 逐搏延长后漏传为文氏模式，窄 QRS 和两种结区阻滞药支持早期主要发生在房室结。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-x02",
+    "type": "x-ep",
+    "context": "At the time of recurrent symptoms the atrial rate is 96/min. A tracing alternates a wide conducted QRS of 165 ms and blocked P waves. On a longer strip, occasional pairs of conducted beats have identical PR intervals before another P wave is blocked.",
+    "prompt": "Which localization now best explains the findings?",
+    "options": {
+      "A": "His–Purkinje disease producing intermittent infranodal block",
+      "B": "An apparent pause caused only by a premature atrial impulse",
+      "C": "Sinus arrest interrupting production of P waves",
+      "D": "Ventricular escape because every P wave fails to conduct",
+      "E": "Progressive AV nodal decrement as the sole explanation"
+    },
+    "answer": "A",
+    "why": "Stable conducted PR intervals with sudden failure and a wide QRS favor infranodal disease. A short fixed 2:1 strip alone can be difficult to localize. Here the longer strip and recurrent exertional symptoms carry additional evidence of clinically important conduction disease.",
+    "zh": "单看 2∶1 难定位；更长记录中 PR 固定却突然漏传，加上宽 QRS 和活动中症状，支持希浦系统病变。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ep-x03",
+    "type": "x-ep",
+    "context": "In two strips at the same heart rate, the earlier QT was 410 ms with QRS 100 ms. During the wide-conduction pattern, QT is 475 ms with QRS 165 ms.",
+    "prompt": "What is the most direct interpretation of the change in the measured QT?",
+    "options": {
+      "A": "The longer QT proves a 65-ms increase in the repolarization interval",
+      "B": "The 65-ms QT increase tracks the longer depolarization interval, with an unchanged JT of 310 ms",
+      "C": "The two strips show that atrial conduction accelerates by 65 ms",
+      "D": "The JT shortens by 65 ms and establishes phase 3 acceleration",
+      "E": "The QRS duration cannot influence the duration of QT as measured on the surface ECG"
+    },
+    "answer": "B",
+    "why": "QT includes ventricular depolarization and repolarization. Subtracting QRS gives JT of 310 ms in each strip. At matched heart rate the measured QT difference here follows conduction slowing, so it does not by itself establish longer ventricular repolarization.",
+    "zh": "QT 含除极和复极。两条带 JT 均为 310 ms，QT 的增量由 QRS 变宽解释。",
+    "subject": "pathophysiology"
+  }
+]

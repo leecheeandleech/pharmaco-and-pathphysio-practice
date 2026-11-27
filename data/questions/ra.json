@@ -1,0 +1,330 @@
+[
+  {
+    "id": "ra-01",
+    "type": "c",
+    "context": "A 41-year-old has symmetric MCP and PIP synovitis, morning stiffness lasting two hours and early erosions. Naproxen relieves pain, but synovitis persists. The joint examination remains abnormal over several visits despite an improvement in how much pain she reports. Baseline blood counts and liver and kidney tests are suitable for the planned treatment. The clinician explains why preventing future structural injury calls for a strategy beyond intermittent symptomatic relief.",
+    "prompt": "Which drug best addresses the continuing risk of joint destruction in a patient with no contraindication?",
+    "options": {
+      "A": "Colchicine",
+      "B": "Weekly methotrexate",
+      "C": "Acetaminophen alone",
+      "D": "Daily naproxen alone",
+      "E": "Allopurinol"
+    },
+    "answer": "B",
+    "why": "Methotrexate is a conventional anchor DMARD that limits persistent synovitis and structural progression. NSAIDs and short courses of glucocorticoid can reduce symptoms while a DMARD takes effect.",
+    "zh": "甲氨蝶呤用于控制持续滑膜炎及关节结构损害，止痛药主要缓解症状。",
+    "ref": "ra",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-02",
+    "type": "c",
+    "context": "A patient with rheumatoid arthritis mistakenly takes the prescribed weekly methotrexate tablet every day. She develops mouth ulcers, fever, and pancytopenia. Her medication history shows no new antibiotic, but the pill count is much lower than it should be after two weeks. The blood count had been normal before the prescription. More than one cell lineage has fallen, and the new oral mucositis helps unify the adverse events.",
+    "prompt": "Which drug toxicity is most consistent with the dosing error?",
+    "options": {
+      "A": "CYP induction from prolonged glucocorticoid exposure",
+      "B": "Peripheral neuropathy from daily ibuprofen",
+      "C": "Marrow and mucosal injury from excessive methotrexate exposure",
+      "D": "Retinal pigment injury from hydroxychloroquine accumulation",
+      "E": "Immune hemolysis from pegloticase"
+    },
+    "answer": "C",
+    "why": "Weekly scheduling is central to low-dose methotrexate safety. Folate supplementation and monitoring of blood counts, liver tests and kidney function help mitigate toxicity during routine use.",
+    "zh": "低剂量甲氨蝶呤通常按周服用，误为每日可致黏膜炎和骨髓抑制。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-03",
+    "type": "c",
+    "context": "A 56-year-old woman has stable rheumatoid arthritis without prior lung disease. Six weeks after starting weekly methotrexate, she develops progressive exertional dyspnea and a dry cough. Chest imaging shows new bilateral interstitial infiltrates. Blood cultures and respiratory viral testing are negative. She has no peripheral edema or elevated jugular venous pressure. Her symptoms and oxygenation improve after methotrexate is stopped.",
+    "prompt": "Which adverse effect should be considered?",
+    "options": {
+      "A": "Methotrexate-induced neutropenic bacterial pneumonia",
+      "B": "Chronic fibrotic lung disease from rheumatoid arthritis",
+      "C": "Cardiogenic pulmonary edema from fluid overload",
+      "D": "Methotrexate-related pneumonitis",
+      "E": "Acute bronchospasm from COX-1 inhibition"
+    },
+    "answer": "D",
+    "why": "Methotrexate can produce inflammatory pneumonitis. New respiratory symptoms require evaluation for drug toxicity as well as infection and RA-associated interstitial lung disease.",
+    "zh": "甲氨蝶呤可致药物性肺炎，需结合感染和类风湿本身的肺部病变鉴别。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-04",
+    "type": "c",
+    "context": "An RA patient has taken a csDMARD for years. She now undergoes visual-field and optical coherence tomography monitoring for early macular damage. She has little subjective visual change and uses the drug for persistent joint control rather than short-term analgesia. The rheumatology team explains that ocular injury can be detected before major loss of visual acuity. The recommended screening examines retinal structure as well as visual function.",
+    "prompt": "Which drug prompts this specific surveillance?",
+    "options": {
+      "A": "Leflunomide",
+      "B": "Sulfasalazine",
+      "C": "Methotrexate",
+      "D": "Etanercept",
+      "E": "Hydroxychloroquine"
+    },
+    "answer": "E",
+    "why": "Hydroxychloroquine alters endosomal and lysosomal signaling and can cause cumulative retinal toxicity. Ophthalmic screening identifies changes before prominent visual symptoms.",
+    "zh": "羟氯喹调节内体及溶酶体信号，长期用药需筛查视网膜毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-05",
+    "type": "m",
+    "context": "",
+    "prompt": "Which enzyme is inhibited by leflunomide's active metabolite to limit de novo pyrimidine synthesis in activated lymphocytes?",
+    "options": {
+      "A": "HMG-CoA reductase",
+      "B": "Xanthine oxidase",
+      "C": "Phospholipase A2",
+      "D": "Dihydrofolate reductase as the primary identified target",
+      "E": "Dihydroorotate dehydrogenase"
+    },
+    "answer": "E",
+    "why": "Leflunomide's active metabolite inhibits dihydroorotate dehydrogenase. Hepatotoxicity, diarrhea, alopecia and embryo-fetal risk guide its use and monitoring.",
+    "zh": "来氟米特抑制 DHODH，降低嘧啶合成。需留意肝损伤、脱发和胚胎风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-06",
+    "type": "c",
+    "context": "A patient with RA and fistulizing Crohn disease is to receive an IV chimeric antibody that neutralizes soluble and membrane-bound TNF. Latent TB and hepatitis B risks are screened. Both joint and intestinal disease are active despite previous conventional treatment. Before the first infusion, the team reviews the different types of TNF inhibitors and documents past infection screening. They want the intravenous chimeric monoclonal antibody with activity against both forms of the cytokine.",
+    "prompt": "Which agent is being planned?",
+    "options": {
+      "A": "Etanercept",
+      "B": "Tocilizumab",
+      "C": "Anakinra",
+      "D": "Rituximab",
+      "E": "Infliximab"
+    },
+    "answer": "E",
+    "why": "Infliximab is a chimeric anti-TNF antibody with uses in RA and Crohn disease. Infection reactivation and infusion reactions matter. Etanercept is a TNF receptor–Fc fusion protein used for RA.",
+    "zh": "英夫利西单抗为嵌合抗 TNF 抗体，用于部分 RA 和克罗恩病患者，需评估感染再激活风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-07",
+    "type": "c",
+    "context": "A patient with rheumatoid arthritis receives a biologic that blocks IL-6 signaling. CRP is much lower than expected during a new bacterial infection. She has focal signs of infection and a positive culture in addition to the low inflammatory marker. The clinician reviews how the recent therapy can blunt hepatic acute-phase signaling and make the CRP trend less reliable for judging the absence of infection in this setting.",
+    "prompt": "Which drug best explains the altered acute-phase response?",
+    "options": {
+      "A": "Pegloticase",
+      "B": "Etanercept",
+      "C": "Allopurinol",
+      "D": "Rituximab",
+      "E": "Tocilizumab"
+    },
+    "answer": "E",
+    "why": "Tocilizumab blocks the IL-6 receptor and can blunt hepatic CRP production. Infection can therefore be present even with a modest CRP response while this pathway is suppressed.",
+    "zh": "托珠单抗阻断 IL-6 受体，可能使感染时 CRP 升高不明显。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which antigen does rituximab bind to deplete circulating B cells?",
+    "options": {
+      "A": "IL-5 receptor α",
+      "B": "TNF-α",
+      "C": "CD20",
+      "D": "CysLT1 receptor",
+      "E": "IL-6 receptor"
+    },
+    "answer": "C",
+    "why": "Rituximab binds CD20 on B lineage cells. It is used for selected RA patients and B-cell malignancies, and carries infusion and hepatitis B reactivation risks.",
+    "zh": "利妥昔单抗靶向 CD20，减少 B 细胞，须留意输注反应及乙肝再激活。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-09",
+    "type": "m",
+    "context": "",
+    "prompt": "Which anti-inflammatory compound is released in the colon after gut bacteria cleave the azo bond of sulfasalazine?",
+    "options": {
+      "A": "Sulfasalazine-derived adenosine",
+      "B": "Uric acid",
+      "C": "5-Aminosalicylic acid",
+      "D": "Sulfasalazine's intact azo bond",
+      "E": "6-Mercaptopurine"
+    },
+    "answer": "C",
+    "why": "Colonic bacteria split sulfasalazine into 5-ASA and sulfapyridine. Sulfasalazine also serves as a conventional DMARD in RA, with GI and hematologic adverse effects.",
+    "zh": "柳氮磺吡啶经结肠菌裂解释放 5-ASA，肠道局部抗炎；也可作 RA 改善病情药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-10",
+    "type": "c",
+    "context": "A patient presents with red, swollen first metatarsophalangeal joint and monosodium urate crystals. Neutrophils dominate the synovial fluid. He becomes increasingly tender over several hours. The synovial sample lacks visible bacteria and contains abundant ingested crystals. On microscopy, innate immune cells accumulate around the deposits. The team distinguishes the pathway that recruits inflammatory cells during a flare from the biochemical steps that regulate the urate pool over time.",
+    "prompt": "Which macrophage pathway initiates much of the neutrophilic response?",
+    "options": {
+      "A": "NLRP3 inflammasome activation and IL-1β release",
+      "B": "Direct IgE cross-linking with mast-cell degranulation",
+      "C": "Suppression of TNF by a soluble receptor decoy",
+      "D": "Complement-mediated direct lysis of neutrophils",
+      "E": "Inhibition of IL-1 secretion by inflammasome silencing"
+    },
+    "answer": "A",
+    "why": "Phagocytosed urate crystals activate the inflammasome, promoting IL-1β production and neutrophil recruitment. Urate-lowering therapy targets future crystal burden.",
+    "zh": "尿酸盐结晶激活 NLRP3 炎性小体并释放 IL-1β，招募中性粒细胞。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ra-11",
+    "type": "c",
+    "context": "A patient with gout takes colchicine, then develops severe diarrhea and weakness shortly after starting clarithromycin. He also has impaired kidney function. The gout pain had improved during the first doses. The patient is then evaluated for possible drug accumulation, but the teaching question concerns the original anti-inflammatory response within the joint. That effect begins before any substantial change in the amount of urate stored in tissues.",
+    "prompt": "Which effect most directly mediates colchicine's anti-inflammatory action?",
+    "options": {
+      "A": "Inhibition of URAT1-mediated urate reabsorption",
+      "B": "Selective inhibition of COX-2 in synovium",
+      "C": "Inhibition of tubulin polymerization and neutrophil motility",
+      "D": "Conversion of urate to soluble allantoin",
+      "E": "Inhibition of urate production by xanthine oxidase"
+    },
+    "answer": "C",
+    "why": "Colchicine disrupts microtubules and reduces neutrophil recruitment and activation. CYP3A4 and P-gp inhibition plus reduced clearance can increase GI, marrow and neuromuscular toxicity.",
+    "zh": "秋水仙碱抑制微管组装和中性粒细胞活动；克拉霉素及肾功能差可显著增加毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-12",
+    "type": "c",
+    "context": "A patient with recurrent tophaceous gout and stage 3 CKD begins low-dose allopurinol with a titration plan and temporary anti-inflammatory prophylaxis. He asks why pain might recur when the first blood test shows that urate is falling. He takes the new regimen as directed and there is no evidence of infection. The clinician distinguishes short-term inflammation during shifts in crystal deposits from the long-term effect on their mass.",
+    "prompt": "What is the reason for adding prophylaxis during initial urate lowering?",
+    "options": {
+      "A": "XO inhibition irreversibly raises renal urate reabsorption",
+      "B": "Allopurinol rapidly raises serum urate by activating xanthine oxidase",
+      "C": "Changing crystal equilibrium can provoke flares before crystal burden falls",
+      "D": "Colchicine lowers serum urate by increasing its urinary excretion",
+      "E": "Prophylaxis prevents the HLA-associated reaction to allopurinol"
+    },
+    "answer": "C",
+    "why": "Allopurinol lowers urate production over time and can be used with renal-aware initiation. Early changes in deposits can precipitate flares, so temporary prophylaxis targets crystal-driven inflammation.",
+    "zh": "起始降尿酸可扰动结晶平衡，暂时易发作，因此短期加抗炎预防。",
+    "ref": "gout",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-13",
+    "type": "c",
+    "context": "A transplant recipient taking azathioprine for several years develops severe neutropenia shortly after a urate-lowering drug is added. His transplant regimen and blood counts had been stable. The decline spans more than one blood-cell lineage and timing closely follows the new exposure. The pharmacist identifies a shared metabolic pathway between conversion of purine metabolites and inactivation of one of the immunosuppressant's products.",
+    "prompt": "Which new drug can reduce the inactivation of 6-mercaptopurine?",
+    "options": {
+      "A": "Pegloticase",
+      "B": "Allopurinol",
+      "C": "Colchicine",
+      "D": "Probenecid",
+      "E": "Naproxen"
+    },
+    "answer": "B",
+    "why": "Azathioprine generates 6-mercaptopurine, which is partly inactivated by xanthine oxidase. Allopurinol and febuxostat inhibit that pathway and can markedly increase thiopurine toxicity.",
+    "zh": "别嘌醇及非布司他抑制 XO，可减少 6-巯基嘌呤失活并引起严重骨髓毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-14",
+    "type": "c",
+    "context": "A clinician is considering allopurinol for a patient of Han Chinese ancestry with gout and CKD. The clinician discusses genetic risk for severe cutaneous reactions. He has not previously taken the drug. The clinic evaluates ancestry and reduced kidney function while planning a low starting dose. The purpose of the genetic test is to identify a risk of severe drug hypersensitivity rather than a common inherited reason for having a high urate concentration.",
+    "prompt": "Which allele is relevant?",
+    "options": {
+      "A": "HLA-DQ2",
+      "B": "HLA-B*27",
+      "C": "HLA-B*57:01",
+      "D": "HLA-DRB1*15:01",
+      "E": "HLA-B*58:01"
+    },
+    "answer": "E",
+    "why": "HLA-B*58:01 increases the risk of allopurinol hypersensitivity and severe cutaneous reactions. Guidelines support pre-treatment testing in selected higher-prevalence populations.",
+    "zh": "HLA-B*58:01 增加别嘌醇重症超敏反应风险，某些高患病率人群用药前应考虑检测。",
+    "ref": "gout",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-15",
+    "type": "c",
+    "context": "A patient with gout and a history of uric acid nephrolithiasis is being evaluated for urate-lowering therapy. Stone analysis confirmed uric acid rather than calcium oxalate. The clinician explains why prior stones matter for selection of a drug that changes the urinary urate load. The alternatives change plasma urate by reducing production or increasing degradation instead of increasing the amount presented to the urine.",
+    "prompt": "Which agent raises the urinary urate load by blocking proximal tubular reabsorption?",
+    "options": {
+      "A": "Colchicine",
+      "B": "Probenecid",
+      "C": "Febuxostat",
+      "D": "Pegloticase",
+      "E": "Allopurinol"
+    },
+    "answer": "B",
+    "why": "Probenecid is uricosuric through inhibition of proximal urate reabsorption. Greater urinary urate can increase stone risk, and reduced kidney function limits the utility of some uricosurics.",
+    "zh": "丙磺舒抑制近端尿酸再吸收使尿酸尿增加，既往尿酸结石是重要选药线索。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-16",
+    "type": "c",
+    "context": "A patient with severe refractory tophaceous gout is considered for an IV uricase. Testing reveals G6PD deficiency. The deposit burden is disabling despite earlier therapy and the proposed agent would rapidly convert circulating urate into a more soluble product. The pretreatment result changes the plan because red cells vary in their ability to neutralize an oxidant produced by that reaction during infusion.",
+    "prompt": "What is the principal safety concern with that drug class in this patient?",
+    "options": {
+      "A": "Excessive thyroxine accumulation from competing bile acid binding",
+      "B": "Fulminant hypoglycemia from inhibition of glycogenolysis",
+      "C": "Oxidative hemolysis and methemoglobinemia",
+      "D": "Severe hypercalcemia from increased PTH signaling",
+      "E": "Platelet dysfunction from prolonged COX-1 acetylation"
+    },
+    "answer": "C",
+    "why": "Uricase generates hydrogen peroxide while converting urate to allantoin. Pegloticase is used for refractory gout and rasburicase for selected tumor lysis settings. G6PD deficiency increases oxidant injury risk for both.",
+    "zh": "尿酸酶分解尿酸时产生过氧化氢，G6PD 缺乏者可溶血或发生高铁血红蛋白血症。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-x01",
+    "type": "x-ra",
+    "context": "At the initial arthritis visit, the inflammatory marker and erosions were progressing even on days when naproxen relieved pain.",
+    "prompt": "What was the main therapeutic reason to add weekly methotrexate?",
+    "options": {
+      "A": "Neutralize pain more rapidly than a nonsteroidal drug taken the same day",
+      "B": "Increase platelet thromboxane production to improve joint perfusion",
+      "C": "Reduce persistent synovitis and slow structural joint damage through disease modification",
+      "D": "Restore lost cartilage mechanically through acute COX inhibition",
+      "E": "Prevent urate deposition by directly inhibiting xanthine oxidase"
+    },
+    "answer": "C",
+    "why": "Symptom relief from an NSAID does not ensure suppression of the inflammatory process causing erosion. Methotrexate is a conventional disease-modifying agent with slower onset and is used to control active synovitis and protect structure over time.",
+    "zh": "NSAID 可短期止痛，仍活动的滑膜炎和进行性骨侵蚀需要改善病情治疗。甲氨蝶呤的目的在长期控制。",
+    "ref": "ra",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-x02",
+    "type": "x-ra",
+    "context": "The clinician confirms the weekly schedule, reviews the new drugs, and links the cytopenia to a medication interaction and lower renal clearance.",
+    "prompt": "Which explanation best fits the mucositis and marrow findings?",
+    "options": {
+      "A": "Loss of endogenous erythropoietin as the sole cause of a rapid fall in three blood cell lines",
+      "B": "Peripheral platelet COX-1 inhibition without marrow injury",
+      "C": "Additive antifolate effects with potentially greater methotrexate toxicity during trimethoprim–sulfamethoxazole exposure and AKI",
+      "D": "An azathioprine–allopurinol interaction despite exposure to neither drug",
+      "E": "Direct retinal injury from the folic acid supplement"
+    },
+    "answer": "C",
+    "why": "Both exposures can interfere with folate-dependent pathways, and reduced renal function can increase methotrexate exposure. Severe mucositis, a rapid multilineage decline, and timing support treatment toxicity. Fever with profound neutropenia is also an urgent infection concern.",
+    "zh": "两药可叠加抗叶酸作用，肾功能下降又可增加甲氨蝶呤暴露。口腔黏膜炎和多系血细胞下降支持中毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ra-x03",
+    "type": "x-ra",
+    "context": "When infliximab is considered after recovery, a screening test suggests latent tuberculosis. She has no symptoms of active TB and chest imaging is reassuring.",
+    "prompt": "Which action addresses the specific pharmacologic risk before use of the biologic?",
+    "options": {
+      "A": "Start infliximab immediately because an absence of cavitation eliminates reactivation risk",
+      "B": "Substitute etanercept solely because soluble TNF blockade cannot reactivate infection",
+      "C": "Use a short steroid course to render latent infection tests negative and then start infliximab",
+      "D": "Monitor for joint pain only, because immune suppression is confined to the synovium",
+      "E": "Evaluate for active disease and coordinate treatment of latent infection before proceeding with TNF blockade"
+    },
+    "answer": "E",
+    "why": "TNF is involved in maintaining granulomatous containment of tuberculosis. TNF blockade can reactivate latent infection, so the evaluation and prevention plan should be addressed before initiation. The assessment is broader than reviewing the joint findings alone.",
+    "zh": "TNF 参与维持结核肉芽肿，抑制 TNF 前需排查活动性结核并处理潜伏感染风险。",
+    "ref": "ra",
+    "subject": "pharmacology"
+  }
+]

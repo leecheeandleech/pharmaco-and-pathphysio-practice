@@ -1,0 +1,227 @@
+[
+  {
+    "id": "cou-01",
+    "type": "c",
+    "context": "A patient develops unusually tenacious sputum thickened by mucin cross-links. An inhaled medication lowers sputum viscosity but provokes wheeze in a patient with reactive airways. The sputum problem becomes evident during supervised airway clearance, when a specimen is markedly elastic. There is no diagnosis of cystic fibrosis and the medication was chosen for its action on the mucin network. The bronchodilator requirement increases only shortly after the inhaled product.",
+    "prompt": "Which process accounts for the mucolytic action?",
+    "options": {
+      "A": "Recombinant DNase cleaves extracellular DNA",
+      "B": "A free thiol reduces mucin disulfide bonds",
+      "C": "Blockade of peripheral vagal C-fiber conduction",
+      "D": "Direct stimulation of central μ-opioid receptors",
+      "E": "Suppression of gastric acid by H2 blockade"
+    },
+    "answer": "B",
+    "why": "Acetylcysteine uses a thiol group to break mucin disulfide bonds. Inhaled exposure may cause airway irritation or bronchospasm. Its antidote role involves glutathione metabolism.",
+    "zh": "乙酰半胱氨酸用巯基打断黏蛋白二硫键，吸入时可能诱发支气管痉挛。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-02",
+    "type": "c",
+    "context": "A child with cystic fibrosis has highly viscous airway secretions with abundant extracellular DNA from neutrophils. Usual airway clearance maneuvers remove some secretions, but the sputum remains thick. Laboratory studies suggest that large extracellular polymers released by inflammatory cells contribute to the problem. The selected inhaled enzyme adds a substrate-specific effect rather than simply increasing coughing or the water content of the airway.",
+    "prompt": "Which drug directly cleaves that substrate?",
+    "options": {
+      "A": "Carbocisteine",
+      "B": "Guaifenesin",
+      "C": "Dornase alfa",
+      "D": "Acetylcysteine",
+      "E": "Benzonatate"
+    },
+    "answer": "C",
+    "why": "Dornase alfa is recombinant human DNase I. In CF, it hydrolyzes extracellular DNA, reducing sputum viscosity and improving clearance. Local voice or throat symptoms may occur.",
+    "zh": "重组人 DNase I（dornase alfa）水解囊性纤维化痰液中的细胞外 DNA，改善排痰。",
+    "ref": "dornase",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-03",
+    "type": "m",
+    "context": "",
+    "prompt": "Which agent is the active metabolite of bromhexine and promotes mucociliary clearance?",
+    "options": {
+      "A": "Carbocisteine",
+      "B": "Levodropropizine",
+      "C": "Dextromethorphan",
+      "D": "Benzonatate",
+      "E": "Ambroxol"
+    },
+    "answer": "E",
+    "why": "Ambroxol modifies secretion properties and promotes mucociliary clearance. Carbocisteine changes mucin composition. These actions support mucus transport.",
+    "zh": "氨溴索是溴己新的活性代谢物，可改善分泌物理化性质及黏液纤毛清除。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-04",
+    "type": "c",
+    "context": "An adult is given an expectorant described in the course as increasing more dilute airway secretions via a gastric-vagal reflex. Nausea develops soon after administration. He does not need suppression of a dry nocturnal cough. His sputum is difficult to clear, but he can cough effectively when it is less tenacious. After taking the oral product, the pharmacist reviews its proposed reflex effect and explains why nausea can accompany the intended action.",
+    "prompt": "Which agent best fits?",
+    "options": {
+      "A": "Benzonatate",
+      "B": "Codeine",
+      "C": "Guaifenesin",
+      "D": "Dextromethorphan",
+      "E": "Dornase alfa"
+    },
+    "answer": "C",
+    "why": "Guaifenesin is a mucokinetic expectorant traditionally explained by a gastric-vagal mechanism. Ammonium chloride is another lecture example, and excessive exposure can produce metabolic acidosis.",
+    "zh": "愈创甘油醚用于稀释分泌物和辅助排痰，可有胃部不适。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-05",
+    "type": "c",
+    "context": "A child experiences excessive sedation and respiratory depression after a codeine-containing cough product. Pharmacogenetic testing shows unusually high CYP2D6 activity. The family reports a labeled dose and no concomitant sedative. The effect is greater than expected from the amount of parent drug given. The care team explains how variability in activation of this opioid can alter safety, especially in a child with limited respiratory reserve.",
+    "prompt": "Which change raises toxicity risk?",
+    "options": {
+      "A": "Slower conversion of codeine to morphine",
+      "B": "Faster conversion of codeine to morphine",
+      "C": "Greater conversion of morphine to codeine",
+      "D": "Increased blockade of airway stretch receptors",
+      "E": "Reduced central μ-receptor activity"
+    },
+    "answer": "B",
+    "why": "Codeine is converted through CYP2D6 to morphine, which suppresses central respiratory drive. US cough products containing codeine are restricted to adults. Susceptibility can vary with metabolism and breathing reserve.",
+    "zh": "CYP2D6 超快代谢可使可待因转化为过量吗啡，儿童尤其易发生呼吸抑制。",
+    "ref": "codeine",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-06",
+    "type": "c",
+    "context": "A patient taking an MAO inhibitor adds an over-the-counter cough suppressant. He develops agitation, fever, hyperreflexia, and clonus. The family recalls starting the cough product before the new symptoms. There is no marked muscular rigidity without clonus, and the patient has not begun an antipsychotic. The team considers an interaction that raises serotonergic activity rather than a sedative opioid effect at the usual cough dose.",
+    "prompt": "Which cough drug most likely contributed?",
+    "options": {
+      "A": "Benzonatate",
+      "B": "Guaifenesin",
+      "C": "Dornase alfa",
+      "D": "Ambroxol",
+      "E": "Dextromethorphan"
+    },
+    "answer": "E",
+    "why": "Dextromethorphan suppresses cough centrally and has serotonergic interaction potential. Clonus and hyperreflexia with agitation and fever point to serotonin toxicity in this setting.",
+    "zh": "右美沙芬与 MAO 抑制剂合用可致血清素毒性，表现有阵挛和反射亢进。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-07",
+    "type": "c",
+    "context": "An adult bites into a capsule prescribed for dry cough and immediately experiences numbness of the mouth and throat. The numbness starts before any expected systemic effect, and he coughs while trying to swallow water. His blood pressure remains stable and there is no urticaria. The clinician links the immediate oral finding to a local effect that the intact dosage form is designed to avoid.",
+    "prompt": "Which mechanism accounts for both this event and the intended peripheral cough effect?",
+    "options": {
+      "A": "Local anesthetic effect of benzonatate",
+      "B": "μ-receptor agonism by codeine",
+      "C": "Airway DNA hydrolysis by dornase alfa",
+      "D": "Direct mucus disulfide reduction by acetylcysteine",
+      "E": "NMDA-related central suppression by dextromethorphan"
+    },
+    "answer": "A",
+    "why": "Benzonatate anesthetizes airway and pulmonary stretch receptors. Chewing allows direct oropharyngeal contact, leading to numbness and possible aspiration or laryngospasm. Capsules are swallowed whole.",
+    "zh": "苯佐那酯局部麻醉呼吸道牵张感受器。嚼破胶囊可麻痹口咽，应整粒吞服。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which antitussive primarily reduces peripheral C-fiber afferent signaling?",
+    "options": {
+      "A": "Dextromethorphan",
+      "B": "Codeine",
+      "C": "Carbocisteine",
+      "D": "Levodropropizine",
+      "E": "Guaifenesin"
+    },
+    "answer": "D",
+    "why": "Levodropropizine reduces peripheral sensory input to the cough reflex. CNS depressant effects are more characteristic of centrally active opioids, although dizziness or drowsiness can still occur.",
+    "zh": "左羟丙哌嗪减少外周 C 纤维传入，仍可引起头晕、嗜睡或胃肠不适。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-09",
+    "type": "c",
+    "context": "An older patient with bronchiectasis has abundant purulent sputum, weak cough, and retained secretions. A colleague suggests scheduled centrally acting cough suppression. Physical therapy shows that he can move secretions proximally but struggles to expel them. Imaging and examination support a substantial retained secretion burden. The proposed drug might reduce the number of coughs recorded overnight. The team considers whether that change would improve or impair the remaining route of clearance.",
+    "prompt": "Which clinical effect makes that proposal a poor fit?",
+    "options": {
+      "A": "Direct stimulation of the expiratory muscles",
+      "B": "Excessive hydration of the periciliary layer",
+      "C": "Increased ciliary clearance through μ-receptor stimulation",
+      "D": "Increased hydrolysis of DNA in the sputum",
+      "E": "Reduced expulsion of secretions with greater airway retention"
+    },
+    "answer": "E",
+    "why": "The cough reflex complements mucociliary transport by expelling secretions. Suppression can worsen retention when cough is weak and sputum burden is high, so the priority is treating the cause and supporting clearance.",
+    "zh": "大量痰液且咳嗽无力时，中枢镇咳可能加重潴留，应优先处理病因和排痰。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-10",
+    "type": "c",
+    "context": "A patient with chronic bronchitis is given an oral mucus regulator that alters mucin composition. The intended effect is improved secretion clearance, and the main reported symptom after starting is gastrointestinal discomfort. Airway clearance is more effective after the treatment, but it was not chosen to target extracellular DNA or chemically reduce mucin disulfide bonds. The clinician compares agents by whether they alter mucus composition, cleave a particular substrate, or suppress the cough reflex.",
+    "prompt": "Which drug best matches the composition-modifying action?",
+    "options": {
+      "A": "Dextromethorphan",
+      "B": "Benzonatate",
+      "C": "Dornase alfa",
+      "D": "Codeine",
+      "E": "Carbocisteine"
+    },
+    "answer": "E",
+    "why": "Carbocisteine modifies the balance of mucin components. Acetylcysteine directly reduces mucin disulfide cross-links, and dornase hydrolyzes DNA in cystic fibrosis.",
+    "zh": "羧甲司坦调节黏蛋白组成，乙酰半胱氨酸切断二硫键，DNase 针对细胞外 DNA。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-x01",
+    "type": "x-cou",
+    "context": "He reports that his symptom score improved overnight, although examination and airway clearance sessions suggest more retained secretions.",
+    "prompt": "Which effect most directly explains the conflict between his symptom and pulmonary findings?",
+    "options": {
+      "A": "Codeine breaks disulfide cross-links and thereby stops the need for airway clearance",
+      "B": "Cough suppression proves that the underlying sputum production has stopped",
+      "C": "Codeine blocks M3 in bronchial smooth muscle, causing a short-lived increase in cough threshold only",
+      "D": "Central μ-opioid activity suppresses the expulsive cough reflex and can reduce ventilatory drive",
+      "E": "Opioid action directly hydrates the periciliary layer but increases mucus production through DNA cleavage"
+    },
+    "answer": "D",
+    "why": "Codeine and its active opioid metabolite suppress the medullary cough reflex. Sedation and depressed respiratory drive are additional risks. When secretions are abundant, reducing the cough reflex can impair expulsion despite subjective relief.",
+    "zh": "可待因中枢抑制咳嗽也可致镇静和抑制呼吸。痰多而排出困难时，咳嗽次数下降可能伴潴留加重。",
+    "ref": "codeine",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-x02",
+    "type": "x-cou",
+    "context": "The thick secretions are neutrophil rich and contain plentiful extracellular DNA. The proposed inhaled agent is a recombinant enzyme.",
+    "prompt": "Which drug and substrate pair best addresses the identified contributor to viscosity?",
+    "options": {
+      "A": "Ambroxol and neutrophil DNA by direct enzymatic hydrolysis",
+      "B": "Dornase alfa and mucin disulfide bonds",
+      "C": "Acetylcysteine and extracellular DNA",
+      "D": "Dornase alfa and extracellular DNA",
+      "E": "Guaifenesin and extracellular DNA by enzyme replacement"
+    },
+    "answer": "D",
+    "why": "Dornase alfa is recombinant human DNase I, which hydrolyzes extracellular DNA accumulated in CF sputum. Acetylcysteine can reduce mucin disulfide links rather than acting as a nuclease. Physical airway clearance still helps remove the loosened material.",
+    "zh": "CF 痰液中中性粒细胞来源的细胞外 DNA 可增加黏度。dornase alfa 水解 DNA，NAC 作用于黏蛋白二硫键。",
+    "ref": "dornase",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "cou-x03",
+    "type": "x-cou",
+    "context": "Later he asks whether he should replace the opioid with benzonatate because it is described as peripheral. The problem is still abundant secretions and ineffective expectoration.",
+    "prompt": "Which pharmacologic consideration most directly argues against simply substituting another suppressant?",
+    "options": {
+      "A": "Peripheral inhibition of pulmonary sensory afferents can still reduce the cough needed to expel mucus",
+      "B": "Benzonatate works only after conversion to morphine by CYP2D6",
+      "C": "A drug acting outside the brain cannot influence cough strength",
+      "D": "Benzonatate augments ciliary beating and therefore makes cough suppression irrelevant",
+      "E": "Benzonatate would antagonize dornase alfa at a shared DNA-binding site"
+    },
+    "answer": "A",
+    "why": "Benzonatate reduces sensory input from airway stretch receptors. Even with a peripheral site of action it can suppress protective cough, so secretion management and the cause of excessive sputum remain important. Its capsules are taken intact when it is used.",
+    "zh": "苯佐那酯抑制外周气道传入，仍可减弱保护性咳嗽。大量痰潴留的治疗靶点是排痰和病因。",
+    "subject": "pharmacology"
+  }
+]

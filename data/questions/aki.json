@@ -1,0 +1,276 @@
+[
+  {
+    "id": "aki-01",
+    "type": "c",
+    "context": "A 70-kg patient has creatinine stable near baseline on the first hospital day but produces only 140 mL of urine over 8 consecutive hours. The catheter is patent and there is no evidence of a faulty urine collection. The patient was admitted after a hypotensive episode that has now improved. The team reviews the weight-adjusted hourly output rather than waiting for serum creatinine to reach a new steady state.",
+    "prompt": "Which conclusion follows from the specified urine output?",
+    "options": {
+      "A": "The patient has CKD stage G4 by urine volume alone",
+      "B": "Output is 0.8 mL/kg/h, above the AKI threshold",
+      "C": "At least 24 hours of low output is required to meet any criterion",
+      "D": "The urine output establishes obstructive AKI without imaging",
+      "E": "The patient meets a KDIGO urine-output criterion for AKI"
+    },
+    "answer": "E",
+    "why": "Output is 140/(70 × 8) = 0.25 mL/kg/h. Less than 0.5 mL/kg/h for at least six hours meets the AKI criterion. Creatinine may lag, and localization of cause needs additional evidence.",
+    "zh": "尿量约 0.25 mL/kg/h 持续 8 小时，已满足 AKI 尿量标准，肌酐上升可滞后。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-02",
+    "type": "c",
+    "context": "A patient has dry mucous membranes, orthostatic symptoms, high urine osmolality and a bland urine sediment after two days of vomiting. There is no CKD, sepsis or diuretic exposure. His blood pressure improves when supine. Ultrasonography shows no obstruction, and there has been no contrast or nephrotoxic exposure. The clinician asks which laboratory result indicates that tubular sodium conservation remains intact during the early response to the fall in effective circulating volume.",
+    "prompt": "Which urine finding is most consistent with the initial renal response?",
+    "options": {
+      "A": "Broad waxy casts with fixed low urine concentration",
+      "B": "Fractional sodium excretion above 4%",
+      "C": "Fractional sodium excretion below 1%",
+      "D": "Red cell casts and dysmorphic erythrocytes",
+      "E": "Waxy casts and high urine glucose in all samples"
+    },
+    "answer": "C",
+    "why": "Intact tubules conserve sodium and water during hypoperfusion, typically giving low FeNa and concentrated urine. Diuretics, CKD and sepsis can complicate interpretation in other contexts.",
+    "zh": "单纯肾前性低灌注时小管保钠保水，常见低 FeNa 和浓缩尿。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-03",
+    "type": "c",
+    "context": "A patient remains oliguric for two days after severe hemorrhage. Resuscitation has restored measured blood pressure and perfusion. Urine microscopy now shows abundant muddy brown granular casts. The initial urinalysis was bland, but repeat testing shows new tubular epithelial cells as well as the casts. A bedside scan shows neither a distended bladder nor hydronephrosis. The team uses the change in sediment and the persistent oliguria to distinguish a structural lesion from continued uncomplicated hypoperfusion.",
+    "prompt": "Which lesion explains the ongoing AKI?",
+    "options": {
+      "A": "Immune glomerulonephritis with red cell casts",
+      "B": "Ischemic acute tubular injury",
+      "C": "Renal artery stenosis as proven by the casts",
+      "D": "Isolated early prerenal sodium conservation with structurally intact tubules",
+      "E": "Isolated trimethoprim effect on creatinine secretion"
+    },
+    "answer": "B",
+    "why": "Prolonged ischemia can injure tubular epithelium, and granular casts provide supporting evidence. A rise in systemic pressure does not immediately reverse established tubular injury.",
+    "zh": "持久缺血可致急性肾小管损伤，复苏后仍少尿且见泥棕色颗粒管型支持这一定位。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-04",
+    "type": "abx",
+    "context": "",
+    "prompt": "Which exposure most directly accounts for epithelial injury and the urinary sediment?",
+    "options": {
+      "A": "Gentamicin uptake into proximal tubular cells",
+      "B": "Trimethoprim blockade of creatinine secretion alone",
+      "C": "A direct β1 agonist effect of gentamicin",
+      "D": "Increased albumin uptake from urinary flow restriction",
+      "E": "Direct sulfonamide activation of mineralocorticoid receptors"
+    },
+    "answer": "A",
+    "why": "Aminoglycosides can accumulate in proximal tubular epithelium and cause acute tubular injury. Muddy brown casts and oliguria fit true kidney injury. Trimethoprim can add creatinine and potassium effects.",
+    "zh": "庆大霉素可在近端小管细胞蓄积并损伤上皮，泥棕色颗粒管型支持真实小管损伤。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-05",
+    "type": "abx",
+    "context": "",
+    "prompt": "Which direct action of trimethoprim can add to his potassium rise?",
+    "options": {
+      "A": "Stimulation of apical ROMK to increase potassium secretion",
+      "B": "Activation of adrenal aldosterone receptors",
+      "C": "Stimulation of skeletal muscle β2 receptors",
+      "D": "Amiloride-like inhibition of distal ENaC",
+      "E": "Inhibition of NKCC2 to increase distal flow"
+    },
+    "answer": "D",
+    "why": "Trimethoprim can inhibit ENaC, decreasing the lumen-negative potential and reducing potassium secretion. Creatinine secretion can also be inhibited through a separate proximal transport effect.",
+    "zh": "甲氧苄啶有类似阿米洛利的 ENaC 阻断作用，减小管腔负电位而削弱排钾。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-06",
+    "type": "c",
+    "context": "A patient starts trimethoprim and develops a modest isolated increase in serum creatinine. Urine output, cystatin C and the urinary sediment remain stable. He has no orthostatic symptoms, loss of urine output or new symptoms of uremia during treatment. The laboratory confirms that the two markers are changing differently on repeat sampling. The pharmacist reviews whether the drug can change a laboratory estimate of filtration without a corresponding drop in true GFR.",
+    "prompt": "Which mechanism best explains the discordance?",
+    "options": {
+      "A": "Progressive tubular necrosis with shedding of epithelial cells",
+      "B": "Obstruction of both ureters",
+      "C": "Abrupt loss of glomerular filtration area",
+      "D": "Increased glomerular filtration of cystatin C",
+      "E": "Reduced tubular secretion of creatinine"
+    },
+    "answer": "E",
+    "why": "Creatinine undergoes filtration and tubular secretion. Inhibiting secretion raises serum creatinine without necessarily changing GFR. The other findings in this vignette support the transport effect.",
+    "zh": "甲氧苄啶可抑制肾小管分泌肌酐而使血肌酐上升，本例其他指标稳定支持这一效应。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-07",
+    "type": "c",
+    "context": "A man with an enlarged prostate presents with anuria, suprapubic fullness, severe bladder distention and bilateral hydronephrosis. The scan is obtained after several hours with no urine despite a palpable bladder. Kidney function had been stable at a prior visit. The team prepares to relieve the outlet obstruction and relates the change in net filtration to the pressure opposing flow out of the capillary.",
+    "prompt": "What initially lowers glomerular filtration in this setting?",
+    "options": {
+      "A": "Primary destruction of all proximal tubular cells",
+      "B": "Raised hydrostatic pressure in Bowman's space",
+      "C": "A fall in capsular hydrostatic pressure",
+      "D": "Selective efferent constriction restoring filtration",
+      "E": "An isolated drop in plasma oncotic pressure"
+    },
+    "answer": "B",
+    "why": "Outflow obstruction transmits back pressure to tubules and Bowman's space, lowering net filtration pressure. Prompt relief addresses the cause, with monitoring afterward for postobstructive diuresis.",
+    "zh": "出口梗阻提高肾小囊静水压，降低净滤过压，解除后需监测梗阻后利尿。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-08",
+    "type": "c",
+    "context": "After acute tubular injury, daily urine output rises from 450 mL to 4.0 L. Serum creatinine has begun to fall, but urine remains dilute. The change occurs during recovery, before the kidney returns to its previous concentrating performance. Blood pressure is beginning to fall on standing. The team checks serial intake, output and electrolytes because an improvement in one laboratory measure can coincide with new losses in the urine.",
+    "prompt": "Which complication is most likely without appropriate monitoring during this phase?",
+    "options": {
+      "A": "Severe hypercalcemia from abrupt activation of the parathyroids",
+      "B": "Postrenal obstruction caused by recovery of GFR",
+      "C": "Cerebral edema from unavoidable free-water retention",
+      "D": "Volume depletion and electrolyte loss",
+      "E": "Obligatory persistent hypervolemia despite water loss"
+    },
+    "answer": "D",
+    "why": "Filtration can recover before concentrating and reabsorptive functions. The diuretic phase can cause salt, water, and potassium losses despite improving creatinine.",
+    "zh": "GFR 恢复可先于小管浓缩和重吸收恢复，多尿期要防脱水及电解质丢失。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-09",
+    "type": "c",
+    "context": "An oliguric patient has potassium 7.2 mEq/L, peaked T waves and QRS widening. IV calcium is ordered as part of a multi-step emergency treatment plan. The patient is also being treated with glucose and insulin, and plans are in place to remove potassium if it cannot be excreted. Within minutes of the first drug, the QRS begins to narrow while the potassium result is still elevated. The clinician explains why these therapies have different immediate endpoints.",
+    "prompt": "What is the immediate purpose of the calcium?",
+    "options": {
+      "A": "Stabilize cardiac membrane excitability",
+      "B": "Remove potassium in the urine by inhibiting NKCC2",
+      "C": "Bind potassium in the gastrointestinal lumen",
+      "D": "Shift potassium into cells through Na⁺/K⁺-ATPase activation",
+      "E": "Dialyze potassium directly out of plasma"
+    },
+    "answer": "A",
+    "why": "Calcium rapidly reduces myocardial risk while potassium remains elevated. Insulin with glucose shifts potassium into cells, and renal, intestinal or extracorporeal removal reduces total body potassium.",
+    "zh": "静脉钙首先稳定心肌，胰岛素促钾内移，透析等方法则去除体内钾负荷。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-10",
+    "type": "c",
+    "context": "A patient with severe oliguric AKI has recurrent potassium of 6.9 mEq/L despite temporizing measures, refractory pulmonary edema and worsening acidosis. The patient remains hypoxemic and generates little urine after an appropriate trial of medical treatment. The emergency drugs briefly improved the tracing, but the laboratory and respiratory findings recur. The treatment team needs an intervention that changes total body solute and water burden, as well as the acid-base state.",
+    "prompt": "Which intervention addresses the unresolved excretory and volume problems most directly?",
+    "options": {
+      "A": "Tolvaptan as the sole means of potassium removal",
+      "B": "Oral sodium loading",
+      "C": "Kidney replacement therapy",
+      "D": "Repeat calcium as the sole treatment",
+      "E": "A low-dose dopamine infusion solely for nephroprotection"
+    },
+    "answer": "C",
+    "why": "Refractory hyperkalemia, severe acidosis and refractory overload are reasons to initiate kidney replacement therapy. Oliguria and creatinine inform context, while complications determine urgency.",
+    "zh": "难治性高钾、酸中毒和肺水肿可成为紧急肾替代治疗指征。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-11-r2",
+    "type": "c",
+    "context": "A 70-kg man is being monitored after major abdominal surgery. His preoperative serum creatinine was 0.90 mg/dL. On postoperative day 3 it is 2.10 mg/dL. His urine output averaged 28 mL/h over the preceding 10 consecutive hours, then rose above 0.5 mL/kg/h. He has had no anuria and has not received kidney replacement therapy. His preoperative kidney function was stable.",
+    "prompt": "Which KDIGO stage best describes his acute kidney injury?",
+    "options": {
+      "A": "No AKI",
+      "B": "Stage 1 by both criteria",
+      "C": "Stage 1 determined by the urine output criterion",
+      "D": "Stage 2 determined by the creatinine criterion",
+      "E": "Stage 3 determined by the creatinine criterion"
+    },
+    "answer": "D",
+    "why": "Creatinine has reached 2.33 times baseline within seven days, which meets stage 2. Urine output was 0.4 mL/kg/h for 10 hours, which meets stage 1 based on output. When they differ, conventional KDIGO staging uses the more severe criterion. Stage 3 would require a more severe qualifying creatinine or urine output change, or initiation of kidney replacement therapy.",
+    "zh": "肌酐升至基线的 2.33 倍，符合 2 期。尿量 0.4 mL/kg/h 持续 10 小时仅符合尿量 1 期。按两项指标中较严重者分期。",
+    "ref": "aki",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-12",
+    "type": "c",
+    "context": "A patient has AKI, new hypertension and edema after a systemic inflammatory illness. Urine microscopy shows dysmorphic red cells and red cell casts. Serum creatinine has risen and the urine contains protein in addition to the seen erythrocytes. Ultrasonography excludes a mechanical obstruction. The clinician considers how the site of bleeding shapes erythrocyte morphology and how their presence within casts helps localize a process to the kidney.",
+    "prompt": "Which site is most likely the origin of injury?",
+    "options": {
+      "A": "Renal medulla from isolated osmotic diuresis",
+      "B": "Proximal tubular lumen from isolated gentamicin exposure",
+      "C": "Glomerular filtration barrier",
+      "D": "Collecting-duct V2 receptor",
+      "E": "Lower urinary tract below the bladder"
+    },
+    "answer": "C",
+    "why": "Dysmorphic erythrocytes and red cell casts point to bleeding across a damaged glomerular barrier. Acute tubular injury more often shows tubular epithelial cells and granular casts.",
+    "zh": "畸形红细胞与红细胞管型提示肾小球屏障损伤，小管损伤更常见颗粒管型。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-13",
+    "type": "c",
+    "context": "A patient weighing 80 kg has urine sodium 12 mEq/L, plasma sodium 140 mEq/L, urine creatinine 60 mg/dL, and plasma creatinine 2.1 mg/dL after poor fluid intake. There is no diuretic exposure. The sample was drawn before fluid or drug treatment and blood and urine were collected together. Urine sediment is bland. The team considers fractional excretion because urine sodium concentration alone depends on urine flow. Use the given urine and plasma values to estimate filtered sodium loss.",
+    "prompt": "What approximate fractional excretion of sodium supports a sodium-avid state?",
+    "options": {
+      "A": "7.1%",
+      "B": "3.0%",
+      "C": "0.30%",
+      "D": "28%",
+      "E": "0.03%"
+    },
+    "answer": "C",
+    "why": "FeNa = 100 × urine Na × plasma creatinine/(plasma Na × urine creatinine). Here it is 100 × 12 × 2.1/(140 × 60) ≈ 0.30%. Interpret with the clinical setting and sediment.",
+    "zh": "FeNa 约 0.30%，提示小管仍有保钠反应，须结合容量及尿沉渣判断。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-x01",
+    "type": "x-aki",
+    "context": "At the first encounter investigators identify a three-way interaction that reduces glomerular filtration pressure in the depleted state.",
+    "prompt": "Which combination best accounts for the early change?",
+    "options": {
+      "A": "Diarrhea improves intravascular volume and suppresses RAAS, exposing direct glomerular toxicity of losartan",
+      "B": "Diuresis, NSAID, and ARB all reduce GFR primarily by increasing pressure in Bowman's space",
+      "C": "Diuresis increases perfusion, NSAID promotes afferent dilation, and ARB increases efferent constriction",
+      "D": "Diuresis and diarrhea reduce perfusion, NSAID impairs afferent dilation, and ARB reduces efferent constriction",
+      "E": "Ibuprofen primarily lowers the creatinine assay signal and the entire change is spurious"
+    },
+    "answer": "D",
+    "why": "Volume loss lowers renal perfusion. COX blockade removes vasodilating prostaglandin support of the afferent arteriole, while AT1 blockade limits the compensatory efferent resistance that helps preserve filtration pressure.",
+    "zh": "缺容量、NSAID 抑制入球舒张、ARB 削弱出球收缩共同降低滤过压。早期可表现为血流动力学性 AKI。",
+    "ref": "ckd",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "aki-x02",
+    "type": "x-aki",
+    "context": "After apparent restoration of perfusion there is persistent oliguria. FeNa is 2.7% from a sample collected after the loop dose. Microscopy now shows abundant muddy brown granular casts and tubular epithelial cells.",
+    "prompt": "Which inference carries the most diagnostic weight?",
+    "options": {
+      "A": "FeNa above 2% proves injury even if the sampling and sediment were unknown",
+      "B": "The loop-induced sodium excretion proves that both ureters are obstructed",
+      "C": "The casts specifically identify glomerulonephritis from an immune complex process",
+      "D": "Loop administration makes urinary sediment uninformative, so the only possible diagnosis remains prerenal AKI",
+      "E": "Serial sediment supports superimposed acute tubular injury despite the limited specificity of post-diuretic FeNa"
+    },
+    "answer": "E",
+    "why": "Loop therapy can raise urine sodium and reduce the specificity of FeNa. New epithelial cells and muddy brown casts, accompanied by ongoing oliguria after resuscitation, provide stronger evidence for tubular injury following sustained hypoperfusion.",
+    "zh": "用袢药后 FeNa 易升高，特异性下降。复苏后少尿持续及新泥棕色管型、上皮细胞更支持小管损伤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "aki-x03",
+    "type": "x-aki",
+    "context": "He later develops potassium 7.0 mEq/L, QRS widening, severe acidosis, and refractory pulmonary edema. Calcium and intracellular potassium-shifting measures are initiated. The team plans a definitive intervention.",
+    "prompt": "Which goal is uniquely addressed by urgent kidney replacement therapy among these immediate measures?",
+    "options": {
+      "A": "Increase total body potassium to maintain serum concentration during acidosis",
+      "B": "Shift potassium into muscle for a brief interval only",
+      "C": "Reverse prostaglandin inhibition without providing net fluid removal",
+      "D": "Remove excess potassium and fluid from the body while managing refractory acidosis",
+      "E": "Restore membrane threshold rapidly without altering total body potassium"
+    },
+    "answer": "D",
+    "why": "Calcium is used for rapid cardiac stabilization and insulin-based treatment redistributes potassium temporarily. Kidney replacement can remove potassium and volume and correct severe acidosis when those problems persist despite temporizing therapy.",
+    "zh": "静脉钙护心、胰岛素等使钾暂时内移；肾替代治疗可去除体内钾和液体，并处理难治性酸中毒。",
+    "subject": "pathophysiology"
+  }
+]

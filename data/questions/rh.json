@@ -1,0 +1,332 @@
+[
+  {
+    "id": "rh-01",
+    "type": "c",
+    "context": "A hemodynamically stable adult has abrupt-onset regular narrow-complex tachycardia consistent with AV nodal reentry. A properly performed vagal maneuver fails. Blood pressure is 117/74 mm Hg, the patient is alert, and there is no ischemic chest pain or evidence of preexcitation on a prior resting ECG. The clinician wants a transient pharmacologic effect on the AV node that ends quickly if it fails to terminate the rhythm.",
+    "prompt": "Which rapid-acting IV drug can interrupt the circuit through A1 receptors?",
+    "options": {
+      "A": "Sotalol",
+      "B": "Adenosine",
+      "C": "Procainamide",
+      "D": "Dofetilide",
+      "E": "Lidocaine"
+    },
+    "answer": "B",
+    "why": "Adenosine increases nodal potassium conductance and decreases cAMP-dependent calcium entry, causing seconds of AV block. Transient flushing, chest discomfort and bronchospasm are relevant adverse effects.",
+    "zh": "腺苷短暂抑制房室结，可终止依赖结区的折返，注意支气管痉挛风险。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-02",
+    "type": "c",
+    "context": "A stable adult has an irregular, very rapid wide-complex tachycardia with varying QRS morphology and a prior ECG showing a delta wave. He is awake and speaking normally with blood pressure 120/76 mm Hg. Several beats have a much shorter RR interval than expected for ordinary AV nodal transmission. The team has cardioversion available if perfusion deteriorates and wants a drug that acts on conduction over the accessory pathway.",
+    "prompt": "Which IV drug is appropriate among the choices?",
+    "options": {
+      "A": "Digoxin",
+      "B": "Adenosine",
+      "C": "Diltiazem",
+      "D": "Procainamide",
+      "E": "Metoprolol"
+    },
+    "answer": "D",
+    "why": "The findings suggest preexcited atrial fibrillation. Procainamide can slow conduction through the accessory pathway. AV nodal blockers can favor dangerously rapid conduction over the pathway.",
+    "zh": "预激房颤应考虑针对旁路的药物，单纯抑制房室结可能诱发极快心室率。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-03",
+    "type": "c",
+    "context": "A patient with a recent myocardial infarction has recurrent ventricular arrhythmia. A drug that rapidly dissociates from sodium channels and preferentially acts in depolarized ventricular tissue is selected. The electrophysiology team reviews the effect in uninjured and depolarized ventricular tissue. At the same concentration the drug depresses activity more in the ischemic region, and between slower beats its channel block declines rapidly. Neurologic symptoms are also monitored during the infusion.",
+    "prompt": "Which agent has that profile?",
+    "options": {
+      "A": "Verapamil",
+      "B": "Flecainide",
+      "C": "Ibutilide",
+      "D": "Lidocaine",
+      "E": "Quinidine"
+    },
+    "answer": "D",
+    "why": "Lidocaine is a class IB agent that favors inactivated sodium channels in ischemic or depolarized ventricle. CNS adverse effects include paresthesias, confusion and seizures at high exposure.",
+    "zh": "利多卡因属于 IB 类，偏向作用于缺血去极化心室的失活钠通道。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-04",
+    "type": "c",
+    "context": "A patient with ventricular scar after myocardial infarction is offered a class IC agent for rhythm control. The cardiologist is concerned about use-dependent conduction slowing through diseased tissue. The baseline QRS is only mildly prolonged, but supervised exercise on a similar agent previously caused substantial rate-dependent widening. Cardiac imaging confirms a fixed scar and reduced contraction near the old infarct. The team wants to avoid accentuating conduction delay across a substrate already vulnerable to reentry.",
+    "prompt": "Which drug most clearly raises that concern?",
+    "options": {
+      "A": "Lidocaine",
+      "B": "Metoprolol",
+      "C": "Flecainide",
+      "D": "Diltiazem",
+      "E": "Adenosine"
+    },
+    "answer": "C",
+    "why": "Flecainide dissociates slowly from fast sodium channels and can markedly widen QRS during tachycardia. Ischemic scar or significant structural heart disease increases proarrhythmic risk.",
+    "zh": "氟卡尼解离慢，快速心律时可明显减慢传导。梗死瘢痕增加致心律失常风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-05",
+    "type": "c",
+    "context": "A patient who takes a class IA antiarrhythmic develops tinnitus, headache, and gastrointestinal discomfort. The ECG now shows widened QRS and longer QT. Before treatment QRS and QT were within their expected ranges. A new tinnitus complaint coincides with the interval changes, without a conductive hearing deficit or change in renal function. The clinician compares adverse-effect profiles of the agents that both slow fast-channel conduction and delay repolarization.",
+    "prompt": "Which drug is most likely being taken?",
+    "options": {
+      "A": "Quinidine",
+      "B": "Esmolol",
+      "C": "Diltiazem",
+      "D": "Flecainide",
+      "E": "Lidocaine"
+    },
+    "answer": "A",
+    "why": "Cinchonism is a characteristic clue to quinidine. Class IA blockade slows sodium-dependent conduction and delays potassium-dependent repolarization, which can widen QRS and prolong QT.",
+    "zh": "奎尼丁可引起金鸡纳反应，同时抑制钠、钾流使 QRS 与 QT 延长。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-06",
+    "type": "c",
+    "context": "A patient treated for a chronic arrhythmia develops fever, arthritis, and antihistone antibodies. His antiarrhythmic has a renally cleared active metabolite with class III activity. The symptoms appeared during months of treatment with otherwise stable joint function. Blood cultures are negative and the urine sediment is bland. Kidney function has recently declined, so the team also checks how retention of the metabolite could affect ventricular repolarization independently of the inflammatory symptoms.",
+    "prompt": "Which drug caused these findings?",
+    "options": {
+      "A": "Sotalol",
+      "B": "Amiodarone",
+      "C": "Procainamide",
+      "D": "Dofetilide",
+      "E": "Disopyramide"
+    },
+    "answer": "C",
+    "why": "Procainamide can cause drug-induced lupus. N-acetylprocainamide delays repolarization and can accumulate with impaired kidney function, adding QT risk.",
+    "zh": "普鲁卡因胺可致药物性狼疮，活性代谢物 NAPA 在肾功能差时可蓄积并延长 QT。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-07",
+    "type": "c",
+    "context": "A man treated with a class IA drug develops dry mouth, constipation, retention of urine, and worsening systolic pump function. His rhythm symptoms have improved, but he now has a palpable bladder and new exertional dyspnea. Echocardiography shows lower systolic function than before treatment. No opioid or bladder antimuscarinic was added. The prescriber reviews which class IA drug couples prominent anticholinergic effects with negative inotropy.",
+    "prompt": "Which agent best fits?",
+    "options": {
+      "A": "Ibutilide",
+      "B": "Disopyramide",
+      "C": "Adenosine",
+      "D": "Mexiletine",
+      "E": "Dofetilide"
+    },
+    "answer": "B",
+    "why": "Disopyramide combines sodium and potassium channel blockade with prominent antimuscarinic effects and negative inotropy. Both the urinary retention and pump deterioration help identify it.",
+    "zh": "丙吡胺兼有明显抗胆碱作用和负性肌力，可致尿潴留与心衰恶化。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-08",
+    "type": "c",
+    "context": "An outpatient is switched from an acute IV class IB agent to an oral drug with similar sodium-channel kinetics. Nausea and tremor develop. The inpatient drug was useful for ventricular ectopy, but its formulation was intended for IV administration. The new agent is selected because an oral formulation can target a similar channel state. The stomach upset and tremor appeared after the switch and were absent during the outpatient baseline.",
+    "prompt": "Which oral drug was most likely chosen?",
+    "options": {
+      "A": "Propafenone",
+      "B": "Mexiletine",
+      "C": "Sotalol",
+      "D": "Amiodarone",
+      "E": "Procainamide"
+    },
+    "answer": "B",
+    "why": "Mexiletine is an orally active class IB sodium channel blocker related pharmacologically to lidocaine. Its common limiting effects include GI upset and tremor.",
+    "zh": "美西律是口服 IB 类，常见胃肠不适和震颤。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-09",
+    "type": "c",
+    "context": "A patient treated for arrhythmia for several months develops progressive dry cough, dyspnea, bilateral ground-glass opacities, and a new thyroid abnormality. He has no new fever, and imaging changes do not follow an isolated area of cardiac congestion. The oxygen requirement gradually rises while routine testing also detects an unexpected shift in thyroid function. The clinician reviews a drug that can accumulate in tissues after prolonged exposure.",
+    "prompt": "Which drug is most likely responsible?",
+    "options": {
+      "A": "Sotalol",
+      "B": "Adenosine",
+      "C": "Flecainide",
+      "D": "Dofetilide",
+      "E": "Amiodarone"
+    },
+    "answer": "E",
+    "why": "Amiodarone can cause pneumonitis or fibrosis and hypo- or hyperthyroidism. It primarily prolongs repolarization in the Vaughan Williams scheme, with additional sodium, calcium and adrenergic effects.",
+    "zh": "胺碘酮可引起肺间质毒性与甲状腺异常，药理作用覆盖多个离子通道和受体。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-10",
+    "type": "c",
+    "context": "A patient with renal dysfunction takes an antiarrhythmic. The ECG shows both a lower sinus rate and a clear increase in QTc. Wheezing worsens. His baseline QTc was 433 ms and the repeat value is 512 ms, with little QRS change. There is no new sedative causing the lower rate, and a repeat creatinine clearance is below its earlier value. The team links the airway and rate effects to the repolarization finding.",
+    "prompt": "Which drug combines the two relevant electrophysiologic actions?",
+    "options": {
+      "A": "Verapamil",
+      "B": "Sotalol",
+      "C": "Lidocaine",
+      "D": "Dofetilide",
+      "E": "Esmolol"
+    },
+    "answer": "B",
+    "why": "Sotalol blocks β receptors and IKr, explaining slow rate, bronchospasm risk and prolonged repolarization. Reduced renal clearance raises exposure and torsades risk.",
+    "zh": "索他洛尔兼有 β 阻断和 IKr 阻断效应，肾功能下降时需注意蓄积与尖端扭转。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-11",
+    "type": "m",
+    "context": "",
+    "prompt": "Which rhythm-control drug selectively inhibits IKr, requires attention to renal clearance and QT during initiation, and has no clinically useful beta-blocking action?",
+    "options": {
+      "A": "Amiodarone",
+      "B": "Flecainide",
+      "C": "Esmolol",
+      "D": "Sotalol",
+      "E": "Dofetilide"
+    },
+    "answer": "E",
+    "why": "Dofetilide prolongs repolarization through IKr blockade. Renal dosing and monitored initiation reduce the risk of excessive QT prolongation and torsades.",
+    "zh": "多非利特选择性抑制 IKr，依据肾功能与 QT 监护启动用药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-12",
+    "type": "c",
+    "context": "A stable inpatient has brief recurrent episodes of self-terminating polymorphic ventricular tachycardia after receiving ibutilide. QTc is 610 ms and the team is correcting hypokalemia. The episodes are preceded by pauses and the resting QRS axis is unchanged between runs. The patient remains alert with a pulse and normal pressure after each short run. The team has shock therapy available should a sustained unstable rhythm occur but is addressing the present recurrent episodes.",
+    "prompt": "Which drug most directly suppresses the recurrent torsades episodes?",
+    "options": {
+      "A": "IV sotalol",
+      "B": "IV adenosine",
+      "C": "IV magnesium sulfate",
+      "D": "IV verapamil",
+      "E": "IV procainamide"
+    },
+    "answer": "C",
+    "why": "Magnesium suppresses recurrent long-QT torsades, including with a normal serum magnesium level. Stop triggers and correct electrolytes. Sustained polymorphic VT with instability requires an immediate unsynchronized shock.",
+    "zh": "长 QT 相关尖端扭转可用静脉镁并纠正低钾；持续不稳定多形性室速需立即电击。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-13",
+    "type": "c",
+    "context": "A patient with regular tachycardia becomes hypotensive, confused, and ischemic. A pulse is present and the rhythm is monomorphic. Telemetry shows a regular ventricular rate near 180/min throughout the deterioration. The patient has ischemic chest discomfort and worsening signs of hypoperfusion. The rhythm is present continuously at the time of assessment and there is no time to wait for an oral medication response.",
+    "prompt": "Which immediate intervention is indicated?",
+    "options": {
+      "A": "IV magnesium as the sole initial intervention",
+      "B": "A repeat vagal maneuver",
+      "C": "Oral metoprolol",
+      "D": "Synchronized cardioversion",
+      "E": "IV amiodarone loading followed by observation"
+    },
+    "answer": "D",
+    "why": "The arrhythmia is causing hemodynamic instability. Synchronized shock restores rhythm while timing energy away from the vulnerable repolarization period.",
+    "zh": "有脉规则单形性心动过速导致低血压和意识改变，应立即同步电复律。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-14",
+    "type": "c",
+    "context": "A monitored patient needs a rapidly reversible IV beta blocker for adrenergically driven tachycardia during a procedure. The procedure requires short periods of close titration, and the team wants the effect to dissipate promptly once the infusion stops. A longer-acting agent would make transient hypotension harder to reverse. The clinician chooses an IV drug whose elimination depends heavily on hydrolysis by blood-cell esterases.",
+    "prompt": "Which drug's rapid esterase metabolism best fits?",
+    "options": {
+      "A": "Atenolol",
+      "B": "Esmolol",
+      "C": "Metoprolol succinate",
+      "D": "Propranolol",
+      "E": "Sotalol"
+    },
+    "answer": "B",
+    "why": "Esmolol is β1 selective and rapidly hydrolyzed by red-cell esterases. Its short action permits titration when bradycardia or hypotension would require prompt reversal of exposure.",
+    "zh": "艾司洛尔经红细胞酯酶快速水解，适于需要快速滴定的场景。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-15",
+    "type": "c",
+    "context": "A patient with a structurally normal heart is treated for recurrent atrial tachyarrhythmia. The drug produces class IC conduction slowing and has additional beta-blocking activity. She takes no other drug that affects QRS or the adrenergic response to exercise. During evaluation one agent produces clear use-dependent QRS widening and also blunts a small increase in sinus rate. The team distinguishes which class IC drug could account for both observations in this patient.",
+    "prompt": "Which drug fits both effects?",
+    "options": {
+      "A": "Disopyramide",
+      "B": "Sotalol",
+      "C": "Dofetilide",
+      "D": "Propafenone",
+      "E": "Flecainide"
+    },
+    "answer": "D",
+    "why": "Propafenone strongly blocks fast sodium channels and has beta-blocking activity. QRS and PR can increase, and structural heart disease affects suitability.",
+    "zh": "普罗帕酮属于 IC 类，兼有一定 β 阻断作用；应结合结构性心脏病与传导情况选药。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-16",
+    "type": "c",
+    "context": "A stable adult with persistent atrial flutter receives an IV drug for pharmacologic conversion. It lengthens repolarization and carries a risk of torsades. The patient has a normal pretreatment QTc and receives the drug with continuous monitoring because electrolyte abnormalities and long QT would affect risk. The purpose of the monitored dose is restoration of sinus rhythm. Slowing ventricular transmission across the AV node alone would not meet that objective.",
+    "prompt": "Which drug best fits the intended conversion and the observed effect on repolarization?",
+    "options": {
+      "A": "Diltiazem",
+      "B": "Digoxin",
+      "C": "Esmolol",
+      "D": "Ibutilide",
+      "E": "Lidocaine"
+    },
+    "answer": "D",
+    "why": "Ibutilide prolongs repolarization in part by promoting a slow inward current and can convert atrial flutter or fibrillation. QT monitoring is important because polymorphic VT can follow.",
+    "zh": "伊布利特用于部分房扑或房颤静脉转复，延长复极并有尖端扭转风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-x01",
+    "type": "x-rh",
+    "context": "There is a strong relationship between the drug exposure and QTc despite little change in QRS duration.",
+    "prompt": "Which electrophysiologic change is most consistent with these observations?",
+    "options": {
+      "A": "Increased β₁ signaling shortens AV nodal delay and prolongs QT independently of the ventricle",
+      "B": "Reduced AV nodal calcium current raises QT by accelerating conduction into the ventricles",
+      "C": "Increased IK1 abolishes repolarization reserve by decreasing the ventricular resting potential",
+      "D": "Reduced fast Na⁺ current prolongs depolarization and makes QRS substantially wider first",
+      "E": "Reduced IKr prolongs ventricular action potential repolarization without appreciably slowing fast depolarization"
+    },
+    "answer": "E",
+    "why": "The major functional effect of dofetilide is IKr inhibition. Clearance fell and the electrolyte abnormalities further reduced repolarization reserve. Prolonged QTc with unchanged QRS points to repolarization rather than a widened depolarization interval.",
+    "zh": "多非利特清除下降，低钾低镁再削弱复极储备。QTc 增加而 QRS 不变指向 IKr 受抑所致复极延迟。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-x02",
+    "type": "x-rh",
+    "context": "Each run shows twisting QRS axes, lasts 5–10 seconds, and terminates spontaneously. She has a pulse and stable pressure between runs. Potassium replacement is already underway.",
+    "prompt": "Which immediate adjunct best targets recurrent episodes in this setting?",
+    "options": {
+      "A": "IV adenosine to reveal underlying atrial activity",
+      "B": "IV magnesium sulfate",
+      "C": "IV sotalol to lengthen the ventricular refractory period further",
+      "D": "IV diltiazem to block AV nodal calcium current",
+      "E": "IV procainamide to slow His–Purkinje conduction"
+    },
+    "answer": "B",
+    "why": "Pause dependence and long QT support torsades de pointes. IV magnesium is used for recurrent long-QT torsades while triggers are removed and electrolytes corrected. A sustained unstable polymorphic rhythm calls for immediate unsynchronized defibrillation.",
+    "zh": "长间歇后发生且伴长 QT 的多形性室速提示尖端扭转。复发可用静脉镁，并纠正低钾和去除诱因。",
+    "ref": "als",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "rh-x03",
+    "type": "x-rh",
+    "context": "At a later, stable visit, someone proposes flecainide for AF maintenance because it has a different QT effect from dofetilide. The infarct scar and reduced ejection fraction persist.",
+    "prompt": "Which concern is decisive for that proposed substitution?",
+    "options": {
+      "A": "Flecainide would primarily prolong the nodal calcium-dependent PR response while sparing ventricular tissue",
+      "B": "Flecainide produces the same selective IKr blockade as dofetilide",
+      "C": "Potent use-dependent Na⁺ channel blockade can create dangerous conduction slowing in scarred myocardium",
+      "D": "Flecainide contraindications are confined to patients with severe hyperthyroidism",
+      "E": "Prior myocardial infarction protects against class IC proarrhythmia by increasing conduction reserve"
+    },
+    "answer": "C",
+    "why": "Class IC agents can substantially slow ventricular conduction, especially at rapid rates. A prior infarct and significant structural disease make flecainide an unsuitable strategy even after electrolyte correction and normalization of QT.",
+    "zh": "梗死瘢痕加上 IC 类频率依赖性减慢心室传导，可促进折返；QT 恢复仍不能消除这一风险。",
+    "ref": "als",
+    "subject": "pharmacology"
+  }
+]

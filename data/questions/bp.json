@@ -1,0 +1,429 @@
+[
+  {
+    "id": "bp-01",
+    "type": "c",
+    "context": "A 54-year-old with hypertension, type 2 diabetes, and persistent urine albumin-to-creatinine ratio of 520 mg/g has a potassium of 4.2 mEq/L and stable kidney function. Repeated measurements over four months confirm that the albuminuria persists. The patient has no edema, volume depletion, or recent exposure to contrast. Two drugs under consideration have similar expected systemic blood pressure effects. The clinician wants a renal hemodynamic benefit in addition to improved pressure control.",
+    "prompt": "Which antihypertensive most directly lowers glomerular capillary pressure and albumin leakage in this patient?",
+    "options": {
+      "A": "Losartan",
+      "B": "Clonidine",
+      "C": "Amlodipine",
+      "D": "Metoprolol",
+      "E": "Hydralazine"
+    },
+    "answer": "A",
+    "why": "AT1 blockade reduces angiotensin II–dependent efferent arteriolar tone. The fall in intraglomerular pressure helps lower albuminuria, and potassium and creatinine guide follow-up.",
+    "zh": "血管紧张素受体阻断使出球小动脉舒张，降低肾小球内压和白蛋白尿。",
+    "ref": "ckd",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-02",
+    "type": "c",
+    "context": "After starting lisinopril, a 59-year-old develops a persistent dry cough. A switch to valsartan resolves the symptom. The cough began three weeks after the prescription changed and was worst at night. Chest radiography is clear, there is no wheeze or orthopnea, and the blood pressure response is similar on the second drug. The clinician reviews which substrates are normally broken down by the target of the first drug.",
+    "prompt": "Which substance accumulated during the original therapy?",
+    "options": {
+      "A": "Endothelin-1",
+      "B": "Angiotensin II",
+      "C": "Bradykinin",
+      "D": "Aldosterone",
+      "E": "Norepinephrine"
+    },
+    "answer": "C",
+    "why": "ACE normally degrades bradykinin and substance P. Their accumulation can contribute to cough and angioedema. Valsartan acts downstream at the AT1 receptor.",
+    "zh": "ACE 抑制可使缓激肽及 P 物质积聚，引起干咳或血管性水肿。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-03",
+    "type": "c",
+    "context": "A 30-year-old taking enalapril for chronic hypertension is found to be 24 weeks pregnant. Ultrasound shows new oligohydramnios. Antenatal imaging at 16 weeks showed normal fluid volume. The membranes are intact, and subsequent imaging shows no evidence of a fetal urinary tract obstruction. Enalapril was continued through the second trimester. The obstetric team relates the new fluid finding to the source of amniotic fluid at this gestational age.",
+    "prompt": "Which drug effect best explains this finding?",
+    "options": {
+      "A": "Inhibition of fetal distal tubular sodium reabsorption by NCC blockade",
+      "B": "Increased fetal prostaglandin synthesis and urine production",
+      "C": "Maternal venodilation from NO release",
+      "D": "Reduced maternal sympathetic discharge from central α2 activation",
+      "E": "Reduced fetal renal perfusion and urine production from RAAS blockade"
+    },
+    "answer": "E",
+    "why": "Fetal RAAS inhibition can cause fetal renal dysfunction and oligohydramnios, especially in the second and third trimesters. Labetalol and extended-release nifedipine are examples of agents used for hypertension in pregnancy.",
+    "zh": "妊娠时阻断胎儿肾脏 RAAS 可减少胎尿并造成羊水过少。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-04",
+    "type": "c",
+    "context": "A 69-year-old with known severe bilateral renal artery stenosis starts captopril. Within a week creatinine increases sharply. A recent vascular study showed reduced inflow to both functioning kidneys. Before treatment, serum creatinine had been stable and he was euvolemic. The urine sediment after the rise is bland, and ultrasonography shows no hydronephrosis. The nephrologist localizes the change to glomerular pressure rather than new tissue injury.",
+    "prompt": "Which hemodynamic change immediately lowers filtration pressure?",
+    "options": {
+      "A": "Dilation of the efferent arteriole",
+      "B": "An increase in the filtration coefficient",
+      "C": "Dilation of the afferent arteriole",
+      "D": "Increased pressure in Bowman's space",
+      "E": "Constriction of the efferent arteriole"
+    },
+    "answer": "A",
+    "why": "Angiotensin II maintains glomerular pressure by constricting the efferent arteriole when inflow is limited. ACE inhibition removes that support in both kidneys.",
+    "zh": "双侧肾动脉狭窄时滤过依赖出球收缩，ACE 抑制后出球舒张使 GFR 下降。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-05",
+    "type": "c",
+    "context": "A 72-year-old with lower urinary tract symptoms and hypertension faints when he stands at night after taking the first dose of a new medication. His urinary stream had improved after the dose. Supine blood pressure is 132/76 mm Hg. At bedside, pressure falls to 91/54 on standing while the pulse rises from 71 to 98/min. There is no ECG evidence of a new conduction defect and he has had no recent fluid losses.",
+    "prompt": "What pharmacologic effect accounts for both the urinary benefit and the fainting?",
+    "options": {
+      "A": "β1 blockade in the myocardium and juxtaglomerular cells",
+      "B": "M3 blockade in the detrusor and salivary glands",
+      "C": "5α-reductase inhibition in prostatic stromal cells",
+      "D": "α1 blockade in the bladder outlet and resistance and capacitance vessels",
+      "E": "V2 antagonism in the renal collecting duct"
+    },
+    "answer": "D",
+    "why": "An α1 blocker such as doxazosin or terazosin relaxes smooth muscle at the bladder outlet. Vascular α1 blockade reduces the ability to constrict veins and arterioles on standing, particularly after the first dose.",
+    "zh": "α1 阻断松弛膀胱出口，也削弱站立时血管收缩反射，可有首剂晕厥。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-06",
+    "type": "c",
+    "context": "A hospital pharmacy review finds that a patient who has taken clonidine for years missed several doses. He develops headache, tachycardia, and severe hypertension. He had been taking the same dose reliably before an admission that interrupted his regular schedule. His skin is sweaty and his blood pressure is 208/112 mm Hg. Urine toxicology is negative for stimulants, and there is no new febrile illness or other medication change to explain the abrupt rise.",
+    "prompt": "Which mechanism best accounts for the abrupt change?",
+    "options": {
+      "A": "Mineralocorticoid receptor activation by a drug metabolite",
+      "B": "Rebound aldosterone after direct renin inhibition",
+      "C": "Rapid bradykinin accumulation after ACE inhibition",
+      "D": "Rebound sympathetic outflow after loss of central α2 stimulation",
+      "E": "Increased vagal output after withdrawal of an antimuscarinic drug"
+    },
+    "answer": "D",
+    "why": "Clonidine lowers central sympathetic tone through α2 signaling. Abrupt interruption can produce a sympathetic surge with hypertension and tachycardia.",
+    "zh": "可乐定突然停用可使中枢交感输出反跳，出现高血压与心动过速。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-07",
+    "type": "c",
+    "context": "A pregnant patient treated with a centrally acting antihypertensive develops hemolytic anemia and a positive direct antiglobulin test. Before treatment her hemoglobin was stable. At follow-up it has fallen, indirect bilirubin and reticulocytes are increased, and platelet count and liver enzymes remain normal. She reports neither bleeding nor a new infection. The obstetric team reviews an older oral agent started specifically to reduce central sympathetic activity.",
+    "prompt": "Which drug is most likely responsible?",
+    "options": {
+      "A": "Methyldopa",
+      "B": "Hydralazine",
+      "C": "Nifedipine",
+      "D": "Labetalol",
+      "E": "Clonidine"
+    },
+    "answer": "A",
+    "why": "Methyldopa is converted to α-methylnorepinephrine, a central α2 agonist. It can cause a positive direct antiglobulin test and, less often, clinically important hemolysis.",
+    "zh": "甲基多巴形成中枢 α2 激动性代谢物，少数患者发生免疫性溶血。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-08",
+    "type": "c",
+    "context": "A patient with asthma reports new wheeze after beginning a beta blocker for tremor. Airflow improves poorly with his usual albuterol. Peak flow had been stable on his usual regimen before the new prescription. He has no fever, sputum change, or new allergen exposure. After the new tablet, he notices both lower exercise tolerance and much less response to the same inhaled albuterol dose despite correct technique.",
+    "prompt": "Which drug most likely accounts for both findings?",
+    "options": {
+      "A": "Esmolol",
+      "B": "Propranolol",
+      "C": "Metoprolol",
+      "D": "Bisoprolol",
+      "E": "Atenolol"
+    },
+    "answer": "B",
+    "why": "Propranolol blocks β2 receptors in bronchial smooth muscle as well as cardiac β1 receptors. β1-selective agents have less β2 blockade at usual exposures, with selectivity diminishing as dose increases.",
+    "zh": "普萘洛尔阻断气道 β2 受体，可诱发支气管痉挛并削弱吸入激动药效应。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-09",
+    "type": "c",
+    "context": "An adult with insulin-treated diabetes adds metoprolol. During a low-glucose episode, sweating is present but the usual sensation of a racing heart is absent. A glucose meter measures 46 mg/dL during the episode. He previously noticed hand tremor and palpitations promptly and could then take carbohydrate. This time a family member first notices diaphoresis and difficulty concentrating. The insulin schedule is unchanged, and his heart rate remains near his treated resting value.",
+    "prompt": "Which pharmacologic effect explains the missing sign?",
+    "options": {
+      "A": "Blockade of cardiac β1 signaling",
+      "B": "Inhibition of adrenal cortisol synthesis",
+      "C": "Activation of parietal H2 signaling",
+      "D": "Blockade of vascular α1 signaling",
+      "E": "Blockade of skeletal muscle β2 signaling alone"
+    },
+    "answer": "A",
+    "why": "Cardiac β1 blockade can blunt hypoglycemic tachycardia. Sweating is mediated largely by sympathetic cholinergic signaling and can persist.",
+    "zh": "β 阻断可掩盖低血糖时心动过速等信号，出汗仍可出现。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-10",
+    "type": "c",
+    "context": "Two months after amlodipine is started, a patient develops bilateral ankle swelling. Jugular venous pressure, weight, and lung examination are unchanged. The swelling is most pronounced after standing and largely improves overnight. Serum creatinine, urine protein, and albumin are stable. Increasing an oral diuretic made him lightheaded but barely changed the ankle swelling. His clinician considers how a drug can change fluid movement across dependent capillaries without expanding total body water.",
+    "prompt": "What produces the edema?",
+    "options": {
+      "A": "Preferential precapillary arteriolar dilation raises capillary hydrostatic pressure",
+      "B": "Selective postcapillary dilation raises capillary hydrostatic pressure",
+      "C": "Bradykinin accumulation increases postcapillary permeability",
+      "D": "Reduced plasma oncotic pressure follows urinary albumin wasting",
+      "E": "Renal efferent constriction causes primary salt and water retention"
+    },
+    "answer": "A",
+    "why": "Dihydropyridines dilate precapillary resistance vessels and can raise pressure across the capillary wall. ACE inhibition or AT1 blockade can reduce this pressure imbalance in some patients.",
+    "zh": "二氢吡啶优先舒张毛细血管前小动脉，增加毛细血管静水压而致踝部水肿。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-11",
+    "type": "c",
+    "context": "A patient given verapamil for hypertension has constipation, bradycardia, and PR prolongation. A pre-treatment ECG showed a PR of 172 ms. On follow-up it is 232 ms, with a normal QRS duration and QTc. Potassium is normal. The clinician uses the interval change to localize the drug's effect, since the new slowing does not appear to involve intraventricular conduction.",
+    "prompt": "Which mechanism accounts for the conduction finding?",
+    "options": {
+      "A": "Mineralocorticoid receptor inhibition in the collecting duct",
+      "B": "Fast sodium channel inhibition in the His–Purkinje system",
+      "C": "L-type calcium channel inhibition in the AV node",
+      "D": "Inhibition of HCN channels in the sinoatrial node alone",
+      "E": "Delayed rectifier potassium current inhibition in ventricular muscle"
+    },
+    "answer": "C",
+    "why": "Verapamil depresses calcium-dependent AV nodal conduction and can add to beta-blocker–induced bradycardia. Its effects on gut smooth muscle contribute to constipation.",
+    "zh": "维拉帕米阻断房室结 L 型钙通道，延长 PR，并可引起便秘。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-12",
+    "type": "c",
+    "context": "A patient with initially normal serology develops fever, arthralgia, and positive antihistone antibodies after long-term treatment with a direct arteriolar dilator. Symptoms began seven months after the drug was added to a beta blocker and diuretic. Creatinine and complement levels are stable. Blood cultures are negative, and there was no autoimmune syndrome before the prescription. The team looks for a medication that can couple afterload reduction to this pattern of immune toxicity.",
+    "prompt": "Which drug is the likely cause?",
+    "options": {
+      "A": "Nitroglycerin",
+      "B": "Nifedipine",
+      "C": "Prazosin",
+      "D": "Hydralazine",
+      "E": "Sodium nitroprusside"
+    },
+    "answer": "D",
+    "why": "Hydralazine decreases systemic vascular resistance through direct arteriolar relaxation. Reflex tachycardia, sodium retention, and drug-induced lupus are important associations.",
+    "zh": "肼屈嗪直接舒张小动脉，可致反射性心动过速、潴钠及药物性狼疮。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-13",
+    "type": "c",
+    "context": "A patient with refractory hypertension is started on an oral arteriolar vasodilator. He develops hypertrichosis and edema and requires a loop diuretic with a beta blocker. The three preceding agents had been optimized before the new tablet was introduced. Blood pressure improves, but pulse and weight rise until the partner drugs are adjusted. A trainee asks how the new agent can directly relax resistance vessels without using a nitric oxide donor or a calcium channel blocker.",
+    "prompt": "Which vascular target is activated by the new drug?",
+    "options": {
+      "A": "The AT1 receptor",
+      "B": "Endothelial endothelin receptors",
+      "C": "Vascular α1 receptors",
+      "D": "ATP-sensitive potassium channels",
+      "E": "L-type calcium channels"
+    },
+    "answer": "D",
+    "why": "Minoxidil opens ATP-sensitive potassium channels, hyperpolarizing smooth muscle. Its partners counter salt retention and reflex tachycardia. Diazoxide also opens KATP channels and can inhibit pancreatic insulin release.",
+    "zh": "米诺地尔开放 KATP 通道，强力扩张小动脉，可致多毛、潴钠和反射性心动过速。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-14",
+    "type": "c",
+    "context": "A patient on a prolonged high-rate infusion for hypertensive emergency develops otherwise unexplained severe lactic acidosis despite improved systemic blood pressure. The infusion was originally chosen for rapid arterial and venous unloading. A cardiac output measurement now shows adequate bulk flow, but the lactate rises quickly and venous blood remains unusually oxygenated. There is no new seizure activity or major bleeding. The team reviews toxic metabolites from the infused agent.",
+    "prompt": "Which drug is most likely responsible?",
+    "options": {
+      "A": "Esmolol",
+      "B": "Sodium nitroprusside",
+      "C": "Clevidipine",
+      "D": "Labetalol",
+      "E": "Nicardipine"
+    },
+    "answer": "B",
+    "why": "Nitroprusside produces rapid arterial and venous dilation. Cyanide can inhibit cellular respiration and cause lactate accumulation, and thiocyanate can accumulate with prolonged exposure, particularly in renal impairment.",
+    "zh": "硝普钠可产生氰化物并抑制组织利用氧，肾功能差时还应留意硫氰酸盐蓄积。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-15",
+    "type": "c",
+    "context": "A patient receives labetalol for severe hypertension. Peripheral resistance falls with relatively little reflex increase in heart rate. Before infusion the patient was tachycardic and systemic vascular resistance was elevated. Blood pressure falls promptly as resistance falls, while pulse stays close to the pre-infusion value. No sedative or additional rate-slowing drug has been administered. The clinician uses the combined vascular and heart-rate responses to identify the receptor actions.",
+    "prompt": "Which receptor profile explains this response?",
+    "options": {
+      "A": "Selective α1 antagonism alone",
+      "B": "α1 antagonism plus β antagonism",
+      "C": "Central α2 antagonism plus β2 agonism",
+      "D": "Selective β1 antagonism alone",
+      "E": "Peripheral β2 antagonism alone"
+    },
+    "answer": "B",
+    "why": "Labetalol lowers resistance through α1 blockade and limits the cardiac reflex through beta blockade. Carvedilol also combines these receptor effects and is used in stable HFrEF.",
+    "zh": "拉贝洛尔以 α1 阻断降低阻力，并以 β 阻断限制反射性心动过速。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-16",
+    "type": "m",
+    "context": "",
+    "prompt": "Which reaction is directly inhibited by aliskiren?",
+    "options": {
+      "A": "Aldosterone binding at the mineralocorticoid receptor",
+      "B": "Degradation of bradykinin by ACE",
+      "C": "Binding of angiotensin II to AT1 receptors",
+      "D": "Conversion of angiotensin I to angiotensin II",
+      "E": "Conversion of angiotensinogen to angiotensin I"
+    },
+    "answer": "E",
+    "why": "Aliskiren inhibits renin's cleavage of angiotensinogen. ACE inhibitors act at the next enzymatic step, ARBs at AT1, and MRAs at the aldosterone receptor.",
+    "zh": "阿利吉仑直接抑制肾素，减少血管紧张素原转为血管紧张素 I。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-17",
+    "type": "c",
+    "context": "In a hemodynamics session, a patient has MAP 98 mm Hg, central venous pressure 8 mm Hg, and cardiac output 5.0 L/min. The measurements are simultaneous in a patient with edema but warm extremities. The fellow wants to compare resistance before and after a vasoactive infusion using values expressed without the conversion factor to dynes. The pressure at the downstream systemic venous end cannot be assumed to be zero.",
+    "prompt": "What is the approximate systemic vascular resistance in mm Hg·min/L?",
+    "options": {
+      "A": "18",
+      "B": "21.2",
+      "C": "90",
+      "D": "450",
+      "E": "19.6"
+    },
+    "answer": "A",
+    "why": "Systemic flow equals the arterial-to-venous pressure difference divided by resistance. Here SVR is (98 − 8)/5 = 18 mm Hg·min/L.",
+    "zh": "体循环阻力等于动静脉压差除以心排量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "bp-18",
+    "type": "c",
+    "context": "A 77-year-old has repeated clinic and home pressures near 168/66 mm Hg. Pulse pressure is wide and pulse-wave velocity is increased. The same pattern is reproduced at home on several days. There is a brisk carotid upstroke, no diastolic murmur, and no clinical evidence of a high-output state. The resident asks why systolic pressure may rise substantially with age while diastolic pressure is relatively preserved or even falls.",
+    "prompt": "Which vascular change explains the dominant systolic rise?",
+    "options": {
+      "A": "Reduced compliance of large elastic arteries",
+      "B": "Increased compliance of large elastic arteries",
+      "C": "Reduced left ventricular ejection velocity from severe aortic stenosis",
+      "D": "Reduced plasma volume with unchanged arterial stiffness",
+      "E": "Reduced sympathetic α1 tone in resistance vessels"
+    },
+    "answer": "A",
+    "why": "Stiffer elastic arteries buffer ventricular ejection less effectively. The same stroke volume causes a greater systolic pressure rise, and earlier wave reflection can further augment systolic pressure.",
+    "zh": "大动脉顺应性下降，缓冲射血能力减弱，以收缩压增高和脉压增宽为特征。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "bp-19",
+    "type": "c",
+    "context": "Repeated clinic measurements in a patient are 152/92 mm Hg, while validated home readings and daytime ambulatory recordings are consistently in the normal range. The patient takes no antihypertensive medication and brings a validated cuff for comparison. The recording includes usual work and sleep periods and does not show persistent pressure elevation away from the clinic. The clinician explains how the relation between office and out-of-office readings determines which phenotype is present.",
+    "prompt": "Which blood pressure phenotype is present?",
+    "options": {
+      "A": "Masked hypertension",
+      "B": "Sustained hypertension",
+      "C": "White-coat hypertension",
+      "D": "Isolated diastolic hypertension",
+      "E": "Resistant hypertension"
+    },
+    "answer": "C",
+    "why": "White-coat hypertension describes elevated office values with normal out-of-office values in an untreated patient. Masked hypertension gives the inverse measurement pattern.",
+    "zh": "诊室高而诊室外正常为白大衣性高血压，需结合家庭或动态测量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "bp-20",
+    "type": "c",
+    "context": "An adult with episodic headache, sweating and severe hypertension is found to have a catecholamine-secreting adrenal tumor. A beta blocker is being considered for tachycardia after preparation for surgery begins. Episodes have also been accompanied by pallor and marked pressure variability. Baseline imaging and biochemical testing support the diagnosis, and surgery is being scheduled electively. The surgical team wants to reduce the heart rate without leaving the tumor's peripheral vascular effects unopposed during preparation for surgery.",
+    "prompt": "Which receptor blockade must already be established before beta blockade is added?",
+    "options": {
+      "A": "H1 blockade",
+      "B": "Mineralocorticoid receptor blockade",
+      "C": "V2 blockade",
+      "D": "β2-selective blockade",
+      "E": "α-adrenergic blockade"
+    },
+    "answer": "E",
+    "why": "α blockade controls catecholamine-driven vasoconstriction. Giving beta blockade first, especially nonselectively, can remove β2 vasodilation and leave marked α-mediated vasoconstriction.",
+    "zh": "嗜铬细胞瘤先建立 α 阻断，再按需加 β 阻断，避免无对抗的 α 血管收缩。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-21",
+    "type": "m",
+    "context": "",
+    "prompt": "Which molecular target explains how reserpine depletes monoamine stores in adrenergic nerve terminals?",
+    "options": {
+      "A": "Angiotensin-converting enzyme",
+      "B": "Vesicular monoamine transporter",
+      "C": "Monoamine oxidase A",
+      "D": "Norepinephrine transporter on the cell surface",
+      "E": "Aldosterone synthase"
+    },
+    "answer": "B",
+    "why": "Reserpine prevents vesicular monoamine storage, leading to transmitter depletion in peripheral and central neurons. Guanethidine instead enters adrenergic neurons through the norepinephrine transporter and inhibits transmitter release.",
+    "zh": "利血平抑制 VMAT，使囊泡单胺储备减少，可出现抑郁及体位性低血压。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-22-r2",
+    "type": "c",
+    "context": "A 52-year-old man with no prior diagnosis of hypertension is evaluated after several high readings at a workplace health fair. His blood pressure is 116/74 and 118/76 mm Hg at two office visits performed with an appropriately sized cuff. A 24-hour ambulatory study reports an awake mean of 147/91 mm Hg, and validated home readings average 145/90 mm Hg over a week. He takes no blood pressure medication.",
+    "prompt": "Which blood pressure phenotype best fits these findings?",
+    "options": {
+      "A": "White-coat hypertension",
+      "B": "Masked hypertension",
+      "C": "Sustained hypertension",
+      "D": "Isolated systolic hypertension",
+      "E": "Isolated nocturnal hypertension"
+    },
+    "answer": "B",
+    "why": "Masked hypertension combines normal office readings with consistently elevated out-of-office readings. The home and awake ambulatory results agree here. White-coat hypertension reverses that pattern, and sustained hypertension raises both office and out-of-office readings. The elevated awake diastolic pressure also argues against isolated systolic or isolated nocturnal hypertension.",
+    "zh": "诊室血压正常而家庭与清醒动态平均血压都升高，符合隐蔽性高血压。白大衣高血压的测量模式恰好相反。",
+    "ref": "blood-pressure",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "bp-x01",
+    "type": "x-bp",
+    "context": "A resident attributes the initial low potassium entirely to chlorthalidone. The clinician revisits the untreated disease mechanism using the confirmatory results.",
+    "prompt": "Which finding most strongly favors an autonomous adrenal process over a compensatory response to diuresis?",
+    "options": {
+      "A": "Improved blood pressure after a week of sodium restriction",
+      "B": "Suppressed renin with autonomous aldosterone production after standardized evaluation",
+      "C": "Low potassium in isolation while taking chlorthalidone",
+      "D": "Elevated aldosterone accompanied by markedly elevated renin during sodium depletion",
+      "E": "A widened pulse pressure in the clinic and at home"
+    },
+    "answer": "B",
+    "why": "Volume loss from a thiazide tends to stimulate renin. Persistent aldosterone production with suppressed renin after appropriate testing supports primary aldosteronism. Hypokalemia and alkalosis reflect distal sodium retention with potassium and hydrogen ion secretion, but those electrolyte effects can also occur with diuresis.",
+    "zh": "单凭噻嗪用药中的低钾不能定位病因。标准化检查后肾素受抑、醛固酮仍自主分泌，支持原发性醛固酮增多。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "bp-x02",
+    "type": "x-bp",
+    "context": "At a treatment visit potassium is 4.0 mEq/L and eGFR is 82 mL/min/1.73 m². The team selects medical treatment of the bilateral disease.",
+    "prompt": "Which addition most directly reduces the sodium retention driving her hypertension?",
+    "options": {
+      "A": "Spironolactone",
+      "B": "Aliskiren added to valsartan",
+      "C": "Clonidine",
+      "D": "Furosemide alone in place of all RAAS-directed therapy",
+      "E": "A second AT1 receptor blocker"
+    },
+    "answer": "A",
+    "why": "Spironolactone blocks the mineralocorticoid receptor downstream of aldosterone in the collecting duct and other tissues. Bilateral secretion favors receptor-directed medical therapy. Potassium and creatinine monitoring matter because the patient also takes an ARB.",
+    "zh": "双侧病变可用螺内酯阻断醛固酮对 MR 的作用。原方案有 ARB，联合后应跟踪血钾和肾功能。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "bp-x03",
+    "type": "x-bp",
+    "context": "Blood pressure improves after several weeks. A new clinician prescribes trimethoprim–sulfamethoxazole for an infection. Potassium rises to 6.1 mEq/L, with only a small change in creatinine.",
+    "prompt": "Which added tubular effect best explains the loss of potassium excretion despite the previous hypokalemia?",
+    "options": {
+      "A": "Inhibition of collecting-duct ENaC reduces the electrical gradient for potassium secretion",
+      "B": "Inhibition of thick ascending limb NKCC2 increases sodium delivery downstream",
+      "C": "Activation of the V2 receptor retains free water without altering distal sodium entry",
+      "D": "Inhibition of proximal bicarbonate reabsorption increases distal flow",
+      "E": "Inhibition of the thiazide-sensitive NCC increases distal sodium delivery"
+    },
+    "answer": "A",
+    "why": "Trimethoprim can act like amiloride at ENaC. Less lumen-negative potential reduces distal potassium secretion, compounding the ARB and mineralocorticoid blockade. The patient’s previous potassium wasting reflected a different transport state.",
+    "zh": "甲氧苄啶阻断 ENaC，管腔负电位减弱，叠加 ARB 和 MR 拮抗后排钾减少。既往低钾不代表此时仍可代偿。",
+    "subject": "pharmacology"
+  }
+]

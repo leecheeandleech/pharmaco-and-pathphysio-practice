@@ -1,0 +1,243 @@
+[
+  {
+    "id": "lcase-01",
+    "type": "portal",
+    "context": "",
+    "prompt": "What does the calculated serum–ascites albumin gradient support?",
+    "options": {
+      "A": "Low-gradient ascites, with a gradient of 0.9 g/dL",
+      "B": "Spontaneous bacterial peritonitis proven by a gradient of 1.7 g/dL",
+      "C": "Portal hypertensive ascites, with a gradient of 0.7 g/dL",
+      "D": "Portal hypertensive ascites, with a gradient of 1.7 g/dL",
+      "E": "A chylous effusion proven by a gradient of 3.5 g/dL"
+    },
+    "answer": "D",
+    "why": "SAAG equals serum albumin minus ascitic albumin, 2.6 − 0.9 = 1.7. A gradient of at least 1.1 supports portal hypertension. Ascitic neutrophil count and cultures assess infection separately.",
+    "zh": "SAAG 为 1.7 g/dL，支持门脉高压性腹水。腹水感染须另查中性粒细胞计数及培养。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-02",
+    "type": "portal",
+    "context": "",
+    "prompt": "Which drug can be started early with antibiotics and urgent endoscopic therapy to reduce splanchnic inflow during suspected variceal bleeding?",
+    "options": {
+      "A": "Sucralfate",
+      "B": "Tranexamic acid as sole therapy",
+      "C": "Omeprazole alone",
+      "D": "Amlodipine",
+      "E": "Octreotide"
+    },
+    "answer": "E",
+    "why": "Octreotide is a somatostatin analogue that reduces splanchnic inflow and is used with resuscitation, antibiotic prophylaxis, and endoscopic hemostasis for acute variceal hemorrhage.",
+    "zh": "奥曲肽减少内脏血流，可与复苏、抗菌预防及急诊内镜止血联合用于急性曲张静脉出血。",
+    "ref": "cirr",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lcase-03",
+    "type": "portal",
+    "context": "",
+    "prompt": "Which mechanism most directly links the bleeding to his change in mental state?",
+    "options": {
+      "A": "Blood in the intestine adds nitrogen for ammonia production while hepatic clearance is impaired",
+      "B": "Blood loss raises arterial oxygen content and causes hyperoxic brain injury",
+      "C": "Digested blood prevents bacterial nitrogen metabolism",
+      "D": "Portal hypertension increases hepatic urea production during the bleed",
+      "E": "The bleed reduces portosystemic shunting and raises cerebral ammonia removal"
+    },
+    "answer": "A",
+    "why": "Intestinal digestion of blood increases the nitrogen substrate available for ammonia production. Shunting diverts portal blood from the liver, and liver disease reduces detoxification capacity.",
+    "zh": "消化道出血增加肠道氮负荷，门体分流与肝清除障碍使氨升高并促发肝性脑病。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-04",
+    "type": "portal",
+    "context": "After recovery, the team discusses medical secondary prevention of variceal bleeding.",
+    "prompt": "Which drug profile helps lower portal inflow through both cardiac and splanchnic mechanisms?",
+    "options": {
+      "A": "Selective CysLT1 blockade with montelukast",
+      "B": "Selective β1 blockade with esmolol as long-term outpatient therapy",
+      "C": "Selective H2 blockade with famotidine",
+      "D": "Nonselective β blockade with propranolol",
+      "E": "Selective β2 agonism with formoterol"
+    },
+    "answer": "D",
+    "why": "β1 blockade reduces cardiac output and β2 blockade favors splanchnic vasoconstriction. Carvedilol additionally lowers intrahepatic resistance through α1 blockade. Secondary prevention often combines a suitable nonselective beta blocker with band ligation.",
+    "zh": "非选择性 β 阻断降低心排量并减少内脏血流，曲张再出血二级预防常与套扎联合。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lcase-05",
+    "type": "c",
+    "context": "A patient with ascites due to cirrhosis has abdominal discomfort and worsening renal function. Paracentesis shows 320 neutrophils/µL and cultures are pending. He is newly less alert, but has no clear localized intra-abdominal lesion on the initial evaluation. The team obtains bedside fluid studies promptly and avoids waiting for finalized cultures before interpreting the neutrophil count. They distinguish a cell-count criterion from the pressure-based measure used to classify ascites.",
+    "prompt": "Which diagnosis is supported by the cell count in the appropriate setting?",
+    "options": {
+      "A": "Spontaneous bacterial peritonitis",
+      "B": "Protein-losing enteropathy confirmed by the ascitic count",
+      "C": "Uncomplicated ascites without an inflammatory process",
+      "D": "Hepatopulmonary syndrome confirmed by the ascitic count",
+      "E": "Acute calculous cholecystitis established by the ascitic count"
+    },
+    "answer": "A",
+    "why": "An ascitic polymorphonuclear count of at least 250/µL supports SBP. Prompt empiric antibiotic therapy and assessment for indications for IV albumin address infection and renal risk.",
+    "zh": "肝硬化腹水 PMN ≥250/µL 支持自发性细菌性腹膜炎，不能为等培养而延迟适当治疗。",
+    "ref": "cirr",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-06-r2",
+    "type": "c",
+    "context": "A 62-year-old man develops progressive abdominal distension and bilateral leg edema. He has elevated jugular venous pressure and a pulsatile liver. Echocardiography shows severe tricuspid regurgitation and right ventricular dysfunction. Same-day serum albumin is 3.5 g/dL, ascitic albumin is 1.9 g/dL, ascitic total protein is 3.3 g/dL, and the ascitic neutrophil count is 78/µL. He has no fever or abdominal tenderness.",
+    "prompt": "Which mechanism best explains this ascitic fluid pattern?",
+    "options": {
+      "A": "Peritoneal tumor deposits that increase local vascular permeability",
+      "B": "Hepatic venous congestion that raises sinusoidal pressure and produces protein-rich fluid",
+      "C": "Low plasma oncotic pressure from heavy urinary protein loss",
+      "D": "Primary peritoneal inflammation from spontaneous bacterial peritonitis",
+      "E": "Impaired hepatic albumin synthesis with advanced sinusoidal capillarization as the primary cause"
+    },
+    "answer": "B",
+    "why": "The serum–ascites albumin gradient is 1.6 g/dL, supporting a portal hypertension mechanism. Ascitic total protein above 2.5 g/dL plus the right-sided findings favors cardiac ascites. Venous congestion raises sinusoidal pressure while relatively permeable sinusoids produce protein-rich lymph. Cirrhotic ascites more commonly has a high gradient with lower protein.",
+    "zh": "SAAG 为 1.6 g/dL，支持门脉高压机制。腹水蛋白较高，结合颈静脉怒张、搏动性肝及右心异常，指向肝静脉淤血所致心源性腹水。",
+    "ref": "cirr",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-07",
+    "type": "c",
+    "context": "Jaundice develops after a new drug. ALT is 960 U/L (ULN 40) and ALP is 180 U/L (ULN 120). The values are compared using their reference upper limits rather than their raw magnitudes. Ultrasonography shows no dilated extrahepatic duct. The team first classifies the biochemical injury pattern before deciding how strongly the medication exposure explains the episode and looking for other possible causes.",
+    "prompt": "What does the R ratio indicate?",
+    "options": {
+      "A": "Mixed injury, with an R ratio of 2.5",
+      "B": "Mixed injury, with an R ratio of 4",
+      "C": "Cholestatic injury, with an R ratio of 0.06",
+      "D": "Hepatocellular injury, with an R ratio of 16",
+      "E": "Cholestatic injury, with an R ratio of 1.5"
+    },
+    "answer": "D",
+    "why": "R = (ALT/ULN)/(ALP/ULN) = 24/1.5 = 16. R at least 5 favors a hepatocellular pattern. The ratio classifies the pattern, and time course and other causes inform attribution.",
+    "zh": "R 值为 ALT 与 ALP 各自正常上限倍数的比值，本例 16，提示肝细胞型损伤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-08",
+    "type": "c",
+    "context": "A patient develops diarrhea and profound hypoalbuminemia with low immunoglobulins, normal bilirubin and INR, and minimal urinary protein. Fecal α1-antitrypsin clearance is high. His edema has worsened with weeks of intestinal symptoms. Creatinine and urinalysis remain near baseline and there is little evidence of a portal pressure syndrome. The low serum immunoglobulins and the stool study help identify a site of protein loss that can account for the low albumin.",
+    "prompt": "Which process best accounts for the low albumin?",
+    "options": {
+      "A": "Nephrotic urinary protein loss",
+      "B": "Isolated impaired bilirubin conjugation",
+      "C": "Uncomplicated intravascular hemolysis",
+      "D": "Protein-losing enteropathy",
+      "E": "Acute diffuse hepatocyte necrosis causing isolated albumin loss"
+    },
+    "answer": "D",
+    "why": "The increased stool protein marker localizes loss to the intestine. Microscopic urinary protein and preserved clotting synthesis make competing explanations less likely in this case.",
+    "zh": "粪 α1 抗胰蛋白酶清除增加，合并低球蛋白和少尿蛋白，支持肠道蛋白丢失。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-09",
+    "type": "c",
+    "context": "After a transjugular intrahepatic portosystemic shunt for recurrent variceal bleeding, a patient develops new episodic confusion and asterixis. Earlier treatment had focused on lowering portal pressure after recurrent bleeding. The procedure was technically successful and the bleeding has resolved. The patient is now afebrile and the clinician reviews changes in portal blood routing while checking for common triggers and alternative explanations for the episodic mental changes.",
+    "prompt": "Which consequence of the procedure explains this risk?",
+    "options": {
+      "A": "More portal venous blood bypasses hepatic nitrogen clearance",
+      "B": "A higher portal pressure increases new variceal formation within hours",
+      "C": "Greater portal flow through functioning hepatocytes overwhelms renal sodium excretion",
+      "D": "Lower total intestinal nitrogen absorption causes acute neuroglycopenia",
+      "E": "Less systemic delivery of intestinal ammonia improves astrocyte function"
+    },
+    "answer": "A",
+    "why": "TIPS decompresses the portal system by providing a lower-resistance path to systemic veins. More gut-derived nitrogen can bypass hepatocyte detoxification and precipitate encephalopathy.",
+    "zh": "TIPS 降低门脉压力，但增加门体分流，使肠源性氨更易绕过肝清除。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-10",
+    "type": "c",
+    "context": "A patient with chronic cirrhosis has markedly elevated ammonia at a follow-up visit, is alert and oriented, and has neither asterixis nor a change from baseline cognition. His family confirms that usual daytime activities and responses are unchanged. The clinician reviews how ammonia sampling and clearance relate to risk, then uses the history and examination to determine whether a new overt syndrome has actually developed. Other causes would still need evaluation if cognition changed.",
+    "prompt": "Which finding would most directly establish new overt hepatic encephalopathy?",
+    "options": {
+      "A": "An ammonia value above the cutoff by itself",
+      "B": "A rise in SAAG independent of mental status",
+      "C": "An increase in albumin concentration",
+      "D": "A normal ALT measurement",
+      "E": "New compatible cognitive or motor signs with assessment for other causes"
+    },
+    "answer": "E",
+    "why": "Ammonia contributes to pathogenesis, but blood level alone does not diagnose overt encephalopathy or establish severity. Clinical state and potential precipitating or competing causes are central.",
+    "zh": "血氨升高是风险线索，显性肝性脑病仍需依据临床神经精神改变并鉴别其他原因。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-11",
+    "type": "m",
+    "context": "",
+    "prompt": "Which set of variables is used for the Child–Pugh score?",
+    "options": {
+      "A": "Portal vein diameter, platelet count, spleen size, ALT and body mass",
+      "B": "Ammonia, lactate, platelet count, PaCO₂ and eGFR",
+      "C": "ALT, AST, ALP, GGT and bilirubin",
+      "D": "Creatinine, sodium, hemoglobin, pulse and mean arterial pressure",
+      "E": "Bilirubin, albumin, INR or PT, ascites and encephalopathy"
+    },
+    "answer": "E",
+    "why": "Child–Pugh combines bilirubin and synthetic measures with ascites and encephalopathy. Varices and splenomegaly support portal hypertension, while ALT and AST indicate injury rather than reserve.",
+    "zh": "Child–Pugh 包括胆红素、白蛋白、PT 或 INR、腹水及脑病五项。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-x01",
+    "type": "x-lcase",
+    "context": "The clinical team calculates a day 1 R ratio using the stated upper limits of normal before intervention.",
+    "prompt": "What is the initial biochemical pattern?",
+    "options": {
+      "A": "Unclassifiable because a direct bilirubin fraction is available",
+      "B": "Hepatocellular with R about 4.5",
+      "C": "Cholestatic with R about 0.67",
+      "D": "Hepatocellular with R about 6.4",
+      "E": "Mixed with R about 1.5"
+    },
+    "answer": "C",
+    "why": "R is (126/42) divided by (540/120), which is 3/4.5 or 0.67. Relative ALP elevation, predominantly direct bilirubin and imaging all support impaired bile flow. The ratio describes the injury pattern, and imaging identifies the stone.",
+    "zh": "R＝(126/42)/(540/120)≈0.67，为胆汁淤积型；结合直接胆红素及影像定位胆管梗阻。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-x02",
+    "type": "x-lcase",
+    "context": "Additional results on day 4 include reticulocytosis, low haptoglobin, and increased LDH. No change in measurement units or timing explains the laboratory shifts.",
+    "prompt": "Which inference best fits the bilirubin trajectory and new evidence?",
+    "options": {
+      "A": "A fall in hemoglobin proves a new acute deficiency of hepatic bilirubin conjugation",
+      "B": "Hemolysis explains the entire initial predominantly direct component and makes the documented stone incidental",
+      "C": "Worsening isolated biliary obstruction explains the lower direct fraction and all changes in the blood count",
+      "D": "Normal early INR excludes both ongoing cholestasis and a new hemolytic process",
+      "E": "Hemolysis adds an unconjugated bilirubin load while a residual direct component improves after relief of obstruction"
+    },
+    "answer": "E",
+    "why": "Indirect bilirubin rises from 1.3 to 3.1 mg/dL while the direct component declines. Reticulocytosis, low haptoglobin and LDH support superimposed hemolysis. Persistent direct elevation still deserves follow-up as the obstruction resolves.",
+    "zh": "间接胆红素从 1.3 升至 3.1，直接分量反下降，合并溶血证据提示有新发溶血叠加于缓解中的胆汁淤积。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lcase-x03",
+    "type": "x-lcase",
+    "context": "A trainee suggests using the day 1 ALT and day 4 hemoglobin to decide whether acute liver synthetic failure has developed. The team orders repeated synthetic measurements.",
+    "prompt": "Which paired interpretation is most defensible?",
+    "options": {
+      "A": "A normal albumin level excludes new acute synthetic deterioration over the next day",
+      "B": "The bilirubin fraction alone establishes reserve independently of clotting and albumin",
+      "C": "An isolated fall in hemoglobin measures acute failure to synthesize albumin",
+      "D": "ALT tracks hepatocyte injury, while serial INR can detect acute synthetic deterioration faster than albumin",
+      "E": "ALT directly measures new clotting factor synthesis, so INR adds no independent information"
+    },
+    "answer": "D",
+    "why": "ALT is released with hepatocyte injury and cannot quantify synthesis. Short-lived coagulation factors make INR responsive to acute synthesis changes, although anticoagulants and vitamin K status can confound it. Albumin shifts more slowly and has additional determinants.",
+    "zh": "ALT 主要提示肝细胞损伤，凝血因子周转快使 INR 更适于追踪快速合成变化，还需考虑维生素 K 和抗凝影响。",
+    "subject": "pathophysiology"
+  }
+]

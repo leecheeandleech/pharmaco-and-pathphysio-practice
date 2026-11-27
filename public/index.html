@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Pharmacology and Pathophysiology Practice</title>
+  <link rel="stylesheet" href="./styles.css">
+  
+</head>
+<body>
+  <a class="skip" href="#study">Skip to questions</a>
+  <noscript><p class="noscript">Enable JavaScript in your browser to take the quiz.</p></noscript>
+  <div class="layout">
+    <main class="content">
+      <header class="site-header">
+        <div>
+          <h1 style="font-style: italic; margin-bottom: 10px;">Pharmacology &amp; Pathophysiology</h1>
+          <h1>Practice questions</h1>
+          <p>Choose one answer and submit to see the reasoning.</p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="button mobile-topics" id="toggle-topics" aria-expanded="false" aria-controls="sidebar">Topics</button>
+          <label class="select-wrap theme-select">Theme
+            <select id="theme">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
+          <button type="button" class="button" id="show-question-editor" disabled>Question bank</button>
+          <button type="button" class="button" id="show-sources" disabled>Sources</button>
+        </div>
+      </header>
+
+      <div id="mobile-sidebar"></div>
+
+      <div class="workspace" id="workspace">
+        <section class="study" id="study" aria-labelledby="topic-title" tabindex="-1">
+          <p id="load-status" class="card load-status" role="status">Loading the question bank…</p>
+          <div class="toolbar">
+            <div>
+              <h2 id="topic-title">All questions</h2>
+              <p class="topic-count" id="topic-count"></p>
+            </div>
+            <div class="toolbar-controls">
+              <label class="select-wrap">Questions
+                <select id="mode">
+                  <option value="all">All questions</option>
+                  <option value="open">Unanswered</option>
+                  <option value="missed">Missed</option>
+                  <option value="flagged">Flagged</option>
+                </select>
+              </label>
+              <label class="select-wrap" id="format-control">Format
+                <select id="format">
+                  <option value="all">All formats</option>
+                  <option value="extended">Extended cases</option>
+                </select>
+              </label>
+              <label class="select-wrap" id="order-control">Order
+                <select id="order">
+                  <option value="chapter">Chapter order</option>
+                  <option value="mixed">Mixed order</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <article class="card question" id="question" hidden>
+            <div class="question-body">
+              <div class="question-top">
+                <div class="question-meta">
+                  <p class="question-number" id="question-number"></p>
+                  <p class="question-type" id="question-type"></p>
+                </div>
+                <div class="question-actions">
+                  <button type="button" class="button" id="edit-question">Edit question</button>
+                  <button type="button" class="button flag-button" id="flag" aria-pressed="false">
+                    <span class="flag-symbol" aria-hidden="true">⚑</span><span id="flag-label">Flag</span>
+                  </button>
+                </div>
+              </div>
+              <div class="case" id="case" hidden>
+                <p class="case-title" id="case-title"></p>
+                <p id="case-text"></p>
+              </div>
+              <p class="context" id="context" hidden></p>
+              <h2 class="prompt" id="prompt" tabindex="-1"></h2>
+              <form id="answer-form" class="answer-form">
+                <fieldset id="options" aria-describedby="prompt">
+                  <legend class="sr-only">Choose one answer</legend>
+                  <div class="choice-list" id="choices"></div>
+                </fieldset>
+                <section class="feedback" id="feedback" aria-labelledby="feedback-answer" tabindex="-1" hidden>
+                  <p class="feedback-result" id="feedback-result"></p>
+                  <h3 id="feedback-answer"></h3>
+                  <p class="question-type" id="feedback-topic" hidden></p>
+                  <p class="why" id="feedback-why"></p>
+                  <p class="takeaway" lang="zh-Hans" id="feedback-zh"></p>
+                  <div class="item-sources" id="feedback-sources"></div>
+                </section>
+                <div class="question-footer">
+                  <button type="submit" class="button primary" id="submit" disabled>Submit answer</button>
+                  <button type="button" class="button" id="retry" hidden>Try again</button>
+                  <div class="step-buttons">
+                    <button type="button" class="button" id="previous"><span aria-hidden="true">←</span> Previous</button>
+                    <button type="button" class="button" id="next">Next <span aria-hidden="true">→</span></button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </article>
+
+          <div id="empty" class="card empty" hidden>
+            <h3 id="empty-title"></h3>
+            <p id="empty-copy"></p>
+            <button type="button" class="button show-all" id="clear-filter">Show all questions in this topic</button>
+            <button type="button" class="button primary" id="empty-add-question" hidden>Add a question</button>
+          </div>
+          <p id="notice" class="sr-only" role="status"></p>
+        </section>
+
+        <aside class="rail" aria-label="Study progress and question navigation">
+          <section class="panel card" aria-labelledby="progress-title">
+            <h2 id="progress-title">Bank progress</h2>
+            <p class="progress-amount"><span id="answered"></span> <small id="answered-total"></small></p>
+            <progress id="progress" aria-label="Questions answered"></progress>
+            <dl class="stats">
+              <div><dt>Accuracy</dt><dd id="accuracy"></dd></div>
+              <div><dt>Flagged</dt><dd id="flagged-count"></dd></div>
+            </dl>
+            <p class="storage-status" id="storage-status"></p>
+          </section>
+
+          <section class="panel card" id="navigation" aria-labelledby="jump-title">
+            <h2 id="jump-title">Jump to question</h2>
+            <form id="jump-form" class="jump">
+              <label class="sr-only" for="jump-number">Question number in this view</label>
+              <input type="number" id="jump-number" min="1" step="1" required inputmode="numeric" aria-describedby="jump-error">
+              <button class="button" type="submit">Go</button>
+            </form>
+            <p class="jump-error" id="jump-error" role="status"></p>
+            <div class="navigator" id="navigator" aria-label="Nearby question numbers"></div>
+            <p class="legend">
+              <span><i aria-hidden="true"></i>Correct</span>
+              <span><i class="missed" aria-hidden="true"></i>Missed</span>
+              <span><i class="flagged" aria-hidden="true"></i>Flagged</span>
+            </p>
+          </section>
+          <div class="rail-actions">
+            <button type="button" class="reset" id="show-progress">Progress file</button>
+            <button type="button" class="reset" id="show-reset">Reset practice progress</button>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <aside class="sidebar" id="sidebar" aria-labelledby="sidebar-title">
+      <div class="sidebar-tools">
+        <h2 class="sidebar-heading" id="sidebar-title"><span class="brand-mark" aria-hidden="true"></span>Topics</h2>
+        <button type="button" class="button chapter-organizer-button" id="show-chapter-organizer" disabled>Organize chapters</button>
+      </div>
+      <nav class="topics" id="topics" aria-label="Question topics"></nav>
+    </aside>
+  </div>
+
+  <dialog id="source-dialog" aria-labelledby="sources-title">
+    <div class="dialog-heading">
+      <h2 id="sources-title">Sources</h2>
+      <form method="dialog"><button class="button" type="submit">Close</button></form>
+    </div>
+    <p>Each explanation links to its chapter in the course review. Selected clinical decisions also link to a guideline, drug label, or trial.</p>
+    <h3>Course material</h3>
+    <ul id="course-links"></ul>
+    <h3>Clinical and question-writing references</h3>
+    <ul id="external-links"></ul>
+  </dialog>
+  <dialog id="progress-dialog" aria-labelledby="progress-dialog-title">
+    <div class="dialog-heading">
+      <h2 id="progress-dialog-title">Progress file</h2>
+      <form method="dialog"><button class="button" type="submit">Close</button></form>
+    </div>
+    <p>Import an export from this app or the standalone quiz. Imported answers fill unanswered items and flags are combined.</p>
+    <label for="import-progress">Choose a progress file</label>
+    <input class="file-input" type="file" id="import-progress" accept=".json,application/json">
+    <p id="progress-file-status" role="status"></p>
+    <button type="button" class="button" id="export-progress">Download progress</button>
+  </dialog>
+  <dialog id="question-editor" class="editor-dialog" aria-labelledby="question-editor-title">
+    <div class="dialog-heading">
+      <h2 id="question-editor-title">Question bank</h2>
+      <form method="dialog"><button class="button" id="editor-close" type="submit">Close</button></form>
+    </div>
+    <div class="editor-tabs" id="editor-tabs" role="group" aria-label="Question bank action">
+      <button type="button" class="button" data-editor-mode="add" aria-pressed="true">Add question</button>
+      <button type="button" class="button" data-editor-mode="import" aria-pressed="false">Import JSON</button>
+    </div>
+    <form class="editor-form" id="editor-form">
+      <p class="editor-id" id="editor-id" hidden></p>
+      <div class="editor-columns">
+        <label>Chapter
+          <select id="editor-topic" required></select>
+        </label>
+        <label>Subject
+          <select id="editor-subject">
+            <option value="">Unspecified</option>
+            <option value="pharmacology">Pharmacology</option>
+            <option value="pathophysiology">Pathophysiology</option>
+          </select>
+        </label>
+      </div>
+      <details class="editor-details" id="editor-shared" hidden>
+        <summary id="editor-shared-title">Shared case</summary>
+        <label>Shared case context
+          <span class="editor-hint" id="editor-shared-hint"></span>
+          <textarea id="editor-shared-context" rows="5" maxlength="24000"></textarea>
+        </label>
+      </details>
+      <label>
+        <span><span id="editor-context-label">Clinical context</span> <small>optional</small></span>
+        <textarea id="editor-context" rows="3" maxlength="18000"></textarea>
+      </label>
+      <label>Question prompt
+        <textarea id="editor-prompt" rows="2" maxlength="6000" required></textarea>
+      </label>
+      <fieldset class="editor-choices">
+        <legend>Answer choices</legend>
+        <label><span>A</span><input id="editor-choice-a" type="text" maxlength="3000" required></label>
+        <label><span>B</span><input id="editor-choice-b" type="text" maxlength="3000" required></label>
+        <label><span>C</span><input id="editor-choice-c" type="text" maxlength="3000" required></label>
+        <label><span>D</span><input id="editor-choice-d" type="text" maxlength="3000" required></label>
+        <label><span>E</span><input id="editor-choice-e" type="text" maxlength="3000" required></label>
+      </fieldset>
+      <label class="editor-key">Correct answer
+        <select id="editor-answer" required>
+          <option value="">Select A–E</option>
+          <option>A</option><option>B</option><option>C</option><option>D</option><option>E</option>
+        </select>
+      </label>
+      <label>Explanation
+        <textarea id="editor-why" rows="3" maxlength="12000" required></textarea>
+      </label>
+      <details class="editor-details" id="editor-optional">
+        <summary>Chinese takeaway and reference</summary>
+        <label><span>Chinese takeaway <small>optional</small></span>
+          <textarea id="editor-zh" rows="2" maxlength="12000"></textarea>
+        </label>
+        <label><span>Reference <small>optional</small></span>
+          <select id="editor-ref"><option value="">Course guide only</option></select>
+        </label>
+      </details>
+      <div class="editor-submit">
+        <button type="submit" id="editor-save" class="button primary">Save question</button>
+      </div>
+    </form>
+    <form class="editor-form" id="question-import-form" hidden>
+      <p>Upload a JSON object or an array. Each question needs a chapter code, prompt, five choices, the correct letter, and an explanation.</p>
+      <label>Question JSON file
+        <input class="file-input editor-file" type="file" id="question-import-file" accept=".json,application/json" required>
+      </label>
+      <details class="editor-details">
+        <summary>Available chapter codes</summary>
+        <dl class="editor-codes" id="editor-codes"></dl>
+      </details>
+      <div class="editor-submit">
+        <button class="button primary" type="submit" id="question-import-submit">Import questions</button>
+        <button class="button" type="button" id="editor-download-template">Download JSON template</button>
+      </div>
+    </form>
+    <p class="editor-status" id="editor-status" role="status" hidden></p>
+    <button type="button" class="button" id="editor-practice-saved" hidden>Practice question</button>
+  </dialog>
+  <dialog id="chapter-organizer" class="editor-dialog chapter-dialog" aria-labelledby="chapter-dialog-title">
+    <div class="dialog-heading">
+      <h2 id="chapter-dialog-title">Organize chapters</h2>
+      <form method="dialog"><button class="button" id="close-chapters" type="submit">Close</button></form>
+    </div>
+    <div class="chapter-organizer-grid">
+      <div class="chapter-outline">
+        <div class="chapter-outline-heading">
+          <h3 id="chapter-order-title">Chapter order</h3>
+          <button type="button" class="button" id="add-chapter">Add chapter</button>
+        </div>
+        <div class="chapter-order" id="chapter-order" role="region" aria-labelledby="chapter-order-title"></div>
+      </div>
+      <form class="editor-form chapter-fields" id="chapter-fields" aria-labelledby="chapter-fields-title">
+        <h3 id="chapter-fields-title">Chapter details</h3>
+        <label>Chapter name
+          <input type="text" id="chapter-name" maxlength="110" required>
+        </label>
+        <label>Topic group
+          <input type="text" id="chapter-group" list="chapter-group-names" maxlength="110" required>
+          <datalist id="chapter-group-names"></datalist>
+        </label>
+        <label>Chapter code
+          <input type="text" id="chapter-code" maxlength="64" required aria-describedby="chapter-code-hint">
+          <small id="chapter-code-hint">Use this code as the topic in question imports.</small>
+        </label>
+        <button type="button" class="button chapter-draft-action" id="discard-chapter-draft" hidden>Discard new chapter</button>
+      </form>
+    </div>
+    <div class="chapter-dialog-footer">
+      <p id="chapter-status" role="status" hidden></p>
+      <button type="button" class="button primary" id="save-chapters" disabled>Save changes</button>
+    </div>
+  </dialog>
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <form method="dialog">
+      <h2 id="reset-title">Reset practice progress?</h2>
+      <p>Clear your submitted answers and flags in this browser.</p>
+      <div class="dialog-actions">
+        <button type="submit" class="button" value="cancel" autofocus>Cancel</button>
+        <button type="submit" class="button primary" value="reset">Reset progress</button>
+      </div>
+    </form>
+  </dialog>
+
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

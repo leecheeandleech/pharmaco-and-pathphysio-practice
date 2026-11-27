@@ -1,0 +1,343 @@
+[
+  {
+    "id": "gi-01",
+    "type": "c",
+    "context": "A patient with longstanding diabetes has early satiety, postprandial vomiting, and retained gastric contents with no mechanical outlet obstruction. A drug is chosen for both prokinetic and antiemetic effects. Delayed emptying was confirmed and recent imaging found no acute obstruction. Nausea persists between meals and has begun to affect nutritional intake. The treatment goal includes increasing gastric propulsion, so the prescriber reviews how the options differ from therapies that act only on emetic signaling.",
+    "prompt": "Which agent is appropriate among the options?",
+    "options": {
+      "A": "Ondansetron",
+      "B": "Sucralfate",
+      "C": "Metoclopramide",
+      "D": "Scopolamine",
+      "E": "Loperamide"
+    },
+    "answer": "C",
+    "why": "Metoclopramide blocks D2 receptors and enhances enteric cholinergic activity partly through 5-HT4 signaling. It helps gastric emptying and acts at central emetic pathways. Movement disorders limit exposure.",
+    "zh": "甲氧氯普胺兼促胃排空与止吐，D₂ 阻断及 5-HT₄ 相关促胆碱作用参与疗效。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-02",
+    "type": "c",
+    "context": "A young adult develops severe neck spasm and upward eye deviation after a new drug for nausea and gastroparesis. The symptoms began on the evening of the first dose. She remains alert during sustained deviation of the eyes, and there is no clonus or fever. The clinician reviews why a drug that improves gastric propulsion can also affect motor pathways if it enters the central nervous system.",
+    "prompt": "Which drug action causes this adverse effect?",
+    "options": {
+      "A": "GC-C activation in the intestinal epithelium",
+      "B": "Central D2 receptor blockade affecting nigrostriatal signaling",
+      "C": "M1 blockade of vestibular signaling",
+      "D": "NK1 blockade in the brainstem",
+      "E": "5-HT3 blockade of vagal afferents"
+    },
+    "answer": "B",
+    "why": "Metoclopramide crosses the blood–brain barrier and can cause acute dystonia, parkinsonism and tardive dyskinesia. D2 blockade can also increase prolactin.",
+    "zh": "甲氧氯普胺阻断黑质纹状体 D₂ 可致急性肌张力障碍，另可使催乳素升高。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-03",
+    "type": "c",
+    "context": "A patient develops extrapyramidal symptoms during metoclopramide therapy and discusses a predominantly peripheral D2 antagonist where available. The clinician orders an ECG and reviews QT interactions. He wants to address ongoing delayed gastric emptying without repeating the prior movement symptoms. The team explains that lower penetration into the central nervous system changes one adverse-effect profile, while cardiac repolarization and interactions remain relevant to the specific substitute being considered.",
+    "prompt": "Which drug is being considered?",
+    "options": {
+      "A": "Bethanechol",
+      "B": "Domperidone",
+      "C": "Ondansetron",
+      "D": "Aprepitant",
+      "E": "Prucalopride"
+    },
+    "answer": "B",
+    "why": "Domperidone has limited CNS penetration and causes fewer extrapyramidal effects, while still posing QT-related arrhythmia and prolactin risks. Availability and indications vary by country.",
+    "zh": "多潘立酮入脑较少，锥体外系反应较少，但仍须注意 QT、心律失常与催乳素。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-04",
+    "type": "c",
+    "context": "A hospitalized adult has acute colonic pseudo-obstruction that persists despite initial conservative measures. Mechanical obstruction is excluded. A drug is given under cardiac monitoring with atropine available. Serial abdominal films show worsening colonic dilation without a mechanical transition point. He is uncomfortable but there is no evidence of perforation. After reviewing contraindications, the team prepares to increase cholinergic propulsion while following his pulse because the same mechanism can cause bradycardia.",
+    "prompt": "Which drug acts by inhibiting acetylcholinesterase?",
+    "options": {
+      "A": "Linaclotide",
+      "B": "Cisapride",
+      "C": "Neostigmine",
+      "D": "Metoclopramide",
+      "E": "Bethanechol"
+    },
+    "answer": "C",
+    "why": "Neostigmine inhibits acetylcholinesterase and augments cholinergic colonic motility. Bradycardia and cramping can occur. Bethanechol instead directly stimulates muscarinic receptors.",
+    "zh": "新斯的明抑制乙酰胆碱酯酶促进结肠推进，用药需监测心动过缓。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-05",
+    "type": "c",
+    "context": "A patient with persistent chronic idiopathic constipation despite standard laxatives starts a selective 5-HT4 agonist to increase colonic propulsive contractions. He has tried fiber and an osmotic laxative with inadequate improvement. No secondary obstruction is found, and the main treatment goal is to increase propulsive movements rather than simply to inhibit nausea or change chloride secretion. The selected agent enhances enteric cholinergic signaling through its receptor.",
+    "prompt": "Which drug best fits?",
+    "options": {
+      "A": "Linaclotide",
+      "B": "Ondansetron",
+      "C": "Aprepitant",
+      "D": "Prucalopride",
+      "E": "Lubiprostone"
+    },
+    "answer": "D",
+    "why": "Prucalopride stimulates 5-HT4-mediated enteric signaling and motility. Cisapride had clinically important QT liability through cardiac channel effects, illustrating that individual drugs differ within the prokinetic class.",
+    "zh": "普卡必利激动 5-HT₄ 促进结肠推进。西沙必利有较突出的 QT 风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-06",
+    "type": "c",
+    "context": "A traveler has reproducible nausea on boats and wants prophylaxis for a prolonged trip. The drug selected targets vestibular cholinergic signaling. Her symptoms begin with motion on the water and resolve when she returns to land. There is no evidence of delayed gastric emptying or chemotherapy exposure. The traveler asks for a sustained prophylactic route, and the prescriber reviews anticholinergic effects on vision, the mouth and bladder.",
+    "prompt": "Which agent is most appropriate among the options?",
+    "options": {
+      "A": "Metoclopramide",
+      "B": "Ondansetron",
+      "C": "Aprepitant",
+      "D": "Transdermal scopolamine",
+      "E": "Lubiprostone"
+    },
+    "answer": "D",
+    "why": "Scopolamine blocks muscarinic signaling in vestibular pathways and can cause blurred vision, dry mouth and urinary retention. H1 antagonists such as dimenhydrinate also target motion sickness and can sedate.",
+    "zh": "东莨菪碱阻断前庭胆碱能通路防晕动病，注意口干、视物模糊和尿潴留。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-07",
+    "type": "c",
+    "context": "A patient receives a highly emetogenic platinum infusion. The team includes a drug that blocks serotonin signaling on abdominal vagal afferents and in the brainstem during the acute phase. She had prominent vomiting in the first hours of her previous infusion. The team includes an agent that limits the early vagal signal from serotonin release. Electrolytes and other QT-prolonging medications are reviewed separately before choosing the regimen.",
+    "prompt": "Which agent has the described action?",
+    "options": {
+      "A": "Dronabinol",
+      "B": "Domperidone",
+      "C": "Aprepitant",
+      "D": "Ondansetron",
+      "E": "Scopolamine"
+    },
+    "answer": "D",
+    "why": "Ondansetron blocks 5-HT3 receptors activated in cisplatin-associated emesis. Constipation and QT prolongation matter, especially with electrolyte depletion or interacting drugs.",
+    "zh": "昂丹司琼阻断 5-HT₃ 介导的化疗早期呕吐，注意便秘与 QT 延长。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-08",
+    "type": "c",
+    "context": "A patient receiving highly emetogenic chemotherapy needs a regimen covering delayed nausea and vomiting. The team adds a substance P pathway blocker and checks CYP3A4 interactions. Early treatment helped immediately after the last infusion, but significant nausea returned on days two and three. The additional drug is used in combination prophylaxis. The oncology pharmacist reviews whether the new agent can affect exposure to other drugs in the regimen through hepatic metabolism.",
+    "prompt": "Which drug was added?",
+    "options": {
+      "A": "Scopolamine",
+      "B": "Metoclopramide",
+      "C": "Ondansetron",
+      "D": "Promethazine",
+      "E": "Aprepitant"
+    },
+    "answer": "E",
+    "why": "Aprepitant blocks the NK1 receptor, which is important for substance P–mediated delayed emesis. It is used as part of combination prophylaxis, and CYP3A4-related interactions may affect dosing of partner drugs.",
+    "zh": "阿瑞匹坦阻断 P 物质的 NK₁ 受体，覆盖延迟性呕吐并需复核 CYP3A4 相互作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-09",
+    "type": "c",
+    "context": "A patient with watery secretory diarrhea is mildly dehydrated and can drink. A solution containing glucose and sodium is given. He remains alert and produces urine although he is thirsty and mildly orthostatic. The team uses a formulated solution rather than plain water or a concentrated sweet drink. They explain why this method can replace water and electrolytes even though the stool losses have not immediately stopped.",
+    "prompt": "Which intestinal process makes oral rehydration work even when chloride secretion is increased?",
+    "options": {
+      "A": "SGLT1-mediated cotransport of sodium and glucose with water absorption",
+      "B": "ENaC blockade that drives net sodium loss",
+      "C": "Suppression of sodium-potassium ATPase on the basolateral membrane",
+      "D": "Inhibition of glucose uptake through GLUT2",
+      "E": "CFTR-mediated secretion of chloride into the lumen"
+    },
+    "answer": "A",
+    "why": "SGLT1 often remains functional in secretory diarrhea. Reabsorbed sodium and glucose create an osmotic force for water uptake, replacing ongoing losses.",
+    "zh": "分泌性腹泻时 SGLT1 仍可吸收钠与葡萄糖，水随之回收，是口服补液基础。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "gi-10",
+    "type": "c",
+    "context": "A patient with high fever, abdominal pain, and bloody diarrhea asks for a drug that slows intestinal motility. Invasive infection is suspected. The diarrhea began after an exposure shared with several other diners. The patient wants fewer stools during travel and can drink fluids. The clinician prioritizes assessment and rehydration because the combination of systemic symptoms and blood indicates a physiology in which slowing transit may be harmful.",
+    "prompt": "Which drug is particularly inappropriate before that concern is evaluated?",
+    "options": {
+      "A": "Appropriate electrolyte replacement",
+      "B": "An indicated targeted antimicrobial after assessment",
+      "C": "IV isotonic crystalloid if needed",
+      "D": "Loperamide",
+      "E": "Oral rehydration solution"
+    },
+    "answer": "D",
+    "why": "Loperamide is a peripheral μ-opioid agonist that slows transit. In suspected inflammatory or invasive diarrhea, retaining inflammatory contents and impairing clearance can be harmful. High-dose misuse also carries cardiac toxicity.",
+    "zh": "洛哌丁胺外周 μ 激动以减慢推进。发热血便提示侵袭性腹泻，避免盲目止泻。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-11",
+    "type": "c",
+    "context": "A traveler treats mild diarrhea with an over-the-counter medicine and notices a black tongue and dark stool. He feels otherwise well. He takes the product again and notes the same discoloration without weakness or abdominal pain. Vital signs remain at baseline and there is no history of gastrointestinal bleeding. The pharmacist reviews an active ingredient that creates a dark compound after contact with sulfur in the mouth or gut.",
+    "prompt": "Which agent produces this benign discoloration as a known effect?",
+    "options": {
+      "A": "Magnesium hydroxide",
+      "B": "Loperamide",
+      "C": "Bismuth subsalicylate",
+      "D": "Diosmectite",
+      "E": "Polyethylene glycol"
+    },
+    "answer": "C",
+    "why": "Bismuth can react with sulfur to produce dark bismuth compounds. The subsalicylate formulation also implies salicylate exposure. In a clinically ill patient, dark stool still requires consideration of bleeding.",
+    "zh": "次水杨酸铋可使舌及粪便变黑，也带来水杨酸盐暴露；有出血线索时仍需鉴别。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-12",
+    "type": "c",
+    "context": "A patient with advanced CKD and chronic constipation needs an osmotic laxative without a magnesium load. His constipation is recurrent and mechanical obstruction has been excluded. His eGFR has remained very low, and earlier episodes of electrolyte accumulation make the team cautious about saline laxatives. They prefer an oral agent that retains water in the lumen without contributing a readily absorbed magnesium load.",
+    "prompt": "Which option best suits that goal?",
+    "options": {
+      "A": "Polyethylene glycol",
+      "B": "Sodium phosphate enema for frequent maintenance",
+      "C": "Magnesium hydroxide",
+      "D": "Magnesium citrate",
+      "E": "Oral mineral oil as an osmotic agent"
+    },
+    "answer": "A",
+    "why": "PEG retains water in the intestinal lumen and carries no magnesium salt load in ordinary constipation formulations. Magnesium and phosphate products can cause problematic accumulation or shifts in CKD.",
+    "zh": "PEG 通过保留腔内水分发挥渗透作用，肾功能差者应注意镁盐和磷酸盐风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-13",
+    "type": "c",
+    "context": "A patient with constipation-predominant irritable bowel syndrome is prescribed a peptide that increases epithelial chloride and bicarbonate secretion. Loose stools develop. The patient's constipation improved during the first weeks, but bowel movements became too loose after continued use. The prescriber relates the benefit and adverse effect to a common epithelial second messenger. This agent enhances secretion rather than relying on a direct stimulant action on colonic muscles.",
+    "prompt": "Which receptor does the peptide activate?",
+    "options": {
+      "A": "Peripheral μ-opioid receptor",
+      "B": "5-HT3",
+      "C": "D2",
+      "D": "Guanylate cyclase C",
+      "E": "NK1"
+    },
+    "answer": "D",
+    "why": "Linaclotide activates GC-C and raises cGMP, promoting CFTR-mediated secretion. Luminal water increases and can cause diarrhea. Lubiprostone also promotes chloride secretion through a different target.",
+    "zh": "利那洛肽经 GC-C、cGMP 和 CFTR 促分泌，可致腹泻。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-14",
+    "type": "c",
+    "context": "A patient asks how a scheduled fiber supplement differs from intermittent bisacodyl.",
+    "prompt": "Which effect describes the fiber product's mechanism?",
+    "options": {
+      "A": "It blocks peripheral μ receptors in the colon",
+      "B": "It activates enteric NK1 receptors to inhibit emesis",
+      "C": "It directly stimulates intestinal propulsion and secretion like a stimulant laxative",
+      "D": "It forms an acid-dependent protective layer over the gastric ulcer base",
+      "E": "It absorbs water and increases stool bulk"
+    },
+    "answer": "E",
+    "why": "Psyllium forms a hydrated bulk that helps stool passage. Bisacodyl and senna are stimulant laxatives. Adequate fluid and the absence of obstruction matter with bulk agents.",
+    "zh": "车前子壳吸水增加便体积，比沙可啶和番泻苷则以刺激推进及分泌为主。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-15",
+    "type": "c",
+    "context": "An older patient with dysphagia and constipation repeatedly takes an oily oral lubricant. Imaging later shows infiltrates and bronchoalveolar lavage contains lipid-laden macrophages. He has coughed during meals since a prior stroke and did not realize the product could enter the airway. Infection studies are unrevealing. The pulmonary team asks how a substance that helps stool slide out can cause progressive lung findings when swallowed by a patient with an impaired airway-protection reflex.",
+    "prompt": "Which laxative exposure is implicated?",
+    "options": {
+      "A": "Linaclotide",
+      "B": "Mineral oil",
+      "C": "Lactulose",
+      "D": "Psyllium",
+      "E": "Senna"
+    },
+    "answer": "B",
+    "why": "Aspirated mineral oil can cause exogenous lipoid pneumonia. Its lubricant action differs from the osmotic effect of PEG or lactulose and the stimulatory effect of senna.",
+    "zh": "吞咽困难者误吸口服矿物油可致外源性脂质性肺炎。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-16",
+    "type": "c",
+    "context": "A patient with irritable bowel syndrome has cramping after meals with predominant diarrhea and no red flags after evaluation. The clinician considers a medication specifically for intermittent smooth-muscle spasm. She has had a stable pattern for months and the clinician has reviewed alarm findings. The drug is intended for pain accompanying intermittent cramping. The plan separates this symptom from treatments that increase bowel water or propulsion. She is counseled about dry mouth and possible constipation.",
+    "prompt": "Which drug provides that action through an antimuscarinic effect?",
+    "options": {
+      "A": "Lubiprostone",
+      "B": "Dicyclomine",
+      "C": "Prucalopride",
+      "D": "Neostigmine",
+      "E": "Linaclotide"
+    },
+    "answer": "B",
+    "why": "Dicyclomine reduces smooth-muscle spasm and can cause dry mouth, constipation and urinary retention. Bowel-pattern and pain treatments in IBS address distinct symptoms.",
+    "zh": "双环维林抗毒蕈碱，可缓解肠痉挛，也可能造成口干、便秘和尿潴留。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-17",
+    "type": "m",
+    "context": "",
+    "prompt": "Which older 5-HT₄ prokinetic is classically associated with CYP3A4 inhibitor–dependent QT prolongation and torsades from cardiac potassium channel block?",
+    "options": {
+      "A": "Cisapride",
+      "B": "Lactulose",
+      "C": "Bethanechol",
+      "D": "Prucalopride",
+      "E": "Lubiprostone"
+    },
+    "answer": "A",
+    "why": "Cisapride promotes motility through 5-HT4 activity but can block the cardiac hERG potassium channel. CYP3A4 inhibition can increase drug exposure and further prolong QT.",
+    "zh": "西沙必利促胃肠动力，同时可阻断 hERG。CYP3A4 抑制增加其暴露与尖端扭转风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-x01",
+    "type": "x-gi",
+    "context": "For the next cycle, a treatment is added specifically to address the prominent delayed component after cisplatin. The QT and electrolyte issues are managed separately.",
+    "prompt": "Which target best complements 5-HT₃ blockade for that phase?",
+    "options": {
+      "A": "Vestibular muscarinic signaling at M1 receptors alone",
+      "B": "The parietal H2 receptor controlling basal acid production",
+      "C": "Peripheral μ receptors that slow intestinal transit",
+      "D": "Epithelial CFTR-mediated chloride secretion in the colon",
+      "E": "Substance P signaling at NK1 receptors"
+    },
+    "answer": "E",
+    "why": "Substance P–NK1 signaling is an important contributor to delayed chemotherapy-related emesis. Aprepitant or another appropriate NK1 antagonist adds coverage in combination prophylaxis. Its interaction profile matters when coordinating partner drugs.",
+    "zh": "化疗延迟性呕吐常涉及 P 物质–NK₁，联合 NK₁ 拮抗药可补足这部分，需复核配伍相互作用。",
+    "ref": "asco",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-x02",
+    "type": "x-gi",
+    "context": "Between chemotherapy cycles she continues to vomit retained food several hours after eating. A study documents delayed gastric emptying. There is no obstruction, and she is considered for a monitored trial of a prokinetic.",
+    "prompt": "Which mechanism can directly improve gastric emptying and provide antiemetic activity?",
+    "options": {
+      "A": "5-HT₃ blockade alone by ondansetron",
+      "B": "D₂ blockade with facilitation of enteric cholinergic activity by metoclopramide",
+      "C": "Luminal acid neutralization by calcium carbonate",
+      "D": "Selective NK1 blockade alone by aprepitant",
+      "E": "M1 antagonism by scopolamine"
+    },
+    "answer": "B",
+    "why": "Metoclopramide combines D₂ antagonism with enteric prokinetic activity partly through 5-HT₄ signaling. It can address gastric stasis while also acting on emetic pathways. Prior movement disorders, duration of exposure, renal function and QT risks inform the decision.",
+    "zh": "胃排空延迟是此时的靶点。甲氧氯普胺通过 D₂ 阻断和促胆碱作用兼顾推进与止吐，需要评估用药风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "gi-x03",
+    "type": "x-gi",
+    "context": "Hours after the first metoclopramide dose she develops sustained neck contraction and involuntary upward deviation of the eyes while remaining conscious. There is no fever, clonus, or rigidity elsewhere.",
+    "prompt": "Which mechanism best explains the new signs?",
+    "options": {
+      "A": "Central dopamine D₂ blockade causing an acute dystonic reaction",
+      "B": "Peripheral 5-HT₄ activation directly producing a sustained seizure",
+      "C": "Substance P accumulation from NK1 blockade causing serotonin toxicity",
+      "D": "QT prolongation producing extrapyramidal findings during normal perfusion",
+      "E": "Muscarinic blockade causing an isolated release of calcium from neck muscle"
+    },
+    "answer": "A",
+    "why": "Sustained torticollis and an oculogyric crisis after a centrally penetrating D₂ blocker are characteristic of acute dystonia. This adverse effect changes the suitability of a prokinetic that otherwise targets the gastric problem.",
+    "zh": "甲氧氯普胺进入中枢并阻断 D₂，可诱发急性肌张力障碍，眼球上翻合并斜颈尤有提示性。",
+    "subject": "pharmacology"
+  }
+]

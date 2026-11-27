@@ -1,0 +1,279 @@
+[
+  {
+    "id": "ckd-01",
+    "type": "c",
+    "context": "A 62-year-old has eGFR 42 mL/min/1.73 m² and urine albumin-to-creatinine ratio 480 mg/g on several measurements spread over six months. The result has stayed in the same range across stable outpatient visits, without intercurrent AKI or fluid shifts. Blood pressure is controlled, but the clinician notes that two patients with the same filtration value can have different progression risks because of different degrees of albumin loss.",
+    "prompt": "Which GFR–albuminuria category fits?",
+    "options": {
+      "A": "G2 A3",
+      "B": "G3a A3",
+      "C": "G3b A2",
+      "D": "G3b A3",
+      "E": "G4 A1"
+    },
+    "answer": "D",
+    "why": "Persistent eGFR of 30–44 corresponds to G3b, and ACR over 300 mg/g to A3. Both help estimate progression and cardiovascular risk along with the cause.",
+    "zh": "eGFR 42 属 G3b，ACR 480 属 A3。持续 3 个月以上支持慢性。",
+    "ref": "ckd",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-02",
+    "type": "c",
+    "context": "A patient with unilateral nephron loss initially maintains near-normal whole-kidney function. Years later albuminuria and segmental scarring appear in the remaining kidney. The change initially allowed whole-kidney laboratory results to remain near their prior values. On longer follow-up, there is increasing stress at the glomerular barrier despite no new obstruction or systemic autoimmune disease. The fellow distinguishes a beneficial adaptation of residual units from its potential late cost.",
+    "prompt": "Which early adaptation can become injurious with time?",
+    "options": {
+      "A": "Complete cessation of renin production in the remaining kidney",
+      "B": "Lower glomerular wall stress with universally reduced filtered load",
+      "C": "Increased single-nephron filtration and capillary pressure",
+      "D": "Complete loss of solute transport in surviving tubules from the outset",
+      "E": "Suppressed single-nephron filtration despite increasing total renal clearance"
+    },
+    "answer": "C",
+    "why": "Remnant nephrons increase single-nephron filtration and solute handling. Sustained hyperfiltration and pressure increase podocyte stress and can contribute to further glomerular and interstitial injury.",
+    "zh": "残余肾单位高滤过早期代偿，持续肾小球高压可加重蛋白尿、硬化和纤维化。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-03",
+    "type": "c",
+    "context": "A patient with albuminuric CKD starts canagliflozin. There is a modest early eGFR dip despite stable blood pressure and volume status. The patient has no new nephrotoxin exposure and urine findings do not suggest acute tubular injury. Albuminuria improves. The renal team explains why altering proximal reabsorption can reduce glomerular pressure through a sensor downstream and why a small early fall in filtration can be hemodynamic.",
+    "prompt": "Which hemodynamic mechanism can account for this finding?",
+    "options": {
+      "A": "Direct ACE inhibition constricts the efferent arteriole",
+      "B": "Less distal NaCl reaches the macula densa and suppresses tubuloglomerular feedback",
+      "C": "V2 antagonism causes permanent glomerular injury",
+      "D": "More distal NaCl reaches the macula densa, restoring tubuloglomerular feedback",
+      "E": "Increased proximal glucose and sodium reabsorption raises intraglomerular pressure"
+    },
+    "answer": "D",
+    "why": "SGLT2 inhibition lowers proximal sodium-glucose reabsorption, improving feedback to reduce hyperfiltration. A modest expected early eGFR dip can accompany longer-term kidney protection.",
+    "zh": "SGLT2 抑制增加致密斑 NaCl 递送并恢复反馈，可出现早期轻度可逆 eGFR 下降。",
+    "ref": "ckd",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-04-r2",
+    "type": "c",
+    "context": "A 49-year-old man with a chronic glomerular disorder has persistent heavy proteinuria. A repeat biopsy years later shows tubular atrophy and expansion of the interstitium by fibrosis. There is no urinary obstruction, and serial urine cultures are negative. His estimated GFR continues to fall despite periods of stable blood pressure. The team discusses why persistent protein filtration can worsen disease downstream from the glomerulus.",
+    "prompt": "Which process most directly connects the proteinuria to tubulointerstitial injury?",
+    "options": {
+      "A": "Increased proximal uptake of filtered proteins with induction of inflammatory and fibrotic signaling",
+      "B": "Decreased macula densa sodium sensing that directly obstructs the collecting ducts",
+      "C": "Competitive inhibition of proximal sodium–glucose transport by filtered albumin",
+      "D": "Suppression of tubular cytokine release by filtered proteins",
+      "E": "Increased erythropoietin production from interstitial fibroblasts in response to albumin"
+    },
+    "answer": "A",
+    "why": "Persistent delivery and uptake of filtered proteins can activate inflammatory and profibrotic pathways in tubular epithelial cells. The resulting interstitial inflammation and fibrosis reduce functional reserve and accelerate nephron loss. Glomerular pressure and podocyte injury help explain how the protein leak starts, while tubular responses help explain its downstream consequences.",
+    "zh": "过多滤过蛋白被近端小管摄取，可促进炎症及促纤维化信号，导致小管萎缩、间质纤维化与进一步肾单位丢失。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-05",
+    "type": "c",
+    "context": "A patient with early progressive CKD has near-normal serum phosphate but elevated FGF23 and PTH. The review compares serum phosphate with total and single-nephron excretion. The patient has lost functioning nephron mass over time. A trainee assumes the modest serum changes mean phosphate handling is unchanged. The specialist uses the rise in phosphaturic hormones to identify the compensation occurring in the remaining units.",
+    "prompt": "How can serum phosphate stay near the reference range initially?",
+    "options": {
+      "A": "Reduced phosphate excretion per remaining nephron",
+      "B": "Complete loss of phosphate filtration with increased serum calcium binding",
+      "C": "Decreased PTH with increased renal phosphate reabsorption",
+      "D": "Increased phosphate excretion per remaining nephron",
+      "E": "Increased calcitriol-dependent phosphate absorption as the sole compensation"
+    },
+    "answer": "D",
+    "why": "FGF23 and PTH increase phosphaturia in surviving nephrons and initially defend serum phosphate. This trade-off can precede overt hyperphosphatemia and contribute to mineral-bone abnormalities.",
+    "zh": "FGF23 和 PTH 增加残余肾单位排磷，早期可维持血磷，长期伴骨矿代谢代价。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-06",
+    "type": "c",
+    "context": "A patient with advanced CKD has phosphate retention, low calcitriol and rising PTH. The pattern is confirmed on serial measurements. He has no history suggesting primary parathyroid autonomy. The clinician explains how loss of a renal endocrine function reduces absorption of a mineral from the intestine, while phosphate retention and altered bone turnover sustain the rise in PTH.",
+    "prompt": "Which mechanism contributes to this pattern?",
+    "options": {
+      "A": "Increased renal calcitriol production increases PTH release",
+      "B": "Increased proximal phosphate reabsorption in response to FGF23",
+      "C": "Increased intestinal calcium absorption from loss of vitamin D",
+      "D": "Direct stimulation of renal erythropoietin by phosphate retention",
+      "E": "Reduced 1α-hydroxylation lowers intestinal calcium absorption"
+    },
+    "answer": "E",
+    "why": "Loss of functioning renal mass and the FGF23 response reduce calcitriol production. Lower intestinal calcium uptake along with phosphate retention favors secondary hyperparathyroidism.",
+    "zh": "CKD 中 1α 羟化下降及 FGF23 升高使骨化三醇不足，促发继发性甲旁亢。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-07",
+    "type": "c",
+    "context": "A patient receiving maintenance dialysis has high phosphate and already has hypercalcemia. A non-calcium oral agent is chosen to reduce intestinal phosphate absorption. Dietary counseling and dialysis adequacy have already been reviewed. The clinician wants reduction of absorbed phosphate without increasing calcium exposure from the binder itself. The goal is to act locally in the gut, distinct from drugs that change parathyroid secretion or activate the vitamin D receptor.",
+    "prompt": "Which drug fits the target?",
+    "options": {
+      "A": "Sevelamer",
+      "B": "Calcitriol",
+      "C": "Sodium bicarbonate",
+      "D": "Epoetin alfa",
+      "E": "Calcium acetate"
+    },
+    "answer": "A",
+    "why": "Sevelamer binds phosphate in the gut without an added calcium load. Choice of phosphate-lowering therapy depends on calcium, phosphate and PTH trends and clinical context.",
+    "zh": "司维拉姆在肠腔结合磷而不增加钙负荷，适合考虑血钙偏高的情况。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-08",
+    "type": "c",
+    "context": "A patient on dialysis has persistent severe secondary hyperparathyroidism. The clinician selects a calcimimetic. The PTH trend has remained high on serial testing. The clinician wants to strengthen the gland's feedback response to a given calcium concentration and will monitor for hypocalcemia. The team distinguishes this strategy from giving activated vitamin D or binding phosphate in the intestinal lumen.",
+    "prompt": "Which receptor action accounts for the PTH decline?",
+    "options": {
+      "A": "Increased sensitivity of the parathyroid calcium-sensing receptor to extracellular calcium",
+      "B": "Reduced activation of the calcium-sensing receptor at a given calcium level",
+      "C": "Inhibition of the mineralocorticoid receptor in the parathyroid gland",
+      "D": "Inhibition of epithelial sodium uptake in the renal collecting duct",
+      "E": "Direct blockade of the intestinal vitamin D receptor"
+    },
+    "answer": "A",
+    "why": "Cinacalcet enhances calcium-sensing receptor signaling and suppresses PTH secretion. Calcium monitoring matters because hypocalcemia can occur.",
+    "zh": "西那卡塞增强钙敏感受体对细胞外钙的反应，抑制 PTH，需警惕低钙。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-09",
+    "type": "c",
+    "context": "A patient with advanced CKD has chronic fatigue, normocytic anemia and a low reticulocyte count. Iron indices have been evaluated and there is no active bleeding. There is no biochemical evidence of hemolysis and the reticulocyte response remains modest despite an intact marrow appearance. The clinician explains that chronic inflammation and iron handling can also contribute. The teaching question isolates the loss of an endocrine signal normally supplied by the kidney to the marrow.",
+    "prompt": "Which deficiency most directly impairs erythropoiesis?",
+    "options": {
+      "A": "Hepatic hepcidin production alone",
+      "B": "Intestinal brush-border cholesterol uptake",
+      "C": "Platelet thromboxane production",
+      "D": "Renal erythropoietin production",
+      "E": "Adrenal mineralocorticoid production"
+    },
+    "answer": "D",
+    "why": "Kidney disease reduces EPO production. Iron restriction, inflammation and shortened RBC survival can add to the anemia. ESA use in selected patients accounts for blood pressure and thrombosis risk.",
+    "zh": "肾性贫血常有 EPO 生成不足，同时结合铁状态、炎症及其他病因评估。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-10",
+    "type": "c",
+    "context": "A patient with uremia develops mucosal oozing. Platelet count and routine coagulation times are near normal. He has prolonged bleeding after venipuncture and experience of nosebleeds despite stable hemoglobin until recently. The team checks for anticoagulant exposure and finds none. The pattern prompts a distinction between an adequate platelet count and the quality of primary hemostasis in advanced kidney failure.",
+    "prompt": "Which defect explains the bleeding tendency?",
+    "options": {
+      "A": "Isolated loss of circulating fibrinogen as the usual cause",
+      "B": "Excess erythropoietin resulting in polycythemia",
+      "C": "Impaired platelet adhesion and aggregation despite a preserved count",
+      "D": "Irreversible inhibition of von Willebrand factor synthesis by urea",
+      "E": "Failure of platelet production causing severe thrombocytopenia"
+    },
+    "answer": "C",
+    "why": "Uremic toxins can impair platelet function. Mucosal bleeding with preserved platelet count and clotting times fits a qualitative primary hemostatic defect.",
+    "zh": "尿毒症可损害血小板黏附聚集，即使血小板计数近正常仍可能出血。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-11",
+    "type": "c",
+    "context": "A patient with advanced CKD and eGFR 9 has pleuritic chest pain relieved by sitting forward and a new friction rub. Uremic pericarditis is diagnosed. He has not begun maintenance kidney replacement and has gradually developed nausea and appetite loss. Infection and recent myocardial infarction are not supported by the evaluation. The treating team is concerned that his chest finding represents a symptomatic systemic consequence of severely reduced solute clearance.",
+    "prompt": "Which action addresses the underlying cause most directly?",
+    "options": {
+      "A": "Start dialysis evaluation urgently",
+      "B": "Use an oral antacid as definitive treatment",
+      "C": "Increase dietary phosphate for renal solute clearance",
+      "D": "Add amiloride to remove uremic solutes",
+      "E": "Begin isolated erythropoietin replacement for the chest pain"
+    },
+    "answer": "A",
+    "why": "Uremic pericarditis indicates a symptomatic toxin burden that supports prompt kidney replacement therapy. Decisions integrate uremic manifestations and refractory electrolyte, acid-base or volume disorders.",
+    "zh": "尿毒症性心包炎是症状性尿毒症，需要尽快评估肾替代治疗。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-12",
+    "type": "c",
+    "context": "A patient with advanced CKD has low bicarbonate, peripheral edema, and reduced renal ammonium excretion. There is no history of diarrhea or ketoacidosis and the abnormality is present on serial testing. The clinician traces the ability of the remaining nephrons to excrete the daily acid load. They compare total net acid elimination with the bicarbonate that can be regenerated and returned to blood.",
+    "prompt": "Which mechanism most directly contributes to the chronic metabolic acidosis?",
+    "options": {
+      "A": "Primary β2-mediated intracellular potassium shift",
+      "B": "Increased ammonium excretion out of proportion to acid generation",
+      "C": "Reduced net acid excretion and bicarbonate regeneration",
+      "D": "Loss of carbon dioxide across the renal glomerulus",
+      "E": "Increased bicarbonate generation by bicarbonate wasting"
+    },
+    "answer": "C",
+    "why": "Reduced functioning nephron mass limits ammoniagenesis and net acid excretion. Alkali therapy can be considered for significant acidosis with attention to sodium load and volume status.",
+    "zh": "肾单位减少使排铵及净排酸下降，碳酸氢盐再生不足。补碱需顾及钠负荷和容量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-13",
+    "type": "c",
+    "context": "A patient with longstanding CKD reports nocturia even before total urine volume begins to fall. Urine osmolality changes little after a period of water restriction. Serum glucose and calcium are stable and there has been no recent diuretic increase. A timed collection shows difficulty forming concentrated urine during the night. The clinician explains how concentrating reserve can fall before a major reduction in total daily urine volume is evident.",
+    "prompt": "Which mechanism explains the early symptom?",
+    "options": {
+      "A": "Excessively efficient production of hypertonic urine",
+      "B": "Increased renal concentrating gradient after nephron loss",
+      "C": "Primary blockade of the AV node causing continuous hyperglycemia",
+      "D": "Complete loss of filtration at the start of symptoms",
+      "E": "Impaired concentration of urine by the reduced functioning nephron mass"
+    },
+    "answer": "E",
+    "why": "A declining medullary concentrating gradient and reduced tubular reserve can impair urine concentration early. Later advanced failure can reduce urine output, especially with additional acute injury.",
+    "zh": "慢性肾病早期可先出现浓缩障碍及夜尿，尿量减少往往更晚或因合并急性损伤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "ckd-x01",
+    "type": "x-ckd",
+    "context": "At the initial follow-up, the team checks whether the creatinine trend alone requires stopping losartan.",
+    "prompt": "Which interpretation best fits the early course?",
+    "options": {
+      "A": "A rise of about 18% with stable potassium can reflect lower intraglomerular pressure and supports continued monitoring",
+      "B": "Losartan increases efferent arteriolar resistance and raises filtration pressure, causing the creatinine rise",
+      "C": "Any creatinine rise after valsartan or losartan proves direct acute tubular injury",
+      "D": "The rise exceeds 30% and establishes bilateral renal artery stenosis",
+      "E": "Lower albuminuria demonstrates that all nephron filtration injury has resolved"
+    },
+    "answer": "A",
+    "why": "A modest early creatinine increase can occur as AT1 blockade lowers efferent tone and intraglomerular pressure. Here the rise is about 18% and safety markers are stable. A larger or progressive rise would prompt a search for volume or renovascular and other causes.",
+    "zh": "肌酐增加约 18%，可由出球张力下降及小球内压降低解释。血钾、容量稳定时应继续动态监测。",
+    "ref": "ckd",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-x02",
+    "type": "x-ckd",
+    "context": "Before surgery his albuminuria remains substantial on a maximally tolerated ARB and an SGLT2 inhibitor. eGFR is 44 and potassium 4.4 mEq/L. The nephrologist discusses a nonsteroidal add-on for persistent diabetic kidney risk.",
+    "prompt": "Which choice fits, with a need to monitor for hyperkalemia?",
+    "options": {
+      "A": "Amiloride as the proven nonsteroidal mineralocorticoid receptor antagonist",
+      "B": "Furosemide solely to remove filtered albumin",
+      "C": "Tolvaptan to block cortical sodium handling through MR",
+      "D": "Aliskiren added to losartan as routine combined RAAS blockade",
+      "E": "Finerenone"
+    },
+    "answer": "E",
+    "why": "Finerenone is a nonsteroidal MR antagonist with outcome evidence in selected adults with type 2 diabetes and persistent albuminuria. Eligibility and follow-up depend on eGFR and potassium, especially with RAAS blockade already in use.",
+    "zh": "在 ARB 及 SGLT2 抑制剂基础上仍显著白蛋白尿时，可视条件考虑非奈利酮，并监测 eGFR 和高钾。",
+    "ref": "ckd",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "ckd-x03",
+    "type": "x-ckd",
+    "context": "At readmission his bicarbonate is 12 mEq/L, anion gap 23, and β-hydroxybutyrate markedly elevated. Lactate is normal.",
+    "prompt": "Which drug-related diagnosis best fits the acid–base findings despite the modest glucose value?",
+    "options": {
+      "A": "ARB-associated isolated hypoaldosteronism causing a selective isolated rise in ketones",
+      "B": "SGLT2 inhibitor-associated ketoacidosis during fasting and perioperative stress",
+      "C": "Loss of gastric acid from vomiting as the sole disturbance",
+      "D": "Isolated CKD-related normal anion gap acidosis with ketones from measurement artifact",
+      "E": "Metformin-associated lactic acidosis with a normal lactate"
+    },
+    "answer": "B",
+    "why": "SGLT2 inhibitors can sustain glycosuria while fasting and stress increase ketogenesis. High-gap acidosis and substantial ketonemia indicate ketoacidosis even with only modest hyperglycemia. Perioperative and prolonged fasting plans should account for this risk.",
+    "zh": "SGLT2 抑制剂使葡萄糖经尿流失，应激与禁食却可促进酮体生成。高间隙酸中毒加高酮血症支持相对正常血糖的 DKA。",
+    "ref": "sglt-label",
+    "subject": "pharmacology"
+  }
+]

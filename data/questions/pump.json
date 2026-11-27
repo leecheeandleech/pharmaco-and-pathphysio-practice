@@ -1,0 +1,257 @@
+[
+  {
+    "id": "pump-01",
+    "type": "ms",
+    "context": "",
+    "prompt": "Which pressure increase directly accounts for the pulmonary congestion?",
+    "options": {
+      "A": "Systemic venous pressure upstream of the right atrium",
+      "B": "Right ventricular end-diastolic pressure alone",
+      "C": "Left ventricular systolic pressure",
+      "D": "Aortic systolic pressure",
+      "E": "Left atrial and pulmonary venous pressure"
+    },
+    "answer": "E",
+    "why": "The stenotic mitral valve impedes diastolic flow from left atrium to ventricle. The pressure increase is transmitted backward to pulmonary veins and capillaries.",
+    "zh": "二尖瓣狭窄使左房和肺静脉压力升高，导致肺淤血。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-02",
+    "type": "ms",
+    "context": "",
+    "prompt": "How can left ventricular stroke volume be reduced with a preserved ejection fraction?",
+    "options": {
+      "A": "Left atrial pressure substitutes for ventricular volume in the ejection-fraction calculation",
+      "B": "Ejection fraction rises when end-systolic volume increases at fixed end-diastolic volume",
+      "C": "The ejection-fraction numerator is cardiac output",
+      "D": "A small end-diastolic volume yields a small absolute stroke volume",
+      "E": "A normal ejection fraction requires a normal end-diastolic volume"
+    },
+    "answer": "D",
+    "why": "Ejection fraction is stroke volume divided by end-diastolic volume. Restricted filling can lower the volume ejected per beat even if the ventricle empties a normal fraction.",
+    "zh": "射血分数是比例。二尖瓣狭窄减少左室充盈，即使 EF 正常也可低搏出量。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-03",
+    "type": "ms",
+    "context": "",
+    "prompt": "Which pattern most directly explains the poor tissue oxygen delivery?",
+    "options": {
+      "A": "Histotoxic hypoxia with impaired mitochondrial extraction",
+      "B": "Hypoxemic hypoxia due to low arterial oxygen tension",
+      "C": "Hemic hypoxia due to low hemoglobin concentration",
+      "D": "High-affinity hemoglobin with reduced oxygen unloading",
+      "E": "Circulatory hypoxia due to reduced forward flow"
+    },
+    "answer": "E",
+    "why": "Arterial oxygen content is preserved, but reduced cardiac output lowers oxygen delivery. Tissues extract more oxygen per unit blood flow, yielding low mixed venous saturation.",
+    "zh": "动脉血氧正常但流量不足，组织增加摄氧，混合静脉血氧降低。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-04-r2",
+    "type": "c",
+    "context": "A 67-year-old woman with dilated cardiomyopathy reports worsening exertional dyspnea. An ECG shows sinus rhythm, a PR interval of 166 ms, and a QRS duration of 164 ms with a predominantly negative complex in V1 and a broad notched R wave in V6. Echocardiography shows early septal motion followed by delayed contraction of the left ventricular lateral wall. The pattern is present with every beat.",
+    "prompt": "Which mechanism links the conduction abnormality to reduced pump performance?",
+    "options": {
+      "A": "Loss of coordinated late diastolic filling from absent atrial contraction",
+      "B": "Premature mitral closure caused by a markedly prolonged PR interval",
+      "C": "Reduced forward flow from dynamic left ventricular outflow obstruction",
+      "D": "Reduced coordinated ejection from early septal and delayed left ventricular free-wall activation",
+      "E": "Reduced left ventricular compliance from increased concentric wall thickness"
+    },
+    "answer": "D",
+    "why": "The ECG and delayed lateral wall contraction fit left bundle branch block. The septum and left ventricular free wall develop force at different times, reducing coordinated pressure development and ejection. Sinus rhythm with a normal PR interval preserves atrioventricular timing in this vignette. The observed delay occurs within the ventricle.",
+    "zh": "左束支阻滞使室间隔与左室游离壁激动、收缩不同步，降低协调产压与射血。窦律和正常 PR 间期提示问题主要在心室内。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-05",
+    "type": "c",
+    "context": "A patient with a high-flow dialysis fistula develops edema and exertional dyspnea. Cardiac output is elevated, and temporary experimental closure of the fistula reduces the required output. He is warm at rest, with a wide pulse pressure and a prominent thrill over the access. Cardiac imaging does not show a new major reduction in contractility. The treating team asks why circulatory congestion can occur even when the measured output exceeds the usual resting range.",
+    "prompt": "Which primary circulatory change initiated the syndrome?",
+    "options": {
+      "A": "Reduced systemic resistance with increased venous return through an arteriovenous bypass",
+      "B": "An increase in systemic resistance from acute aortic obstruction",
+      "C": "A fall in heart rate from complete AV block",
+      "D": "A fall in circulating blood volume from hemorrhage",
+      "E": "An elevated pulmonary venous pressure from mitral stenosis"
+    },
+    "answer": "A",
+    "why": "A large AV fistula bypasses high-resistance arterioles, lowering SVR and driving venous return. Sustained high flow and volume load can produce congestion despite high output.",
+    "zh": "大流量动静脉分流降低外周阻力并增加回流，可造成高排量心衰。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-06",
+    "type": "c",
+    "context": "A patient has new pulmonary edema when atrial fibrillation develops at 150 beats/min. Severe left ventricular hypertrophy was documented previously. At baseline he was in sinus rhythm with a rate near 65/min and had normal systolic function. At presentation his pressure is similar to baseline, and imaging shows no new mitral regurgitation or regional wall-motion defect. The tachyarrhythmia preceded the abrupt change in breathing.",
+    "prompt": "Which change most directly reduces effective filling?",
+    "options": {
+      "A": "Loss of atrial contraction together with shortened diastole",
+      "B": "Increased venous capacitance due to histamine release",
+      "C": "Yielding of the ventricular wall with increased compliance",
+      "D": "Increased atrial contribution during rapid ventricular rates",
+      "E": "Longer diastolic filling time from faster AV conduction"
+    },
+    "answer": "A",
+    "why": "A hypertrophied stiff ventricle relies more on late atrial filling. Atrial fibrillation removes that contribution and rapid rate shortens the remaining filling interval.",
+    "zh": "僵硬心室依赖心房助充盈，快速房颤兼有心房收缩丧失和舒张期缩短。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-07",
+    "type": "c",
+    "context": "A patient with chronic low-output heart failure develops dependent edema and persistent neurohormonal activation despite increased total body sodium and water. Serial measurements show a low cardiac index, low urine sodium, and persistently elevated sympathetic activity. Swelling has worsened while the hands remain cool. Serum albumin is normal and there is no new primary renal disease. The team distinguishes a stimulus for sodium retention from the later accumulation of extracellular fluid.",
+    "prompt": "Which signal initiates this maladaptive retention?",
+    "options": {
+      "A": "Reduced effective arterial and renal perfusion",
+      "B": "High atrial pressure directly activating aldosterone receptors",
+      "C": "Reduced circulating angiotensin II activating the AT1 receptor",
+      "D": "Reduced venous pressure with improved renal transit",
+      "E": "Increased renal perfusion stimulating macula densa sodium delivery"
+    },
+    "answer": "A",
+    "why": "Poor forward perfusion activates sympathetic, renin–angiotensin–aldosterone, and vasopressin systems. These responses initially support pressure but sustained vasoconstriction and retention increase congestion and remodeling.",
+    "zh": "低有效灌注可在总液量过多时继续激活交感、RAAS 和加压素，加重淤血。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-08",
+    "type": "c",
+    "context": "A patient with severe pulmonary hypertension has jugular venous distention, pulsatile hepatomegaly, ascites, and clear lung fields. His weight has increased and he reports early satiety. Echocardiography shows marked right ventricular enlargement, with preserved left ventricular systolic function. The team uses the neck and abdominal findings to determine which circulation has raised filling pressure and then interprets the absence of new pulmonary crackles.",
+    "prompt": "Which hemodynamic abnormality best accounts for this pattern?",
+    "options": {
+      "A": "Elevated systemic venous pressure from right ventricular failure",
+      "B": "Increased effective arterial volume from an AV fistula",
+      "C": "Low portal pressure with normal systemic venous pressure",
+      "D": "Isolated rise in pulmonary venous pressure",
+      "E": "Isolated reduction in left ventricular end-systolic volume"
+    },
+    "answer": "A",
+    "why": "Right ventricular failure transmits pressure backward into systemic veins. Jugular distention and hepatic congestion localize the backward component to the right heart.",
+    "zh": "颈静脉怒张和肝淤血提示右心衰引起体静脉压力升高。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-09",
+    "type": "m",
+    "context": "",
+    "prompt": "Which valve configuration is present immediately after left ventricular pressure first exceeds left atrial pressure and before ventricular pressure exceeds aortic pressure?",
+    "options": {
+      "A": "Mitral closed, aortic closed",
+      "B": "Mitral open, aortic open",
+      "C": "Mitral closed, aortic open",
+      "D": "Mitral open, pulmonic open due to the LV pressure rise",
+      "E": "Mitral open, aortic closed"
+    },
+    "answer": "A",
+    "why": "Rising LV pressure closes the mitral valve first. The aortic valve stays closed until the LV exceeds aortic pressure, so contraction initially changes pressure at constant volume.",
+    "zh": "等容收缩时二尖瓣已关闭、主动脉瓣尚未打开，心室容积暂不变。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-10",
+    "type": "m",
+    "context": "",
+    "prompt": "In viable ischemic myocardium with reduced ATP, which change most directly impairs active diastolic relaxation?",
+    "options": {
+      "A": "Reduced systolic calcium entry through L-type channels alone",
+      "B": "Slower SERCA-mediated calcium sequestration into the sarcoplasmic reticulum",
+      "C": "Faster ATP-dependent actin–myosin detachment",
+      "D": "Increased calcium extrusion through forward sodium–calcium exchange",
+      "E": "Increased calcium sequestration by SERCA"
+    },
+    "answer": "B",
+    "why": "Active relaxation requires ATP for calcium sequestration and crossbridge detachment. Impaired SERCA keeps cytosolic calcium elevated longer, prolonging tension after systole.",
+    "zh": "主动松弛依赖 ATP。SERCA 回收钙减慢时，舒张期胞质钙和张力偏高。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-11",
+    "type": "c",
+    "context": "A patient with advanced systolic failure has a marked rise in pulmonary capillary wedge pressure after a small preload increase, with little change in stroke volume. The change is reproduced during a monitored repositioning maneuver. There is no concurrent tachyarrhythmia or change in aortic pressure. He develops more dyspnea as the wedge pressure rises. The clinician compares the response with the larger rise in stroke volume expected from similar preload recruitment in a healthier ventricle.",
+    "prompt": "Which property explains the divergent response?",
+    "options": {
+      "A": "A reduction in wall stress as chamber radius increases at fixed pressure",
+      "B": "A flatter operating portion of the depressed Frank–Starling curve",
+      "C": "A steeper increase in stroke volume at every end-diastolic pressure",
+      "D": "A rise in ejection fraction necessarily tracking filling pressure",
+      "E": "A higher maximal inotropic reserve in the failing ventricle"
+    },
+    "answer": "B",
+    "why": "When contractile reserve is depressed, additional filling can raise pressure far more than output. The failing heart may therefore accumulate congestion despite little gain in forward flow.",
+    "zh": "衰竭心室的 Frank–Starling 曲线较平，增充盈可明显升压但搏出量增加有限。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-12",
+    "type": "c",
+    "context": "One patient has chronic pressure overload from aortic stenosis and another has chronic volume overload from aortic regurgitation. Before either patient develops decompensation, imaging demonstrates a distinct geometric adaptation. The discussion concerns the effect of wall thickness and chamber radius on stress at a given systolic pressure. Both patients still have a preserved resting ejection fraction, so the comparison rests on loading and geometry.",
+    "prompt": "Which structural response initially helps offset wall stress in pressure overload?",
+    "options": {
+      "A": "Isolated ventricular dilatation with reduced wall thickness",
+      "B": "Loss of all sarcomeres in parallel without growth",
+      "C": "A smaller myocardial wall cross-sectional area during higher pressure",
+      "D": "Preferential right atrial dilatation from mitral inflow obstruction",
+      "E": "Concentric hypertrophy with increased wall thickness"
+    },
+    "answer": "E",
+    "why": "By the Laplace relationship, thicker walls reduce stress at a given pressure and radius. Pressure overload commonly induces concentric hypertrophy, while volume overload tends to favor chamber enlargement and eccentric hypertrophy.",
+    "zh": "压力负荷偏向向心性肥厚以降低壁应力，容量负荷偏向心室扩大和离心性肥厚。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-x01",
+    "type": "x-pump",
+    "context": "The team first checks whether the ejection fraction implies normal forward output. Use the resting volumes and sinus rate in the vignette.",
+    "prompt": "What is her approximate resting cardiac output?",
+    "options": {
+      "A": "4.5 L/min",
+      "B": "6.8 L/min",
+      "C": "5.1 L/min",
+      "D": "3.1 L/min",
+      "E": "7.5 L/min"
+    },
+    "answer": "D",
+    "why": "Stroke volume is 75 − 30 = 45 mL, and 45 × 68 is about 3.1 L/min. Ejection fraction is 45/75 = 60%, so a preserved fraction can coexist with a modest absolute stroke volume when the ventricle fills to a small volume.",
+    "zh": "EF 为 60%，但绝对搏出量仅 45 mL；乘以每分钟 68 次得到约 3.1 L/min。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-x02",
+    "type": "x-pump",
+    "context": "On exercise, wedge pressure rises from 13 to 29 mm Hg even though stroke volume increases little and the ejection fraction remains preserved. Images show no inducible regional wall-motion abnormality.",
+    "prompt": "Which mechanism best accounts for the disproportionate pressure rise?",
+    "options": {
+      "A": "A stiff hypertrophied ventricle has limited diastolic reserve as filling demand rises",
+      "B": "Exercise removes the normal pressure gradient from the left atrium to the pulmonary veins",
+      "C": "Increased ventricular compliance makes filling pressure rise more steeply",
+      "D": "Isolated systemic venodilation at the same ventricular filling demand raises the wedge pressure",
+      "E": "Substantial exercise-induced loss of contractility enlarges the end-systolic volume as the main defect"
+    },
+    "answer": "A",
+    "why": "A poorly compliant ventricle operates on a steep diastolic pressure–volume curve. Exercise raises the filling requirement and can increase left atrial and pulmonary venous pressure disproportionately. The limited increment in stroke volume helps explain exercise intolerance.",
+    "zh": "僵硬心室舒张压容曲线陡，运动时充盈需求稍增加就会明显升高左房及肺静脉压。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "pump-x03",
+    "type": "x-pump",
+    "context": "At the subsequent admission she has new atrial fibrillation with a ventricular rate of 152/min. The portable radiograph shows pulmonary congestion. Left ventricular ejection fraction is similar to baseline.",
+    "prompt": "Which immediate change makes this rhythm particularly poorly tolerated in her ventricle?",
+    "options": {
+      "A": "Loss of atrial contribution to filling combined with a shortened diastolic interval",
+      "B": "An increase in active atrial emptying during early ventricular systole",
+      "C": "An increase in diastolic time per beat caused by the rapid ventricular response",
+      "D": "A reduction in filling pressure because every atrial impulse stays in the atria",
+      "E": "An increase in effective atrial contraction compensating for impaired ventricular relaxation"
+    },
+    "answer": "A",
+    "why": "The stiff ventricle relies on atrial contraction and adequate diastolic time. Rapid AF removes coordinated atrial emptying and shortens the interval for filling, so pulmonary congestion can worsen even without a new decrease in ejection fraction.",
+    "zh": "快速房颤使心房助充盈消失且舒张时间缩短，僵硬心室因此更容易出现急性肺淤血。",
+    "subject": "pathophysiology"
+  }
+]

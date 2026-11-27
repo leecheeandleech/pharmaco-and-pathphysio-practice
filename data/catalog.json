@@ -1,0 +1,393 @@
+{
+  "chapters": [
+    {
+      "id": "bp",
+      "group": "Cardiovascular",
+      "label": "Hypertension",
+      "title": "Hypertension and antihypertensive drugs",
+      "guide": "CV",
+      "number": 1,
+      "page": 3
+    },
+    {
+      "id": "diu",
+      "group": "Cardiovascular",
+      "label": "Diuretics",
+      "title": "Renal physiology and diuretics",
+      "guide": "CV",
+      "number": 2,
+      "page": 23
+    },
+    {
+      "id": "pump",
+      "group": "Cardiovascular",
+      "label": "Cardiac dysfunction",
+      "title": "Cardiac dysfunction and heart failure",
+      "guide": "CV",
+      "number": 3,
+      "page": 36
+    },
+    {
+      "id": "hf",
+      "group": "Cardiovascular",
+      "label": "Heart failure drugs",
+      "title": "Drugs for heart failure",
+      "guide": "CV",
+      "number": 4,
+      "page": 57
+    },
+    {
+      "id": "ep",
+      "group": "Cardiovascular",
+      "label": "Cardiac electrophysiology",
+      "title": "Cardiac electrophysiology and arrhythmia",
+      "guide": "CV",
+      "number": 5,
+      "page": 78
+    },
+    {
+      "id": "rh",
+      "group": "Cardiovascular",
+      "label": "Antiarrhythmics",
+      "title": "Antiarrhythmic drugs",
+      "guide": "CV",
+      "number": 6,
+      "page": 94
+    },
+    {
+      "id": "lip",
+      "group": "Cardiovascular",
+      "label": "Lipids and atherosclerosis",
+      "title": "Dyslipidemia, atherosclerosis and lipid drugs",
+      "guide": "CV",
+      "number": 7,
+      "page": 107
+    },
+    {
+      "id": "ang",
+      "group": "Cardiovascular",
+      "label": "Ischemia and angina",
+      "title": "Myocardial ischemia and antianginal drugs",
+      "guide": "CV",
+      "number": 8,
+      "page": 131
+    },
+    {
+      "id": "iri",
+      "group": "Cardiovascular",
+      "label": "Reperfusion injury",
+      "title": "Ischemia–reperfusion injury",
+      "guide": "CV",
+      "number": 9,
+      "page": 143
+    },
+    {
+      "id": "cvi",
+      "group": "Cardiovascular",
+      "label": "Drug combinations",
+      "title": "Cross-chapter mechanisms and drug comparisons",
+      "guide": "CV",
+      "number": 10,
+      "page": 161
+    },
+    {
+      "id": "inf",
+      "group": "Inflammation",
+      "label": "Inflammation and NSAIDs",
+      "title": "Inflammation, eicosanoids and analgesic-antipyretics",
+      "guide": "RGU",
+      "number": 1,
+      "page": 4
+    },
+    {
+      "id": "ra",
+      "group": "Inflammation",
+      "label": "Rheumatoid arthritis and gout",
+      "title": "Drug therapy for rheumatoid arthritis and gout",
+      "guide": "RGU",
+      "number": 2,
+      "page": 10
+    },
+    {
+      "id": "as",
+      "group": "Respiratory",
+      "label": "Asthma and COPD",
+      "title": "Asthma and COPD pharmacology",
+      "guide": "RGU",
+      "number": 3,
+      "page": 14
+    },
+    {
+      "id": "cou",
+      "group": "Respiratory",
+      "label": "Cough and mucus",
+      "title": "Expectoration, mucus regulation and cough suppression",
+      "guide": "RGU",
+      "number": 4,
+      "page": 23
+    },
+    {
+      "id": "hyp",
+      "group": "Respiratory",
+      "label": "Tissue hypoxia",
+      "title": "Hypoxia from alveolus to mitochondrion",
+      "guide": "RGU",
+      "number": 5,
+      "page": 27
+    },
+    {
+      "id": "resp",
+      "group": "Respiratory",
+      "label": "Respiratory failure",
+      "title": "Respiratory failure, lung mechanics and cases",
+      "guide": "RGU",
+      "number": 6,
+      "page": 32
+    },
+    {
+      "id": "acid",
+      "group": "Gastrointestinal & liver",
+      "label": "Acid and ulcers",
+      "title": "Gastric acid, mucosal defense and ulcers",
+      "guide": "RGU",
+      "number": 7,
+      "page": 40
+    },
+    {
+      "id": "gi",
+      "group": "Gastrointestinal & liver",
+      "label": "Motility, emesis and bowel drugs",
+      "title": "GI motility, emesis and bowel pharmacology",
+      "guide": "RGU",
+      "number": 8,
+      "page": 46
+    },
+    {
+      "id": "liv",
+      "group": "Gastrointestinal & liver",
+      "label": "Hepatic dysfunction",
+      "title": "Hepatic dysfunction: jaundice, ascites and encephalopathy",
+      "guide": "RGU",
+      "number": 9,
+      "page": 52
+    },
+    {
+      "id": "lcase",
+      "group": "Gastrointestinal & liver",
+      "label": "Hepatobiliary cases",
+      "title": "Hepatobiliary cases: from tests to localization",
+      "guide": "RGU",
+      "number": 10,
+      "page": 59
+    },
+    {
+      "id": "aki",
+      "group": "Renal",
+      "label": "Acute kidney injury",
+      "title": "Kidney function and acute kidney injury",
+      "guide": "RGU",
+      "number": 11,
+      "page": 65
+    },
+    {
+      "id": "ckd",
+      "group": "Renal",
+      "label": "Chronic kidney disease",
+      "title": "Chronic kidney disease, compensation and uremia",
+      "guide": "RGU",
+      "number": 12,
+      "page": 72
+    },
+    {
+      "id": "shock",
+      "group": "Critical care & integration",
+      "label": "Shock",
+      "title": "Shock: circulatory defects and microvascular stages",
+      "guide": "RGU",
+      "number": 13,
+      "page": 77
+    },
+    {
+      "id": "sepsis",
+      "group": "Critical care & integration",
+      "label": "Sepsis and MODS",
+      "title": "Sepsis, systemic inflammation and multiple organ dysfunction",
+      "guide": "RGU",
+      "number": 14,
+      "page": 83
+    },
+    {
+      "id": "mix",
+      "group": "Critical care & integration",
+      "label": "Cross-system cases",
+      "title": "Cross-system reasoning and rapid recall",
+      "guide": "RGU",
+      "number": 15,
+      "page": 88
+    }
+  ],
+  "sources": {
+    "format": [
+      "USMLE Step 1 question format",
+      "https://www.usmle.org/exam-resources/step-1-materials/step-1-test-question-formats"
+    ],
+    "gina": [
+      "GINA 2026 asthma strategy",
+      "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
+    ],
+    "reslizumab": [
+      "DailyMed: reslizumab prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=053b9158-2a5b-48b9-bf47-5fa78a35ec33"
+    ],
+    "montelukast": [
+      "FDA: montelukast boxed warning",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug"
+    ],
+    "hf": [
+      "AHA/ACC/HFSA heart failure guideline",
+      "https://doi.org/10.1161/CIR.0000000000001063"
+    ],
+    "als": [
+      "AHA 2025 adult advanced life support",
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+    ],
+    "lip": [
+      "ACC/AHA 2026 dyslipidemia guideline",
+      "https://doi.org/10.1161/CIR.0000000000001423"
+    ],
+    "hp": [
+      "ACG guideline on H. pylori",
+      "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/"
+    ],
+    "ugi": [
+      "ACG guideline on upper GI and ulcer bleeding",
+      "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+    ],
+    "halt": [
+      "HALT-IT randomized trial",
+      "https://pubmed.ncbi.nlm.nih.gov/32563378/"
+    ],
+    "cirr": [
+      "AASLD guidance on ascites and hepatorenal syndrome",
+      "https://www.aasld.org/practice-guidelines/diagnosis-evaluation-and-management-ascites-spontaneous-bacterial-peritonitis"
+    ],
+    "hrs": [
+      "ADQI/ICA consensus on AKI in cirrhosis",
+      "https://pubmed.ncbi.nlm.nih.gov/38527522/"
+    ],
+    "ckd": [
+      "KDIGO 2024 CKD guideline",
+      "https://kdigo.org/guidelines/ckd-evaluation-and-%20management/"
+    ],
+    "ssc": [
+      "Surviving Sepsis Campaign 2026",
+      "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    ],
+    "gout": [
+      "ACR guideline for gout",
+      "https://doi.org/10.1002/art.41247"
+    ],
+    "ra": [
+      "ACR guideline for rheumatoid arthritis",
+      "https://doi.org/10.1002/art.41752"
+    ],
+    "codeine": [
+      "FDA: codeine safety information",
+      "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/codeine-information"
+    ],
+    "dornase": [
+      "DailyMed: dornase alfa prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8c78a7e-ff99-48f3-8952-643ec2ea0f86"
+    ],
+    "gold": [
+      "GOLD 2027 COPD report",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf"
+    ],
+    "nsaid": [
+      "FDA: NSAIDs during pregnancy",
+      "https://www.fda.gov/safety/medical-product-safety-information/nonsteroidal-anti-inflammatory-drugs-nsaids-drug-safety-communication-avoid-use-nsaids-pregnancy-20"
+    ],
+    "ards": [
+      "ATS guideline update on ARDS",
+      "https://academic.oup.com/ajrccm/article/209/1/24/8427573"
+    ],
+    "terli": [
+      "DailyMed: terlipressin prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354"
+    ],
+    "colchicine": [
+      "DailyMed: colchicine prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6adc880-5499-4691-93f3-27c87902d5fc"
+    ],
+    "sglt-label": [
+      "DailyMed: empagliflozin prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59ed43d9-b4e0-72a2-e063-6394a90a327d"
+    ],
+    "asco": [
+      "ASCO antiemetic guideline",
+      "https://doi.org/10.1200/JCO.20.01296"
+    ],
+    "oncourse": [
+      "Oncourse USMLE sample questions",
+      "https://getoncourse.ai/questions/us-medical-pg/"
+    ],
+    "af": [
+      "ACC/AHA/ACCP/HRS atrial fibrillation guideline",
+      "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
+    ],
+    "anemia": [
+      "KDIGO 2026 guideline on anemia in CKD",
+      "https://kdigo.org/wp-content/uploads/2026/01/KDIGO-2026-Anemia-in-CKD-Guideline-Executive-Summary.pdf"
+    ],
+    "amio": [
+      "DailyMed: amiodarone prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bac761ca-9467-49d9-b6fc-b57cd27ee5f7"
+    ],
+    "cinacalcet": [
+      "DailyMed: cinacalcet prescribing information",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=200390f2-7dad-4ecc-a086-c29e18525c01"
+    ],
+    "codeine-pk": [
+      "FDA: codeine sulfate prescribing information",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022402s017lbl.pdf"
+    ],
+    "sepsis3": [
+      "Third International Consensus Definitions for Sepsis and Septic Shock",
+      "https://jamanetwork.com/journals/jama/fullarticle/2492881"
+    ],
+    "leflu": [
+      "DailyMed: leflunomide prescribing information",
+      "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c358276a-610e-46da-b81a-95c837af205d"
+    ],
+    "repatha": [
+      "FDA: evolocumab prescribing information",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/125522s047lbl.pdf"
+    ],
+    "blood-pressure": [
+      "AHA/ACC 2025 high blood pressure guideline",
+      "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249"
+    ],
+    "aki": [
+      "KDIGO acute kidney injury guideline and staging",
+      "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf"
+    ]
+  },
+  "guides": {
+    "CV": {
+      "url": "/guides/cardiovascular.pdf",
+      "title": "Cardiovascular pharmacology and pathophysiology guide"
+    },
+    "RGU": {
+      "url": "/guides/midterm.pdf",
+      "title": "Respiratory, gastrointestinal and urinary midterm guide"
+    },
+    "sample": {
+      "url": "/guides/respiratory-sample.jpg",
+      "title": "Respiratory sample questions"
+    },
+    "sample01": {
+      "url": "/guides/sample-01.pdf",
+      "title": "Midterm question-style sample (PDF)"
+    }
+  }
+}

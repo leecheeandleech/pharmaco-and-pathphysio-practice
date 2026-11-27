@@ -1,0 +1,399 @@
+[
+  {
+    "id": "lip-01",
+    "type": "c",
+    "context": "An 18-year-old has tendon xanthomas and an LDL-C of 285 mg/dL. Fasting triglycerides are normal. Several first-degree relatives had premature coronary disease. One parent required treatment for very high LDL-C in early adulthood. Thyroid function and liver tests are normal, and urinalysis shows no major protein loss. The team interprets the isolated LDL phenotype together with the family pattern before attributing it to excess dietary triglyceride production.",
+    "prompt": "Which defect most often accounts for this phenotype?",
+    "options": {
+      "A": "Loss of intestinal NPC1L1 activity",
+      "B": "Lipoprotein lipase deficiency",
+      "C": "Excessive hepatic HDL uptake through SR-BI",
+      "D": "Loss of hepatic VLDL synthesis",
+      "E": "Reduced hepatic LDL receptor–mediated clearance"
+    },
+    "answer": "E",
+    "why": "Familial hypercholesterolemia generally reflects impaired LDL clearance through LDLR, APOB or PCSK9. Heterozygous LDLR dysfunction is a classic cause of tendon xanthomas and early ASCVD.",
+    "zh": "家族性高胆固醇血症常因 LDL 受体通路清除障碍，伴肌腱黄色瘤和早发 ASCVD。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-02",
+    "type": "c",
+    "context": "An 11-year-old has recurrent pancreatitis, eruptive xanthomas and a creamy layer above fasting plasma. Triglycerides are 2,900 mg/dL. The sample was drawn after an overnight fast, and similar results are documented between pancreatitis episodes. He has no poorly controlled diabetes or other obvious secondary trigger. A specialist considers a defect that prevents removal of large dietary lipoproteins even after enough time has passed for normal post-meal clearance.",
+    "prompt": "Which process is most likely impaired?",
+    "options": {
+      "A": "Cholesterol esterification in HDL via LCAT",
+      "B": "Intestinal uptake of sterols via NPC1L1",
+      "C": "Capillary lipolysis of triglyceride-rich chylomicrons",
+      "D": "Hepatic LDL uptake via LDLR",
+      "E": "Hepatic conversion of cholesterol to bile acids"
+    },
+    "answer": "C",
+    "why": "Familial chylomicronemia reflects severe failure of the LPL pathway. Chylomicrons persist even in fasting plasma and very high triglycerides increase pancreatitis risk.",
+    "zh": "LPL 通路严重受损使乳糜微粒空腹仍堆积，重度高甘油三酯可导致胰腺炎。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-03",
+    "type": "c",
+    "context": "A 52-year-old with palmar crease xanthomas has parallel elevations in total cholesterol and triglycerides. Genotyping shows apoE2 homozygosity and fractionation reveals remnant accumulation. The fasting specimen has substantial cholesterol and triglyceride elevations without an isolated LDL pattern. Family members have milder elevations and the patient has additional metabolic risk factors. The clinician reviews which steps normally clear particles after capillary lipolysis and relates the result to the pigment in the palmar creases.",
+    "prompt": "Which metabolic step is defective?",
+    "options": {
+      "A": "Intestinal lipoprotein assembly on apoB-48",
+      "B": "Hepatic uptake of chylomicron and VLDL remnants",
+      "C": "Synthesis of HDL apoA-I",
+      "D": "LPL-mediated hydrolysis of all chylomicrons from birth",
+      "E": "Renal excretion of LDL"
+    },
+    "answer": "B",
+    "why": "ApoE is a ligand for remnant clearance. In dysbetalipoproteinemia, apoE2 has impaired receptor binding and additional metabolic factors favor remnant buildup.",
+    "zh": "ApoE 参与残粒受体识别，ApoE2 结合障碍可使乳糜和 VLDL 残粒堆积。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-04",
+    "type": "c",
+    "context": "A teenager has orange tonsils and strikingly low HDL-C. Cholesterol accumulates in tissue macrophages. Other family members have normal routine lipid measurements. The patient also reports intermittent neuropathic symptoms and has mild hepatosplenomegaly. Initial tests suggest a defect in transferring cholesterol out of cells to an extracellular apolipoprotein acceptor, rather than a primary failure to clear circulating low-density particles.",
+    "prompt": "Which transporter is most likely defective?",
+    "options": {
+      "A": "NCC",
+      "B": "Hepatic LDLR",
+      "C": "NPC1L1",
+      "D": "ABCA1",
+      "E": "SR-BI as the only defect"
+    },
+    "answer": "D",
+    "why": "ABCA1 transfers cellular cholesterol and phospholipid onto lipid-poor apoA-I. Tangier disease disrupts this initial HDL formation step. LCAT deficiency impairs a subsequent esterification step.",
+    "zh": "Tangier 病中 ABCA1 缺陷使胆固醇无法有效外排到 apoA-I，HDL 形成受阻。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-05",
+    "type": "m",
+    "context": "",
+    "prompt": "Which apolipoprotein is the structural scaffold of intestinal chylomicrons?",
+    "options": {
+      "A": "ApoA-I",
+      "B": "ApoB-48",
+      "C": "ApoE",
+      "D": "ApoC-II",
+      "E": "ApoB-100"
+    },
+    "answer": "B",
+    "why": "Enterocytes assemble chylomicrons on apoB-48. Liver-derived VLDL and its IDL and LDL descendants contain apoB-100. ApoC-II activates LPL, and apoE supports remnant uptake.",
+    "zh": "乳糜微粒的结构蛋白是 apoB-48，肝源 VLDL 至 LDL 沿途保留 apoB-100。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-06",
+    "type": "c",
+    "context": "A patient with insulin resistance has triglycerides of 310 mg/dL, a near-goal LDL-C and a high apoB level. He has a prior ischemic event and reliable adherence to treatment. The repeat panel shows similar results despite stable glycemic control. The clinician wants to distinguish the cholesterol mass measured in LDL from the number of particles that may carry different amounts of cholesterol in the circulation.",
+    "prompt": "What does the apoB result add to the LDL-C measurement?",
+    "options": {
+      "A": "It measures LPL catalytic activity",
+      "B": "It measures the cholesterol mass carried in HDL",
+      "C": "It indicates a higher number of atherogenic lipoprotein particles",
+      "D": "It reflects the mass of cholesterol ester only in LDL",
+      "E": "It establishes impaired enteric fat absorption"
+    },
+    "answer": "C",
+    "why": "Each circulating atherogenic apoB particle carries one apoB molecule. Cholesterol-poor particles can be numerous even when the cholesterol mass measured in LDL-C appears modest.",
+    "zh": "apoB 反映致动脉粥样硬化颗粒数，可揭示 LDL-C 较低时的颗粒数负担。",
+    "ref": "lip",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-07",
+    "type": "m",
+    "context": "",
+    "prompt": "Which arterial-wall event directly generates a macrophage foam cell?",
+    "options": {
+      "A": "Insertion of collecting-duct aquaporins",
+      "B": "Excretion of HDL cholesterol in urine",
+      "C": "Lipolysis of chylomicrons in skeletal muscle capillaries",
+      "D": "Uptake of HDL by hepatocyte LDL receptors",
+      "E": "Uptake of modified retained apoB particles by scavenger receptors"
+    },
+    "answer": "E",
+    "why": "ApoB particles can bind intimal proteoglycans and undergo modification. Macrophage scavenger pathways internalize modified lipid, promoting foam-cell formation and inflammation.",
+    "zh": "含 apoB 颗粒滞留并发生修饰，经巨噬细胞清道夫受体摄取形成泡沫细胞。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-08",
+    "type": "c",
+    "context": "A patient is prescribed atorvastatin after myocardial infarction. Several weeks later the liver clears more plasma LDL. Measurements do not suggest that the principal response is reduced intestinal absorption. The patient asks how a drug acting in the liver can lower circulating LDL more than expected from reduced production alone. The pharmacist explains that hepatic cholesterol sensing also changes the machinery that removes particles from blood.",
+    "prompt": "Which sequence explains the increase in clearance?",
+    "options": {
+      "A": "Activation of HMG-CoA reductase followed by decreased cholesterol synthesis",
+      "B": "Direct activation of lipoprotein lipase followed by reduced VLDL hydrolysis",
+      "C": "Reduced hepatic cholesterol synthesis followed by increased LDL receptor expression",
+      "D": "Reduced intestinal cholesterol uptake followed by reduced hepatic LDL receptors",
+      "E": "Increased PCSK9 activity followed by increased LDL receptor recycling"
+    },
+    "answer": "C",
+    "why": "Statins competitively inhibit HMG-CoA reductase and reduce mevalonate formation. Lower intracellular hepatic cholesterol upregulates LDL receptors and increases plasma clearance.",
+    "zh": "他汀抑制 HMG-CoA 还原酶，肝内胆固醇降低后上调 LDLR。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-09",
+    "type": "c",
+    "context": "A man on simvastatin develops diffuse weakness and dark urine after a course of clarithromycin. Creatine kinase is 19,000 U/L. Urine dipstick detects blood but microscopy shows almost no red cells. Before the antibiotic, he had tolerated the same statin dose for months. There was no unusual exertion, trauma, or alcohol intake. Creatinine and potassium now rise along with the new muscle findings. The pharmacist looks for a recently altered elimination pathway rather than a direct interaction at the drug's cholesterol target.",
+    "prompt": "Which interaction precipitated the presentation?",
+    "options": {
+      "A": "Increased renal secretion lowered simvastatin exposure",
+      "B": "Bile acid binding increased simvastatin absorption",
+      "C": "Induction of CYP3A4 increased simvastatin exposure",
+      "D": "Inhibition of CYP3A4 increased simvastatin exposure",
+      "E": "NPC1L1 activation increased simvastatin clearance"
+    },
+    "answer": "D",
+    "why": "Clarithromycin inhibits CYP3A4, raising simvastatin exposure. The CK elevation and heme-positive urine with few red cells indicate rhabdomyolysis with myoglobinuria.",
+    "zh": "克拉霉素抑制 CYP3A4，使辛伐他汀暴露升高。高 CK 加尿潜血阳性、红细胞少提示肌红蛋白尿。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-10",
+    "type": "c",
+    "context": "Following acute coronary syndrome, a patient on a maximally tolerated statin receives an oral drug that selectively decreases sterol entry at the intestinal brush border. Follow-up shows a further fall in LDL-C without changing the statin dose. The patient had asked about an option that acts differently from a hepatic synthesis inhibitor. The prescriber distinguishes a selective transporter effect from a drug that binds bile acids in the intestinal lumen.",
+    "prompt": "Which target is inhibited?",
+    "options": {
+      "A": "Lipoprotein lipase",
+      "B": "NPC1L1",
+      "C": "HMG-CoA reductase",
+      "D": "PCSK9 mRNA",
+      "E": "PPARα"
+    },
+    "answer": "B",
+    "why": "Ezetimibe blocks NPC1L1-mediated cholesterol absorption. It complements statins, and the IMPROVE-IT trial measured clinical events after adding it to simvastatin following ACS.",
+    "zh": "依折麦布抑制肠刷状缘 NPC1L1，可在他汀基础上进一步降低 LDL-C。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-11",
+    "type": "c",
+    "context": "A patient with hypothyroidism begins a nonabsorbed LDL-lowering resin and subsequently develops constipation and loss of thyroid control. She takes levothyroxine at the same time each morning. TSH rises after several weeks despite reliable adherence, while the LDL-C response is as expected. She has no new thyroid diagnosis and had taken levothyroxine consistently before the resin was added. The pharmacist focuses on absorption timing and the fact that the new agent remains within the gut.",
+    "prompt": "Which mechanism best accounts for the treatment problem?",
+    "options": {
+      "A": "Accelerated hepatic levothyroxine metabolism through CYP3A4",
+      "B": "Direct inhibition of thyroid synthesis by HMG-CoA reductase blockade",
+      "C": "Binding of levothyroxine in the gastrointestinal tract",
+      "D": "Reduced TSH secretion from adipose HCAR2 activation",
+      "E": "Reduced thyroid hormone transport caused by PCSK9 binding"
+    },
+    "answer": "C",
+    "why": "Bile acid sequestrants can bind other oral drugs and impede their absorption. They increase fecal bile acid loss and can raise triglycerides while lowering LDL-C.",
+    "zh": "胆汁酸树脂可结合其他口服药，降低左甲状腺素吸收，亦可造成便秘或使甘油三酯升高。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-12",
+    "type": "c",
+    "context": "A patient taking an older lipid drug reports flushing after each dose and new gout flares. The clinician identifies activation of adipose HCAR2. The skin symptoms occur shortly after taking the tablet and are not accompanied by wheezing or facial edema. Glycemic control has also worsened. He has not changed his diuretic regimen. The team links these adverse effects to an agent whose possible lipid benefits need to be weighed against clinical outcome data.",
+    "prompt": "Which drug is responsible?",
+    "options": {
+      "A": "Evolocumab",
+      "B": "Fenofibrate",
+      "C": "Ezetimibe",
+      "D": "Colesevelam",
+      "E": "Niacin"
+    },
+    "answer": "E",
+    "why": "Niacin reduces adipose lipolysis through HCAR2 and can lower VLDL output. Prostaglandin-mediated flushing, hyperuricemia, dysglycemia, and hepatotoxicity are recognized risks.",
+    "zh": "烟酸可经 HCAR2 抑制脂解，前列腺素介导潮红，并可升高尿酸或血糖。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-13",
+    "type": "c",
+    "context": "A clinician treats severe fasting hypertriglyceridemia in a patient with functional LPL. Treatment increases fatty acid oxidation and improves clearance of triglyceride-rich particles. The fasting sample remains markedly elevated after a search for major secondary causes. She previously had pancreatitis associated with severe hypertriglyceridemia. A lipid specialist proposes a drug acting through transcriptional regulation rather than direct binding of a circulating protein or intestinal inhibition of cholesterol uptake.",
+    "prompt": "Which target is activated?",
+    "options": {
+      "A": "LDLR by direct receptor agonism",
+      "B": "HCAR2",
+      "C": "PPARα",
+      "D": "NPC1L1",
+      "E": "Acetyl-CoA carboxylase"
+    },
+    "answer": "C",
+    "why": "Fibrates activate PPARα. Increased LPL activity, reduced apoC-III and increased fatty acid oxidation help lower triglycerides. Gallstones and muscle toxicity are adverse effects to consider.",
+    "zh": "贝特类激动 PPARα，促进脂蛋白脂解及脂肪酸氧化，降低甘油三酯。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-14",
+    "type": "c",
+    "context": "A patient on a statin has severe hypertriglyceridemia and a fibrate is indicated. The prescriber avoids gemfibrozil because of its interaction with statins. He previously tolerated the current statin regimen and has normal baseline creatine kinase. The team is aiming to lower triglycerides while limiting additional treatment-related muscle toxicity. The pharmacist compares two fibrate choices and notes that they differ in their degree of interaction with statin handling.",
+    "prompt": "Which risk drives that choice?",
+    "options": {
+      "A": "Angioedema from overlapping bradykinin accumulation",
+      "B": "Myopathy and rhabdomyolysis from greater statin exposure",
+      "C": "Cyanide toxicity from impaired detoxification",
+      "D": "Ventricular torsades from additive IKr inhibition",
+      "E": "Excessive flares from sustained suppression of urate excretion"
+    },
+    "answer": "B",
+    "why": "Gemfibrozil interferes with transport or metabolism of several statins, increasing exposure and muscle injury risk. Fenofibrate generally has less interaction and still calls for renal and muscle assessment.",
+    "zh": "吉非贝齐可增加多种他汀暴露及横纹肌溶解风险，需考虑相互作用。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-15",
+    "type": "c",
+    "context": "A patient with established ASCVD remains above his LDL-C goal despite statin plus ezetimibe. A monoclonal antibody is added. Before considering the injection, the clinician checks adherence and confirms that the patient has residual LDL receptor function. After treatment, turnover studies would be expected to show enhanced hepatic LDL removal rather than direct destruction of circulating particles by the antibody. The question concerns how surface receptors are preserved.",
+    "prompt": "Which effect explains the resulting LDL-C fall?",
+    "options": {
+      "A": "Inhibition of LCAT",
+      "B": "Block of intestinal sterol uptake through NPC1L1",
+      "C": "Stimulation of adipose HCAR2",
+      "D": "Less PCSK9-mediated lysosomal degradation of hepatic LDL receptors",
+      "E": "Block of the HMG-CoA reductase active site"
+    },
+    "answer": "D",
+    "why": "Evolocumab and alirocumab bind extracellular PCSK9. More LDL receptors recycle to the cell surface, increasing LDL clearance. FOURIER is an example of a clinical outcomes trial with evolocumab.",
+    "zh": "PCSK9 单抗保护 LDL 受体免于降解，增加受体再循环和清除 LDL。",
+    "ref": "lip",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-16",
+    "type": "m",
+    "context": "",
+    "prompt": "Which injectable agent is a hepatocyte-targeted siRNA that reduces hepatic PCSK9 production?",
+    "options": {
+      "A": "Rosuvastatin",
+      "B": "Ezetimibe",
+      "C": "Inclisiran",
+      "D": "Evolocumab",
+      "E": "Alirocumab"
+    },
+    "answer": "C",
+    "why": "Inclisiran directs RNA interference against PCSK9 mRNA in hepatocytes. PCSK9 antibodies act on the circulating protein. The ORION-10 and ORION-11 trials primarily measured LDL-C lowering.",
+    "zh": "英克司兰在肝细胞内沉默 PCSK9 mRNA，区别于细胞外中和 PCSK9 的单抗。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-17",
+    "type": "c",
+    "context": "In a trial of adding niacin to statin therapy, HDL-C rises and triglycerides fall, but a prespecified cardiovascular composite occurs at similar rates in both arms. The trial enrolls people at high cardiovascular risk who are already receiving background therapy, and event ascertainment is similar in both groups. A reviewer claims that the laboratory improvements are sufficient evidence of clinical benefit. The team separates the measured biomarker changes from the prespecified clinical outcome.",
+    "prompt": "Which conclusion is supported?",
+    "options": {
+      "A": "The lipid changes did not establish an incremental clinical benefit in that trial",
+      "B": "The trial demonstrated cardiovascular benefit from lowering triglycerides to any level",
+      "C": "The HDL-C rise proves that mortality fell in the treatment arm",
+      "D": "Equal event rates establish that the treated lipid changes were absent",
+      "E": "The drug reduced LDL receptor activity and thereby prevented infarction"
+    },
+    "answer": "A",
+    "why": "AIM-HIGH illustrates that a biomarker response and a clinical endpoint answer different questions. The measured lipid changes support a pharmacologic effect, while the clinical comparison determines demonstrated benefit.",
+    "zh": "AIM-HIGH 中血脂指标改善并未转化为试验中可证实的额外临床获益。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-18",
+    "type": "c",
+    "context": "A patient takes rosuvastatin 20 mg daily. LDL-C falls from 162 to 74 mg/dL with good adherence. The two lipid panels were taken under similar conditions, and no other lipid drug was started. The clinician wants to use relative lowering from baseline rather than the absolute difference in mg/dL to describe the response to the prescribed intensity category.",
+    "prompt": "How is the reduction best described?",
+    "options": {
+      "A": "About 88%, consistent with that absolute LDL difference",
+      "B": "About 46%, consistent with a moderate-intensity response",
+      "C": "About 54%, consistent with a high-intensity response",
+      "D": "About 19%, consistent with a low-intensity response",
+      "E": "About 26%, consistent with a low-intensity response"
+    },
+    "answer": "C",
+    "why": "The relative reduction is (162 − 74)/162, about 54%. Rosuvastatin 20 to 40 mg and atorvastatin 40 to 80 mg are standard high-intensity regimens.",
+    "zh": "LDL-C 降幅应以基线作分母，本例约降 54%，符合高强度他汀反应。",
+    "ref": "lip",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-19",
+    "type": "c",
+    "context": "A patient with metabolic syndrome has high triglycerides, low HDL-C and discordantly high non-HDL-C. Several relatives show different combinations of elevated apoB-containing lipoproteins. The repeat panel is drawn after an overnight fast and does not indicate isolated chylomicron accumulation. There is central adiposity and persistent hyperglycemia. The clinician traces how increased substrate delivery from adipose tissue and altered hepatic lipid production can change the burden of triglyceride-rich particles.",
+    "prompt": "Which production change contributes most directly to the triglyceride pattern of insulin resistance?",
+    "options": {
+      "A": "Greater clearance of LDL by hepatic LDLR",
+      "B": "Increased hepatic VLDL secretion from greater fatty acid delivery and synthesis",
+      "C": "Failure of enterocytes to produce apoB-48",
+      "D": "Isolated overproduction of mature HDL",
+      "E": "Increased removal of VLDL remnants"
+    },
+    "answer": "B",
+    "why": "Insulin resistance increases fatty acid delivery to liver and promotes VLDL output. Lipolysis and remnant clearance also shape the phenotype. Non-HDL-C includes cholesterol in VLDL, remnants, LDL and other apoB particles.",
+    "zh": "胰岛素抵抗可增加肝 VLDL 输出，非 HDL-C 汇总含 apoB 颗粒所载胆固醇。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-20",
+    "type": "c",
+    "context": "A statin trial reports all-cause mortality of 12% with placebo and 8% with treatment over about five years.",
+    "prompt": "What is the approximate absolute risk reduction?",
+    "options": {
+      "A": "8 percentage points",
+      "B": "20 percentage points",
+      "C": "0.67 percentage points",
+      "D": "4 percentage points",
+      "E": "33 percentage points"
+    },
+    "answer": "D",
+    "why": "Subtract event rates to obtain an absolute difference of 4 percentage points. Dividing by the placebo rate would instead yield a relative reduction of roughly one third. The cardiovascular guide uses 4S to distinguish clinical outcomes from changes in lipid markers.",
+    "zh": "绝对风险降低为 12%−8%=4 个百分点；除以对照风险才是相对降幅。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-x01",
+    "type": "x-lip",
+    "context": "At the first lipid visit, a colleague argues that an LDL-C near 70 mg/dL gives a complete picture of atherogenic burden.",
+    "prompt": "Which calculation and interpretation best integrate the rest of the panel?",
+    "options": {
+      "A": "Non-HDL-C is 315 mg/dL, and high apoB confirms the patient has an LPL deficiency",
+      "B": "Non-HDL-C equals 72 mg/dL, and high apoB reflects increased bile acid uptake",
+      "C": "Non-HDL-C is 98 mg/dL, and apoB measures the fraction of HDL that has accepted cholesterol",
+      "D": "Non-HDL-C equals 35 mg/dL, and apoB mainly reflects apoA-I quantity",
+      "E": "Non-HDL-C is 135 mg/dL, and high apoB supports a substantial burden of LDL and triglyceride-rich atherogenic particles"
+    },
+    "answer": "E",
+    "why": "Non-HDL-C is total cholesterol minus HDL-C and includes cholesterol in LDL, remnant particles and other apoB lipoproteins. An elevated apoB suggests more atherogenic particles than the LDL-C alone conveys, especially when triglycerides are high.",
+    "zh": "非 HDL-C 为 170−35＝135 mg/dL。高甘油三酯时，apoB 可提示 LDL-C 单项未充分反映的致粥样硬化颗粒负荷。",
+    "ref": "lip",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "lip-x02",
+    "type": "x-lip",
+    "context": "At urgent review the team recognizes severe muscle breakdown with kidney injury. Both recent drug exposure and urine microscopy matter.",
+    "prompt": "Which causal chain most likely produced this episode?",
+    "options": {
+      "A": "Clarithromycin induces simvastatin metabolism and unmasks cholesterol deposition in the renal pelvis",
+      "B": "Clarithromycin inhibition of simvastatin metabolism increases muscle toxicity and releases myoglobin, contributing to tubular injury",
+      "C": "Clarithromycin reduces simvastatin exposure, and withdrawal releases excess CK directly from the liver",
+      "D": "Simvastatin inhibits glomerular eicosanoid production and causes hematuria through afferent constriction",
+      "E": "Macrolide treatment increases red-cell production and the urine dipstick detects intact erythrocytes"
+    },
+    "answer": "B",
+    "why": "Simvastatin is highly susceptible to substantial exposure increases during strong CYP3A4 inhibition. The severe CK rise and heme-positive urine with scant erythrocytes fit myoglobinuria. Additional pigment and volume-related injury can contribute to the creatinine rise.",
+    "zh": "克拉霉素抑制辛伐他汀代谢，暴露升高可致横纹肌溶解。可乐色尿伴尿潜血强阳性和少量红细胞提示肌红蛋白参与肾损伤。",
+    "ref": "lip",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "lip-x03",
+    "type": "x-lip",
+    "context": "After recovery and reassessment a lipid specialist uses the maximally tolerated regimen and discusses adding an antibody to get a larger LDL lowering effect. The targeted protein usually directs LDL receptors to destruction.",
+    "prompt": "Which action explains how this add-on improves LDL clearance?",
+    "options": {
+      "A": "Inhibiting PPARα increases LDL receptor transcription in the same way as a statin",
+      "B": "Blockading hepatic NPC1L1 increases LDL receptor degradation",
+      "C": "Activating HCAR2 increases receptor destruction via lysosomes",
+      "D": "Binding luminal bile acids directly removes LDL particles from blood",
+      "E": "Neutralizing circulating PCSK9 preserves hepatic LDL receptor recycling"
+    },
+    "answer": "E",
+    "why": "A PCSK9 antibody limits PCSK9-driven LDLR degradation. More receptors return to the hepatocyte surface and clear circulating LDL. The benefit and magnitude of lowering depend on the patient's risk and background therapy.",
+    "zh": "PCSK9 单抗阻止肝 LDL 受体被送往降解，增加受体再循环及 LDL 清除。",
+    "ref": "lip",
+    "subject": "pharmacology"
+  }
+]

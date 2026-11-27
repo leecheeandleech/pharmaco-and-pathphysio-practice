@@ -1,0 +1,167 @@
+{
+  "ms": {
+    "title": "Exertional dyspnea",
+    "context": "A 48-year-old woman with childhood rheumatic fever presents with breathlessness after walking one block and waking at night with a cough. Lung bases have crackles and the heart has an apical diastolic rumble. Echocardiography shows severe mitral stenosis, left atrial enlargement, reduced left ventricular filling and LVEF 62%. Hemoglobin and arterial oxygen saturation are normal. Her hands are cool and mixed venous oxygen saturation is low."
+  },
+  "gdmt": {
+    "title": "Heart failure follow-up",
+    "context": "A 62-year-old man with ischemic cardiomyopathy and stable NYHA class II symptoms returns after a recent hospitalization. LVEF is 29%. He takes lisinopril, metoprolol succinate and furosemide. His orthopnea resolved with diuresis and the jugular venous pressure is now normal. Blood pressure is 122/74 mm Hg, eGFR is 62 mL/min/1.73 m², and potassium is 4.3 mEq/L. He has no history of angioedema. His clinician reviews symptom-directed and outcome-directed therapy."
+  },
+  "ased": {
+    "title": "Wheeze in the emergency department",
+    "context": "A 10-year-old with asthma develops progressive wheeze after a viral illness. She speaks only in short phrases in the emergency department, uses accessory muscles and has diffuse expiratory wheeze. There is no urticaria, hypotension, focal chest finding or history of choking. Peak expiratory flow is markedly below her previous best. She is alert, and oxygen and cardiorespiratory monitoring are started while the team plans rapid and sustained treatment."
+  },
+  "asfu": {
+    "title": "Recurrent asthma exacerbations",
+    "context": "A 29-year-old with childhood asthma and perennial aeroallergen sensitization reports three steroid-requiring exacerbations in a year. The initial visit finds missed controller doses and difficulty coordinating inhaler actuation. Spacer teaching and a refill plan are introduced. Subsequent visits document good technique and adherence to high-dose inhaled corticosteroid plus an appropriate LABA, but exacerbations continue. The specialist reviews the chronology before considering treatment targeted to her inflammatory phenotype."
+  },
+  "trauma": {
+    "title": "Breathing after chest trauma",
+    "context": "A 37-year-old with blunt rib trauma and a traumatic pneumothorax is treated with pleural drainage. Because of pain and opioid exposure, he initially takes shallow breaths despite an adequate respiratory rate. The lung re-expands on imaging. Two days later, his breaths are deeper and serum carbon dioxide trends lower, but he develops fever, new bilateral opacities and worsening hypoxemia. The team compares the two phases rather than assigning one explanation to the entire admission."
+  },
+  "nsaidbleed": {
+    "title": "Melena after NSAID exposure",
+    "context": "A 71-year-old taking naproxen daily for osteoarthritis presents with tarry stool and lightheadedness. In the emergency department he is tachycardic and his hemoglobin has fallen. After hemodynamic stabilization, endoscopy shows a duodenal ulcer with an oozing vessel. He had no known chronic liver disease or prior variceal bleeding. A biopsy tests positive for Helicobacter pylori. The clinicians review the factors contributing to the lesion and how to reduce recurrence."
+  },
+  "portal": {
+    "title": "Melena and somnolence in cirrhosis",
+    "context": "A 54-year-old man with alcohol-related cirrhosis presents with melena, increasing abdominal girth and new somnolence. He previously needed drainage for ascites. Examination now shows splenomegaly, shifting dullness and bilateral asterixis, with no focal weakness. Platelets are 74,000/µL, serum albumin is 2.6 g/dL and ascitic albumin is 0.9 g/dL. Endoscopy identifies esophageal varices. The team separates the cause of ascites, the bleeding source and the change in mentation."
+  },
+  "abx": {
+    "title": "Reduced urine output during antibiotic therapy",
+    "context": "A 70-year-old man with a serious urinary infection receives gentamicin for eight days. Trimethoprim–sulfamethoxazole is added after cultures return. Over the next two days urine output falls and creatinine rises from 0.9 to 2.8 mg/dL. Potassium is 6.0 mEq/L and microscopy shows muddy brown casts. Ultrasound shows no hydronephrosis. Pressure has remained stable. The team compares drug effects on epithelial integrity with changes in solute handling."
+  },
+  "septic": {
+    "title": "Persistent hypoperfusion with infection",
+    "context": "A 64-year-old woman with bacterial pyelonephritis develops confusion, oliguria and lactate 4.0 mmol/L. After initial fluids and reassessment, mean arterial pressure is 56 mm Hg and her extremities are warm. The first echocardiogram does not show severe systolic dysfunction, and the team reassesses preload before giving more fluid. Antibiotics and source management are under way. Clinicians follow both the supported pressure and signs of tissue perfusion."
+  },
+  "influenza": {
+    "title": "Deterioration after influenza",
+    "context": "A 46-year-old admitted with influenza develops bilateral infiltrates, worsening hypoxemia and hypotension over two days. Echocardiography shows preserved left ventricular systolic function without raised filling pressure. Fluid administration is documented, but worsening oxygenation outpaces the initial change in volume balance. Urine output falls and creatinine rises. There is no baseline kidney disease. The team examines how the lung findings and kidney injury evolve as the infection and hemodynamics are treated."
+  },
+  "x-bp": {
+    "title": "Blood pressure despite three agents",
+    "context": "A 52-year-old woman is referred for systolic blood pressures of 160 to 174 mm Hg despite daily valsartan, amlodipine, and chlorthalidone at maximally tolerated doses. Her validated home cuff and 24-hour ambulatory study confirm sustained hypertension. Pharmacy records and a structured review support adherence. She denies NSAIDs, licorice, and stimulants. During a recent admission she had potassium 3.0 mEq/L and bicarbonate 31 mEq/L before potassium replacement. Creatinine is 0.9 mg/dL. There is no edema or orthostatic fall.\n\nPotassium is corrected and the hypertension clinic accounts for interfering drugs during testing. Plasma renin is suppressed and aldosterone remains inappropriately elevated on confirmatory testing. A subsequent study of adrenal venous samples supports bilateral aldosterone production.",
+    "extended": true
+  },
+  "x-diu": {
+    "title": "Congestion during a hospital stay",
+    "context": "A 71-year-old man with ischemic HFrEF takes oral furosemide and guideline-directed heart failure therapy. He presents after four days of painful leg edema, early satiety, and inability to sleep flat. His weight is 7 kg above baseline. Neck veins are distended, both lung bases have crackles, and ultrasonography shows pleural effusions. Blood pressure is 133/78 mm Hg and his hands are warm. Creatinine is 1.4 mg/dL, near baseline, and albumin is 3.8 g/dL. He has been taking naproxen daily since a fall and reports increasingly inconsistent urine output after each oral loop dose.\n\nNaproxen is stopped. The team starts supervised diuresis and measures weight, urine output, renal function, and electrolytes several times over the next two days.",
+    "extended": true
+  },
+  "x-pump": {
+    "title": "Exercise intolerance with preserved ejection fraction",
+    "context": "A 68-year-old woman with years of hypertension has exertional dyspnea and a dry cough when she lies flat. She can walk on level ground but stops halfway up one flight of stairs. She has no anemia or chronic lung disease. At rest she is in sinus rhythm at 68/min with blood pressure 148/82 mm Hg. Echocardiography shows a thick-walled left ventricle, normal regional contraction, and a left atrium that has enlarged compared with three years earlier. The left ventricular end-diastolic volume is 75 mL and end-systolic volume is 30 mL. There is no significant valve stenosis.\n\nShe undergoes exercise hemodynamic testing because resting filling pressures are close to the upper limit of normal. Several weeks later she is brought to hospital for rapid palpitations and worsening dyspnea.",
+    "extended": true
+  },
+  "x-hf": {
+    "title": "Rebuilding therapy after decompensation",
+    "context": "A 60-year-old man with a prior anterior infarction and LVEF 28% is admitted with orthopnea, elevated jugular venous pressure, and peripheral edema after missing medications during a gastrointestinal illness. He has no prior angioedema. After IV diuresis he can lie flat and his extremities are warm. Blood pressure is 119/73 mm Hg, heart rate 76/min in sinus rhythm, eGFR 48 mL/min/1.73 m², and potassium 4.3 mEq/L. His maintained medication list is lisinopril, metoprolol succinate, and scheduled oral furosemide. He has no diabetes.\n\nThe team is optimizing treatment before discharge. After the new regimen is established, he returns for reassessment with symptom scores and paired natriuretic peptide measurements.",
+    "extended": true
+  },
+  "x-ep": {
+    "title": "Presyncope and changing conduction intervals",
+    "context": "A 76-year-old man with long-standing hypertension presents with several weeks of presyncope on stairs. He takes metoprolol for coronary disease and recently began verapamil after a self-limited supraventricular tachycardia. At triage he is comfortable at rest with a regular atrial rate around 74/min. There is no acute ischemia by symptoms or serial high-sensitivity troponins. Potassium, magnesium, and thyroid tests are normal. An ECG six months earlier showed sinus rhythm with PR 180 ms and QRS 100 ms.\n\nBoth AV nodal drugs are withheld under monitoring. A second episode of presyncope is captured the following day during supervised ambulation, after the overt resting bradycardia has improved. The electrophysiology team compares timing and morphology across the tracings.",
+    "extended": true
+  },
+  "x-rh": {
+    "title": "A rhythm changes during observation",
+    "context": "A 67-year-old woman with prior myocardial infarction and LVEF 35% is admitted for recurrent symptomatic atrial fibrillation. Three months earlier her creatinine clearance was 62 mL/min. During this admission it is 32 mL/min after several days of diarrhea. She takes furosemide, and admission potassium is 3.2 mEq/L and magnesium is 1.5 mg/dL. Before a complete medication and electrolyte review, an order for dofetilide is carried over from a previous admission. Baseline QRS is 104 ms; it remains near 105 ms while QTc increases from 445 to 574 ms after drug exposure.\n\nThe care team stops the drug and corrects the electrolyte deficits. While she remains on monitored observation, several runs of wide-complex tachycardia occur after a long pause.",
+    "extended": true
+  },
+  "x-lip": {
+    "title": "Lipid follow-up after a coronary event",
+    "context": "A 56-year-old woman with diabetes had a non-ST-elevation myocardial infarction six months ago. On simvastatin she has LDL-C 72 mg/dL, HDL-C 35 mg/dL, total cholesterol 170 mg/dL, and triglycerides 315 mg/dL. The laboratory reports apoB above its secondary-prevention target. Her weight and glycemic control have not changed substantially since that measurement. At a later urgent-care visit, clarithromycin is started for a respiratory infection without a full medication reconciliation.\n\nFive days after starting clarithromycin she reports difficulty rising from a chair, muscle pain, and cola-colored urine. Creatine kinase is 14,600 U/L, potassium is 5.7 mEq/L and creatinine has doubled from baseline. Urine dipstick is strongly positive for blood with very few intact erythrocytes.",
+    "extended": true
+  },
+  "x-ang": {
+    "title": "Two patterns of chest discomfort",
+    "context": "A 58-year-old man with known atherosclerotic coronary disease describes two patterns of chest pain. For years, a pressure-like discomfort when climbing steep hills resolved with rest. Over the past month he has also been awakened near 4 a.m. by several minutes of chest tightness. A recording during one nocturnal episode shows transient inferior ST elevation. Troponins do not show a rise or fall. Catheterization identifies a stable moderate fixed lesion and, at a separate site, a transient severe narrowing that resolves after intracoronary nitrate. His resting pulse is 48/min, PR interval is 235 ms, and blood pressure is 135/75 mm Hg.\n\nHis medications include propranolol for tremor. The team discusses preventive treatment and reviews how vasodilators can affect coronary perfusion as well as ventricular workload.",
+    "extended": true
+  },
+  "x-iri": {
+    "title": "A patent artery after emergency reperfusion",
+    "context": "A 61-year-old man arrives 2.5 hours after the onset of an anterior ST-elevation myocardial infarction. A proximal LAD occlusion is opened at PCI. The operator sees brisk flow in the epicardial vessel, but the myocardial blush is weak and ST elevation improves only slightly in the first hour. Ventricular premature beats appear despite normal potassium and magnesium. There is no evidence of recurrent epicardial occlusion.\n\nSerial imaging is obtained because wall motion remains impaired. On day 2 an early perfusion series still shows poor subendocardial contrast penetration. By day 5 the perfusion deficit is much smaller. Adjacent myocardium that is viable and fully perfused initially remains hypokinetic. Follow-up echocardiography shows that the latter segment's contractile function recovers.",
+    "extended": true
+  },
+  "x-cvi": {
+    "title": "Medication changes before an ECG alarm",
+    "context": "A 74-year-old man with HFrEF and permanent atrial fibrillation has done well for months on carvedilol, digoxin, furosemide, and sacubitril–valsartan. A clinician unfamiliar with the regimen prescribes verapamil when the resting ventricular response briefly reaches 115/min during an illness. At that time creatinine is 1.3 mg/dL, digoxin is within his usual range, and potassium is 4.1 mEq/L. He has no pacemaker. The following week he reports fatigue, nausea, blurred yellow vision, and episodes of near-syncope.\n\nReconciliation shows that he also doubled his oral loop diuretic for ankle swelling. His new creatinine is 1.7 mg/dL, potassium 2.9 mEq/L, and magnesium 1.3 mg/dL. The ECG shows slow ventricular response with frequent ectopic beats.",
+    "extended": true
+  },
+  "x-inf": {
+    "title": "Tinnitus during a painful illness",
+    "context": "A 63-year-old man with stage 3 CKD takes low-dose aspirin after a prior myocardial infarction. Over four days of fever, knee pain, and poor oral intake he has also used an extra-strength aspirin product for pain and a bismuth subsalicylate product for diarrhea. He arrives with severe nausea, ringing in both ears, rapid breathing, and mild confusion. He has no focal lung findings, and chest radiography shows no infiltrates. His arterial pH is 7.46, PaCO₂ 19 mm Hg, and bicarbonate 13 mEq/L. Sodium is 139 mEq/L and chloride is 104 mEq/L. Creatinine has risen from 1.5 to 2.1 mg/dL.\n\nThe emergency team checks a salicylate concentration and repeats measurements because the history suggests exposures over several days.",
+    "extended": true
+  },
+  "x-ra": {
+    "title": "Inflammatory arthritis with a new cytopenia",
+    "context": "A 47-year-old woman with seropositive rheumatoid arthritis has persistent morning stiffness, swollen metacarpophalangeal joints, and new marginal erosions despite intermittent naproxen. Weekly oral methotrexate with folic acid is added. Baseline blood counts are normal and eGFR is 66 mL/min/1.73 m². Several months later the joint examination has improved, but a new clinician prescribes trimethoprim–sulfamethoxazole for urinary symptoms while she has poor intake. She confirms that she took methotrexate weekly as instructed.\n\nA week later she develops painful oral ulcers, fever, and bruising. The absolute neutrophil count and platelets have both fallen sharply, and creatinine is above baseline. After recovery from this episode, the rheumatology team reassesses the next disease-modifying regimen.",
+    "extended": true
+  },
+  "x-as": {
+    "title": "Persistent tachypnea after wheeze improves",
+    "context": "A 24-year-old woman with asthma and atopic dermatitis presents after two days of viral upper respiratory symptoms. In the past year she has needed three oral steroid courses. She uses inhaled budesonide–formoterol consistently, and pharmacy refill data and observed technique have been reviewed. In the emergency department she speaks only a few words at a time, uses accessory muscles, and has diffuse wheezing. Respiratory rate is 35/min, SpO₂ 90% on room air, and peak flow is 32% of her personal best. Initial venous lactate is 1.6 mmol/L. She is alert and her blood pressure is 126/80 mm Hg.\n\nShe receives oxygen and acute therapy and is monitored closely. After discharge, a specialist reviews recurrent exacerbations and persistent evidence of type 2 inflammation despite optimized inhaled care.",
+    "extended": true
+  },
+  "x-cou": {
+    "title": "Cough after a change in sputum",
+    "context": "A 28-year-old man with cystic fibrosis has bronchiectasis and normally performs airway clearance twice daily. Over a week his sputum becomes thicker and more abundant. He can begin a cough, but often fails to bring the deep secretions up. His vital signs are stable, and a cough sometimes interrupts his sleep. He buys a nighttime cough preparation containing codeine and notices that he coughs less, feels sedated, and clears even less sputum in the morning. He has no wheeze immediately after the dose.\n\nA respiratory therapist reassesses clearance technique. The clinician reviews medications that change sputum composition separately from those that inhibit the cough reflex and discusses an inhaled enzyme commonly used for CF secretions.",
+    "extended": true
+  },
+  "x-hyp": {
+    "title": "Is oxygen delivery adequate after initial treatment?",
+    "context": "A 66-year-old man presents after several days of melena with exertional dyspnea, lightheadedness, and cold hands. He has ischemic cardiomyopathy and takes a beta blocker, so the initial heart rate is only 86/min despite low perfusion. There are no focal lung findings. Pulse oximetry is 99%, PaO₂ is 100 mm Hg on room air, and laboratory arterial saturation is 0.99. Hemoglobin is 6.5 g/dL. Bedside hemodynamic assessment estimates a cardiac output of 3.0 L/min. Lactate is 4.8 mmol/L and mixed venous saturation is low.\n\nAfter hemostasis and resuscitation, arterial blood gas oxygen tension is essentially unchanged. The team reassesses oxygen content, systemic delivery, and whether clearance of lactate is tracking the clinical response.",
+    "extended": true
+  },
+  "x-resp": {
+    "title": "Changing gas exchange during a COPD admission",
+    "context": "A 69-year-old man with emphysema and chronic CO₂ retention presents with increased sputum, wheeze, and work of breathing. Two weeks earlier, while clinically stable and breathing room air, arterial pH was 7.37, PaCO₂ 56 mm Hg, and bicarbonate 31 mEq/L. On arrival he is awake and able to clear secretions. At FiO₂ 0.28 his pH is 7.27, PaCO₂ 77 mm Hg, bicarbonate 34 mEq/L, and PaO₂ 60 mm Hg. Blood pressure is preserved. The initial radiograph shows hyperinflation without a clear lobar opacity.\n\nHe is treated for an exacerbation and his initial ventilatory acidosis improves. Two days later he has fever, new right lower lobe consolidation and a greater oxygen requirement despite improving carbon dioxide clearance.",
+    "extended": true
+  },
+  "x-acid": {
+    "title": "Protecting the stomach after two acute events",
+    "context": "A 64-year-old woman had a coronary stent placed five weeks ago and takes aspirin and clopidogrel. She recently began naproxen for knee pain. She is admitted with melena and symptomatic anemia. Endoscopy identifies a duodenal ulcer with a visible vessel, which is treated successfully. Gastroenterology and cardiology coordinate antiplatelet management. The medication history includes clarithromycin exposure for sinusitis twice during the past year. Her biopsy tests positive for Helicobacter pylori, and no susceptibility testing is available.\n\nAfter endoscopic hemostasis and initial high-dose acid suppression, she is due for an eradication regimen and follow-up. The outpatient medication review needs to account for the ulcer, the recent coronary intervention, and accurate confirmation that the infection has cleared.",
+    "extended": true
+  },
+  "x-gi": {
+    "title": "Nausea during chemotherapy and poor oral intake",
+    "context": "A 57-year-old woman receiving cisplatin-based therapy develops nausea within hours of her first infusion and again about two days later. A prior regimen containing only a 5-HT₃ antagonist helped more in the first few hours than on days 2–3. She also has type 2 diabetes with documented delayed gastric emptying, and normally reports early satiety and vomiting of retained food long after meals. Endoscopy excluded a mechanical obstruction. During the current cycle she has potassium 3.1 mEq/L, magnesium 1.4 mg/dL, and QTc 495 ms. Her care team needs to distinguish anticipatory, chemotherapy-related and gastric emptying mechanisms while accounting for treatment risk.\n\nThe team corrects electrolytes and reviews the preventive regimen with oncology before the next cycle.",
+    "extended": true
+  },
+  "x-liv": {
+    "title": "Somnolence during ascites treatment",
+    "context": "A 59-year-old man with cirrhosis and a prior episode of overt hepatic encephalopathy is admitted after family notices day–night reversal, slowed speech and increasing confusion. Over the preceding week he substantially increased furosemide on his own because of abdominal distention, and he has had no bowel movement for three days. He has asterixis, a soft abdomen, peripheral edema, and no focal neurologic findings. Sodium is 137 mEq/L, potassium 2.8 mEq/L, bicarbonate 34 mEq/L, and glucose 101 mg/dL. Oxygenation is adequate. There is no evidence of active bleeding, and diagnostic paracentesis does not support spontaneous bacterial peritonitis.\n\nThe team treats likely precipitants and starts directed therapy for the change in mental status. He has had similar episodes when medication adherence was poor.",
+    "extended": true
+  },
+  "x-lcase": {
+    "title": "Jaundice before and after drainage",
+    "context": "A 62-year-old woman presents with right upper quadrant pain, jaundice, tea-colored urine, and pale stools. On day 1 ALT is 126 U/L (ULN 42), ALP 540 U/L (ULN 120), total bilirubin 9.0 mg/dL, and direct bilirubin 7.7 mg/dL. INR is 1.1 and albumin 3.8 g/dL. Ultrasound shows a dilated common bile duct and MRCP confirms a distal stone. ERCP removes the stone and confirms bile drainage. The pain and stool color improve.\n\nBy day 4 total bilirubin is 6.8 mg/dL and direct bilirubin is 3.7 mg/dL. Hemoglobin has fallen from 12.1 to 8.9 g/dL. Examination shows no visible bleeding. The team reviews both the fractionated bilirubin and the new anemia before ordering more imaging.",
+    "extended": true
+  },
+  "x-aki": {
+    "title": "Persisting oliguria after volume restoration",
+    "context": "A 72-year-old man with albuminuric CKD and HFrEF takes losartan and torsemide. His baseline creatinine is 1.35 mg/dL. After three days of profuse diarrhea and poor intake, he has taken ibuprofen repeatedly for back pain. At triage he is orthostatic and his mucosa is dry. There are no crackles, neck veins are flat, and urine sediment is initially bland. Creatinine is now 2.1 mg/dL. He receives carefully reassessed volume replacement and the contributing medications are reviewed.\n\nThe next day blood pressure and capillary refill improve, but urine output stays low. A diuretic is given later when pulmonary congestion develops. The repeat urine sediment and subsequent electrolyte course become important because serum creatinine continues to rise.",
+    "extended": true
+  },
+  "x-ckd": {
+    "title": "Albuminuria, medication changes and a new acidosis",
+    "context": "A 58-year-old man with type 2 diabetes has a combined creatinine–cystatin C eGFR of 49 mL/min/1.73 m² and urine albumin-to-creatinine ratio of 720 mg/g on repeated testing over four months. Serum potassium is 4.0 mEq/L. Losartan is started and titrated after reviewing all other drugs. At two weeks his blood pressure is better, albuminuria is lower, and creatinine rises from 1.30 to 1.54 mg/dL with potassium 4.3 mEq/L. He has no orthostasis, recent contrast exposure or NSAID use. He subsequently starts empagliflozin at a planned review.\n\nSeveral months later he presents after poor oral intake following surgery. He has persistent nausea and deep, frequent respirations despite a glucose of 167 mg/dL. The inpatient medication administration record shows empagliflozin continued until admission.",
+    "extended": true
+  },
+  "x-shock": {
+    "title": "Two episodes of postoperative circulatory failure",
+    "context": "A 65-year-old man is monitored after cardiac surgery. During the first postoperative hour, brisk bloody output from the surgical drain accompanies cool skin, a narrowing pulse pressure and low urine output. His MAP remains near 70 mm Hg. Cardiac output is low, and filling pressures are low. Bleeding is controlled and units of blood and fluid are administered under hemodynamic guidance. Perfusion and filling pressures initially improve.\n\nSeveral hours later he becomes hypotensive again. Drain output has abruptly diminished, central venous pressure has risen from 5 to 18 mm Hg, and the cardiac output is falling. Echocardiography now shows a loculated pericardial collection with right atrial compression and impaired filling. The team treats the new finding promptly and continues to monitor tissue perfusion after MAP improves.",
+    "extended": true
+  },
+  "x-sepsis": {
+    "title": "Ongoing shock with a drainage target",
+    "context": "A 71-year-old woman with diabetes presents with fever, jaundice, right upper quadrant pain, confusion, and oliguria. Imaging shows a stone obstructing the common bile duct. Blood cultures are drawn and empiric antibiotics are started. After initial fluids she remains warm with MAP 56 mm Hg and lactate 4.6 mmol/L. A passive leg raise produces little change in measured stroke volume. Echocardiography shows a hyperdynamic left ventricle without evidence of tamponade. The team starts norepinephrine, and pressure increases, although urine output and peripheral refill still need reassessment.\n\nThe receiving center can perform urgent biliary drainage. Over the following hours, platelet counts and fibrinogen fall, and bruising develops around invasive lines. The ICU team tracks these changes against the increasing level of support.",
+    "extended": true
+  },
+  "x-mix": {
+    "title": "Weakness after a new prescription",
+    "context": "A 69-year-old man with stage 3b CKD, coronary disease, and gout has been taking colchicine prophylaxis and atorvastatin for several months. He recently completed treatment for a bleeding peptic ulcer. An urgent-care clinician prescribes clarithromycin for a respiratory infection and asks him to continue his other medicines. Five days later he develops severe diarrhea, abdominal discomfort, and difficulty climbing stairs. Creatine kinase is 4,100 U/L, creatinine is 2.8 mg/dL from a baseline of 1.7, and both neutrophils and platelets are newly low. Urine dipstick shows heme with almost no erythrocytes on microscopy.\n\nAfter treatment of the acute illness, he develops a separate, painful monoarticular flare. Synovial fluid contains monosodium urate crystals and the team excludes joint infection before addressing this new pain.",
+    "extended": true
+  }
+}

@@ -1,0 +1,351 @@
+[
+  {
+    "id": "hf-01",
+    "type": "gdmt",
+    "context": "",
+    "prompt": "The clinician replaces lisinopril with sacubitril–valsartan. Which timing minimizes the risk of angioedema?",
+    "options": {
+      "A": "Start immediately after the last lisinopril dose",
+      "B": "Wait until the patient no longer needs any loop diuretic",
+      "C": "Wait at least 36 hours after the last lisinopril dose",
+      "D": "Overlap both drugs for 36 hours",
+      "E": "Wait at least 36 hours after the last metoprolol dose"
+    },
+    "answer": "C",
+    "why": "ACE and neprilysin both participate in bradykinin breakdown. Allowing an ACE inhibitor washout reduces overlapping inhibition. Valsartan supplies AT1 blockade in the new combination.",
+    "zh": "ACE 抑制剂与 ARNI 间隔至少 36 小时，以减少缓激肽相关血管性水肿。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-02",
+    "type": "gdmt",
+    "context": "",
+    "prompt": "Which added drug blocks the actions of aldosterone on sodium handling and myocardial fibrosis?",
+    "options": {
+      "A": "Spironolactone",
+      "B": "Amiloride",
+      "C": "Tolvaptan",
+      "D": "Ivabradine",
+      "E": "Dapagliflozin"
+    },
+    "answer": "A",
+    "why": "Spironolactone antagonizes the mineralocorticoid receptor, limiting sodium retention and adverse remodeling. The baseline potassium and renal function allow consideration with ongoing monitoring.",
+    "zh": "螺内酯阻断 MR，减少潴钠与纤维化，并须监测血钾及肾功能。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-03-r2",
+    "type": "gdmt",
+    "context": "",
+    "prompt": "Which drug–mechanism pair best explains the brisk natriuresis in the first hours of treatment?",
+    "options": {
+      "A": "Lisinopril reduces angiotensin II-mediated arteriolar constriction",
+      "B": "Metoprolol succinate promotes reverse ventricular remodeling",
+      "C": "Lisinopril reduces aldosterone-mediated distal sodium reabsorption",
+      "D": "Furosemide reduces collecting-duct water permeability through direct V₂ blockade",
+      "E": "Furosemide increases sodium and water excretion by inhibiting NKCC2"
+    },
+    "answer": "E",
+    "why": "Furosemide inhibits NKCC2, increasing sodium and water excretion and lowering filling pressures. The resolution of orthopnea and jugular venous distension reflects decongestion. Lisinopril and metoprolol succinate serve important outcome-directed roles in HFrEF. The loop dose is adjusted to congestion and monitored for effects on electrolytes, kidney function and perfusion.",
+    "zh": "呋塞米抑制 NKCC2，排钠利尿、降低充盈压，缓解端坐呼吸和静脉淤血。它主要用于去充血，ACEI 和循证 β 阻滞剂承担改善长期结局的作用。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-04",
+    "type": "c",
+    "context": "A stable euvolemic patient with newly recognized HFrEF has a heart rate of 88/min and no contraindication to beta blockade. He has recovered from an earlier admission and is no longer receiving IV vasoactive therapy. There are no rales, peripheral edema, or signs of poor perfusion today. The clinician is choosing a beta blocker to initiate after stabilization with the aim of improving outcomes over months and years.",
+    "prompt": "Which drug is supported for long-term outcome improvement?",
+    "options": {
+      "A": "Propranolol",
+      "B": "Carvedilol",
+      "C": "Esmolol",
+      "D": "Pindolol",
+      "E": "Sotalol"
+    },
+    "answer": "B",
+    "why": "Carvedilol, bisoprolol and sustained-release metoprolol succinate have outcome evidence in stable HFrEF. Initiate and titrate as tolerated after hemodynamic stabilization. Carvedilol also blocks α1.",
+    "zh": "稳定 HFrEF 可使用有结局证据的 β 阻断剂，休克或明显失代偿时须先稳定。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-05",
+    "type": "c",
+    "context": "A patient with symptomatic chronic HFrEF, LVEF 29%, and sinus rhythm at 83/min remains symptomatic despite optimized therapy including the maximum tolerated evidence-based beta blocker. He is euvolemic on his maintenance regimen, has had an admission for worsening symptoms, and remains in sinus rhythm on ambulatory monitoring. Increasing the beta blocker further caused symptomatic hypotension. The team is considering a way to lower sinus rate through a different target without increasing beta blockade.",
+    "prompt": "Which drug slows sinus discharge by inhibiting the funny current?",
+    "options": {
+      "A": "Milrinone",
+      "B": "Digoxin",
+      "C": "Verapamil",
+      "D": "Dofetilide",
+      "E": "Ivabradine"
+    },
+    "answer": "E",
+    "why": "Ivabradine blocks the HCN-mediated If current in the sinus node. It can reduce HF hospitalizations in selected patients and may cause bradycardia, visual brightness phenomena, or atrial fibrillation.",
+    "zh": "伊伐布雷定抑制窦房结 If，在特定窦性心律 HFrEF 患者减慢心率。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-06",
+    "type": "c",
+    "context": "A patient with symptomatic HFrEF cannot take an ARNI, ACE inhibitor, or ARB because of recurrent marked worsening of renal function with these therapies. The treatment team has confirmed that previous renal deterioration repeatedly followed attempts at these therapies and is reviewing alternatives. Pressure is sufficient for cautious vasodilation and there is chronic congestion. They want separate agents that reduce resistance at the arterial end and filling pressure at the venous end.",
+    "prompt": "Which drug pair offers complementary arterial and venous unloading?",
+    "options": {
+      "A": "Digoxin and dobutamine",
+      "B": "Verapamil and diltiazem",
+      "C": "Acetazolamide and tolvaptan",
+      "D": "Amlodipine and nifedipine",
+      "E": "Hydralazine and isosorbide dinitrate"
+    },
+    "answer": "E",
+    "why": "Hydralazine lowers arteriolar resistance. Isosorbide dinitrate increases venous capacitance and lowers filling pressure. This pair has a role in selected patients with HFrEF.",
+    "zh": "肼屈嗪降后负荷，硝酸异山梨酯降前负荷，可用于特定 HFrEF 患者。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-07",
+    "type": "c",
+    "context": "A hospitalized patient with decompensated HFrEF is warm and has elevated JVP, orthopnea and edema. His blood pressure is preserved. His weight is 5 kg above the most recent stable measurement and lung ultrasound shows bilateral B lines. He makes urine and the creatinine is near baseline. There is no indication of current hypotensive shock. The immediate goal is to relieve pulmonary and systemic fluid overload during hospitalization.",
+    "prompt": "Which intervention most directly treats the present congestion?",
+    "options": {
+      "A": "Continuous oral milrinone",
+      "B": "IV loop diuretic",
+      "C": "Rapid isotonic fluid bolus",
+      "D": "IV dobutamine",
+      "E": "Oral flecainide"
+    },
+    "answer": "B",
+    "why": "IV loop therapy increases natriuresis and lowers filling pressure in a congested, adequately perfused patient. Inotropic support addresses selected states with low output and organ hypoperfusion.",
+    "zh": "暖湿表型主要先减充血，可用静脉袢利尿剂。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which intracellular ion concentration rises first when therapeutic digoxin inhibits myocardial Na⁺/K⁺-ATPase?",
+    "options": {
+      "A": "Inhibition of sarcoplasmic reticulum calcium release",
+      "B": "Increased forward calcium extrusion via NCX",
+      "C": "Increased intracellular sodium",
+      "D": "Direct activation of β1 receptors",
+      "E": "Decreased intracellular sodium"
+    },
+    "answer": "C",
+    "why": "Pump inhibition increases intracellular sodium and weakens the gradient driving forward NCX calcium extrusion. Increased calcium availability and SR loading strengthen contraction.",
+    "zh": "地高辛升高胞内钠，降低 NCX 排钙驱动力，使钙储备和收缩力增加。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-09",
+    "type": "c",
+    "context": "A patient with atrial fibrillation without preexcitation and systolic heart failure receives digoxin. Resting ventricular rate decreases while atrial fibrillation persists. Before treatment the ventricular rate was 118/min at rest and the rhythm had no features of an accessory pathway. After treatment the resting rate falls to 83/min, but no consistent atrial P waves return, and the rate still increases more substantially with activity. The team localizes the effect.",
+    "prompt": "Which change explains the rate response?",
+    "options": {
+      "A": "Selective inhibition of ventricular IKr",
+      "B": "Shortened AV nodal refractory period",
+      "C": "Increased vagal effect on AV nodal conduction and refractoriness",
+      "D": "Block of HCN-mediated sinus automaticity",
+      "E": "Termination of atrial reentry by a fast sodium channel blocker"
+    },
+    "answer": "C",
+    "why": "Digoxin increases vagal action at the AV node, slowing conduction and increasing nodal refractoriness. Rate control at rest can exceed its effect during adrenergic exercise.",
+    "zh": "地高辛以增强迷走作用减慢房室结传导，可降低静息房颤心室率。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-10",
+    "type": "c",
+    "context": "A patient taking digoxin has a loop diuretic dose increase for edema. A week later he has nausea, yellow-green visual changes, and ventricular ectopy. Potassium is 2.8 mEq/L. Kidney function and medication adherence had previously been stable. The ECG now shows a slow conducted rhythm interrupted by premature ventricular beats. The prescribing team notes that the electrolyte change can increase myocardial responsiveness to the same glycoside exposure, even before considering any change in serum drug level.",
+    "prompt": "Why did the electrolyte change increase susceptibility to toxicity?",
+    "options": {
+      "A": "Reduced potassium prevents triggered activity from calcium overload",
+      "B": "Less extracellular potassium competes with digoxin for binding to Na⁺/K⁺-ATPase",
+      "C": "Hypokalemia directly increases renal digoxin secretion",
+      "D": "Hypokalemia blocks digoxin absorption at intestinal P-glycoprotein",
+      "E": "Less extracellular potassium prevents digoxin binding to the sodium pump"
+    },
+    "answer": "B",
+    "why": "Potassium competes with digoxin at the pump. Low potassium can amplify the drug's effect, including calcium-dependent triggered activity alongside nodal slowing.",
+    "zh": "低钾时钾对地高辛结合泵的竞争减弱，增加毒性和室性触发活动。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-11",
+    "type": "c",
+    "context": "A patient with an acute large digoxin ingestion has high-grade AV block, hemodynamic instability, and hyperkalemia. The exposure is confirmed during emergency evaluation, and the patient's rhythm deteriorates while vascular access is established. Monitoring shows a rising potassium concentration and evidence of severe pump inhibition. Supportive measures are underway. The clinician wants a treatment that binds the circulating glycoside itself.",
+    "prompt": "Which treatment directly neutralizes the offending drug?",
+    "options": {
+      "A": "Naloxone",
+      "B": "Flumazenil",
+      "C": "Glucagon",
+      "D": "Digoxin-specific antibody fragments",
+      "E": "Protamine sulfate"
+    },
+    "answer": "D",
+    "why": "Digoxin immune Fab binds circulating digoxin and promotes redistribution away from tissue binding sites. Severe acute pump inhibition can cause extracellular potassium accumulation.",
+    "zh": "重度急性地高辛中毒可高钾，地高辛免疫 Fab 可结合并中和药物。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-12",
+    "type": "c",
+    "context": "An elderly patient with declining eGFR develops atrial tachycardia with several nonconducted atrial impulses and frequent ventricular premature beats while on a cardiac glycoside. The ECG shows both new atrial impulse formation and intermittent failure of those impulses to reach the ventricles. Potassium is near baseline and no new beta blocker was prescribed. The patient has noticed nausea. The clinician considers whether a single drug action on two cardiac processes can explain both rhythm features.",
+    "prompt": "Which paired effects best explain this pattern?",
+    "options": {
+      "A": "Ventricular potassium channel block with improved AV conduction",
+      "B": "Reduced intracellular calcium and enhanced AV conduction",
+      "C": "Isolated sinus slowing and shortened AV refractoriness",
+      "D": "Reduced automaticity in all myocardial tissues with unchanged AV conduction",
+      "E": "Calcium-triggered ectopy and depressed AV conduction"
+    },
+    "answer": "E",
+    "why": "Digoxin toxicity can simultaneously promote delayed afterdepolarizations from calcium overload and depress nodal conduction. Renal impairment raises digoxin exposure.",
+    "zh": "地高辛毒性可同时增加异位冲动并抑制房室传导，肾功能下降会增加暴露量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-13",
+    "type": "c",
+    "context": "A patient with acute pump failure has cool limbs, low output, very high filling pressures and tenuous blood pressure. An IV agent increases contractility within minutes through direct β1 stimulation. The team has evaluated preload and does not expect additional crystalloid to restore forward flow. They monitor for an increase in heart rate or ventricular ectopy. The selected infusion acts on an adrenergic receptor rather than blocking phosphodiesterase, and is used as short-term support while the cause of the pump failure is treated.",
+    "prompt": "Which drug was used?",
+    "options": {
+      "A": "Milrinone",
+      "B": "Phenylephrine",
+      "C": "Nitroprusside",
+      "D": "Levosimendan",
+      "E": "Dobutamine"
+    },
+    "answer": "E",
+    "why": "Dobutamine increases cardiac cAMP and calcium current chiefly through β1 activation. Tachyarrhythmia and increased myocardial oxygen demand can limit use.",
+    "zh": "多巴酚丁胺经 β1 增强收缩力，短期使用需留意心律失常及耗氧增加。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-14",
+    "type": "c",
+    "context": "A patient with acute low-output heart failure is already taking a strong beta blocker. An inodilator is considered that increases cAMP downstream of the beta receptor and is cleared substantially by the kidney. The medication list shows a recently taken beta blocker. The team chooses an agent with both direct inotropy and systemic vasodilation, and reviews how a fall in pressure could complicate use. Dosing and monitoring will also account for the prolonged exposure that can accompany declining filtration.",
+    "prompt": "Which drug fits this profile?",
+    "options": {
+      "A": "Dopamine",
+      "B": "Digoxin",
+      "C": "Norepinephrine",
+      "D": "Milrinone",
+      "E": "Dobutamine"
+    },
+    "answer": "D",
+    "why": "Milrinone inhibits PDE3, increasing myocardial and vascular cAMP. It augments contraction and relaxes vessels, with hypotension, arrhythmia and accumulation in renal dysfunction as concerns.",
+    "zh": "米力农抑制 PDE3，提高 cAMP，兼有强心与扩血管作用，肾功能差可蓄积。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-15",
+    "type": "m",
+    "context": "",
+    "prompt": "Which direct action is characteristic of levosimendan in the myocardium?",
+    "options": {
+      "A": "Inhibition of sinoatrial HCN channels",
+      "B": "Activation of cardiac β1 receptors",
+      "C": "Blockade of atrial IKr",
+      "D": "Blockade of the Na⁺/K⁺ pump",
+      "E": "Increased troponin C sensitivity to calcium"
+    },
+    "answer": "E",
+    "why": "Levosimendan sensitizes the contractile apparatus to calcium and can open vascular KATP channels. Thus it can combine inotropy and vasodilation where available.",
+    "zh": "左西孟旦提高肌钙蛋白 C 钙敏感性，也可经 KATP 扩张血管。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-16",
+    "type": "c",
+    "context": "A patient with decompensated heart failure also has severe hypertension and high filling pressures. Under invasive monitoring, a titratable infusion decreases both preload and afterload through NO signaling. The patient remains warm despite acute pulmonary congestion, and arterial pressure is sufficiently high to consider controlled vasodilation. The team wants an agent with an immediately titratable effect at both the resistance and capacitance beds. They monitor arterial pressure continuously and plan to reassess prolonged infusion needs.",
+    "prompt": "Which drug most closely fits?",
+    "options": {
+      "A": "Milrinone",
+      "B": "Sodium nitroprusside",
+      "C": "Dobutamine",
+      "D": "Ivabradine",
+      "E": "Hydralazine"
+    },
+    "answer": "B",
+    "why": "Nitroprusside rapidly dilates arterial and venous beds and is suited to selected hypertensive low-output states under close monitoring. It can produce abrupt hypotension and cyanide or thiocyanate toxicity.",
+    "zh": "硝普钠快速双扩血管，降低高血压型心衰患者的前、后负荷。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-17",
+    "type": "c",
+    "context": "A trainee proposes a low-dose dopamine infusion solely to prevent AKI in a patient who has already been resuscitated and has stable perfusion. He is in the ICU after a brief hypotensive episode that has resolved. Urine output is being followed and no obstruction is present. The proposed infusion is intended solely to protect renal tissue rather than to raise cardiac output or arterial pressure. The attending distinguishes urine volume from a renal outcome.",
+    "prompt": "Which outcome best reflects the evidence behind that proposal?",
+    "options": {
+      "A": "Recovery of tubular epithelium by direct dopamine signaling",
+      "B": "Durable reduction in mortality from renal vasodilation",
+      "C": "Prevention of nephrotoxin uptake into proximal cells",
+      "D": "Possible transient diuresis with no reliable kidney protection",
+      "E": "Lower need for kidney replacement through improved medullary flow"
+    },
+    "answer": "D",
+    "why": "Dose-dependent dopaminergic and adrenergic effects can change urine output and hemodynamics. Trials have failed to show renal protection with low-dose dopamine, and adrenergic adverse effects remain possible.",
+    "zh": "所谓肾剂量多巴胺可能短时增尿，缺乏改善 AKI 结局的证据。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-x01",
+    "type": "x-hf",
+    "context": "Lisinopril is replaced by sacubitril–valsartan, and the order is scheduled for more than 36 hours after the last ACE inhibitor dose.",
+    "prompt": "Which overlapping effect creates the specific need for this interval?",
+    "options": {
+      "A": "Dual stimulation of natriuretic peptide synthesis by valsartan and lisinopril",
+      "B": "Competitive binding of lisinopril and sacubitril to the AT1 receptor",
+      "C": "Decreased breakdown of bradykinin by both ACE and neprilysin inhibition",
+      "D": "Suppression of hepatic clearance of metoprolol through CYP3A4",
+      "E": "Synergistic direct blockade of distal ENaC by both drugs"
+    },
+    "answer": "C",
+    "why": "The washout limits simultaneous inhibition of two pathways that metabolize bradykinin and thereby reduces angioedema risk. Valsartan blocks AT1 as part of the new regimen. Potassium, renal function and blood pressure still need follow-up.",
+    "zh": "ACE 与脑啡肽酶均参与降解缓激肽。换用 ARNI 时留出洗脱期可降低血管性水肿风险。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-x02",
+    "type": "x-hf",
+    "context": "At a staggered medication review the team discusses the remaining outcome-directed classes. The patient's A1c is 5.5%, kidney function is stable, and he is euvolemic.",
+    "prompt": "Which rationale supports adding dapagliflozin in this setting?",
+    "options": {
+      "A": "HFrEF benefit extends to eligible patients without diabetes and is separate from glucose lowering",
+      "B": "Benefit requires raising insulin secretion until A1c falls below 5%",
+      "C": "Absence of diabetes eliminates the need to consider fasting-related ketosis",
+      "D": "The drug replaces loop therapy by giving equivalent rapid natriuresis during pulmonary edema",
+      "E": "The primary benefit comes from direct cardiac β₁ receptor stimulation"
+    },
+    "answer": "A",
+    "why": "SGLT2 inhibitors improve outcomes in appropriate HFrEF populations regardless of diabetes status. Their role in chronic therapy is distinct from IV loop decongestion. Volume status and prolonged fasting or acute illness still matter when reviewing safety.",
+    "zh": "SGLT2 抑制剂改善 HFrEF 结局的适用范围不限于糖尿病。开始后仍需评估容量及急病、禁食时的酮症风险。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "hf-x03",
+    "type": "x-hf",
+    "context": "Six weeks after starting the ARNI, he feels better, weight is stable, and NT-proBNP falls from 2,600 to 1,350 pg/mL. BNP is modestly higher during the same interval.",
+    "prompt": "Which explanation best reconciles the laboratory trends?",
+    "options": {
+      "A": "Valsartan increases NT-proBNP clearance only through direct inhibition of ACE",
+      "B": "Reduced NT-proBNP establishes a fall in myocardial injury troponin independently of wall stress",
+      "C": "An early BNP rise establishes fluid worsening despite the clinical improvement",
+      "D": "Neprilysin inhibition can affect BNP degradation, while NT-proBNP better reflects reduced wall stress under this therapy",
+      "E": "The two markers must track exactly because both are direct substrates of neprilysin"
+    },
+    "answer": "D",
+    "why": "Neprilysin inhibition can increase measured BNP or alter its early trend through reduced peptide breakdown. NT-proBNP is not a neprilysin substrate and a fall with clinical improvement is compatible with lower wall stress. Interpret either marker with symptoms, exam and timing.",
+    "zh": "ARNI 可影响 BNP 的降解及早期趋势。NT-proBNP 不受同一降解机制影响，下降连同症状改善支持心壁应力降低。",
+    "ref": "hf",
+    "subject": "pharmacology"
+  }
+]

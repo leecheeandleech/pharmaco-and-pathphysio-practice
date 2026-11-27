@@ -1,0 +1,292 @@
+[
+  {
+    "id": "inf-01",
+    "type": "c",
+    "context": "A patient with influenza-associated fever feels cold and shivers even as body temperature is rising. Acetaminophen lowers the temperature and sweating follows. There is no environmental heat exposure, and his skin is initially cool as the fever rises. As the drug takes effect, he feels warm and starts to dissipate heat without a change in ambient temperature. The clinician relates this sequence to resetting the central thermoregulatory threshold.",
+    "prompt": "Which mediator's hypothalamic action is reduced by the antipyretic?",
+    "options": {
+      "A": "Cysteinyl leukotriene D4",
+      "B": "Thromboxane A2",
+      "C": "Prostacyclin",
+      "D": "Leukotriene B4",
+      "E": "Prostaglandin E2"
+    },
+    "answer": "E",
+    "why": "Pyrogenic cytokines increase hypothalamic PGE2, raising the thermal set point. Lower PGE2 permits heat loss as the set point moves back toward normal.",
+    "zh": "发热时下丘脑 PGE₂ 提高体温调定点，退热药降低该信号后可出汗散热。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "inf-02",
+    "type": "m",
+    "context": "",
+    "prompt": "Which enzymatic step releases arachidonic acid for both prostanoid and leukotriene synthesis?",
+    "options": {
+      "A": "Oxidation of prostaglandin H2 by 5-lipoxygenase",
+      "B": "Cleavage of membrane phospholipids by phospholipase A2",
+      "C": "Inactivation of lipoxin by xanthine oxidase",
+      "D": "Conversion of thromboxane to prostacyclin by cyclooxygenase",
+      "E": "Activation of the CysLT1 receptor on airway smooth muscle"
+    },
+    "answer": "B",
+    "why": "Phospholipase A2 mobilizes membrane arachidonic acid. COX converts it to prostanoid precursors, 5-LO makes leukotrienes, and CYP-derived pathways can make epoxides.",
+    "zh": "PLA₂ 释放膜源花生四烯酸，分别供 COX、脂氧合酶与 CYP 通路利用。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "inf-03",
+    "type": "m",
+    "context": "",
+    "prompt": "Which arachidonic acid derivative recruits and activates neutrophils at an inflammatory site?",
+    "options": {
+      "A": "Prostacyclin",
+      "B": "Leukotriene B4",
+      "C": "Thromboxane A2",
+      "D": "Prostaglandin E2",
+      "E": "Leukotriene D4"
+    },
+    "answer": "B",
+    "why": "LTB4 is a potent neutrophil chemoattractant. Cysteinyl leukotrienes help produce bronchoconstriction, edema, and secretion, while lipoxins participate in resolution.",
+    "zh": "LTB₄ 主要趋化中性粒细胞，半胱氨酰白三烯偏向支气管收缩、水肿和分泌。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "inf-04",
+    "type": "m",
+    "context": "",
+    "prompt": "Why does low-dose aspirin continue to suppress platelet thromboxane generation after aspirin is cleared from plasma?",
+    "options": {
+      "A": "Platelet COX-1 is irreversibly acetylated and platelets have limited capacity to replace it",
+      "B": "Endothelial prostacyclin synthase is permanently activated",
+      "C": "Aspirin remains bound to plasma albumin for the whole platelet lifespan",
+      "D": "Aspirin irreversibly blocks platelet P2Y12 receptors",
+      "E": "Intestinal absorption continues for several days after a single dose"
+    },
+    "answer": "A",
+    "why": "Aspirin acetylates COX-1 and suppresses platelet thromboxane A2. Enzyme activity returns as new platelets enter circulation. Reversible NSAID effects track drug exposure more closely.",
+    "zh": "阿司匹林不可逆抑制血小板 COX-1，TXA₂ 的生成随新血小板补充逐渐恢复。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-05",
+    "type": "c",
+    "context": "A patient with prior myocardial infarction takes immediate-release low-dose aspirin. He begins taking ibuprofen immediately before it each morning. All other medications are stable, and he has been taking aspirin reliably. Platelet testing reveals more thromboxane generation than before he began the analgesic. The pharmacist asks how the timing of two agents that access the same platelet enzyme could reduce formation of the irreversible enzyme modification.",
+    "prompt": "Which interaction may reduce the desired antiplatelet effect?",
+    "options": {
+      "A": "Ibuprofen induces synthesis of PGE2 inside the platelet during aspirin exposure",
+      "B": "Aspirin enhances ibuprofen binding to the P2Y12 receptor",
+      "C": "Ibuprofen suppresses conversion of clopidogrel into its active metabolite",
+      "D": "Reversible occupancy of platelet COX-1 interferes with aspirin acetylation",
+      "E": "Aspirin blocks gastrointestinal absorption of ibuprofen"
+    },
+    "answer": "D",
+    "why": "The order and timing of ibuprofen can limit aspirin's access to the COX-1 active site. Other considerations include increased bleeding and cardiorenal risk with NSAID exposure.",
+    "zh": "布洛芬先占据血小板 COX-1 活性位点时，可妨碍阿司匹林不可逆乙酰化。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-06",
+    "type": "c",
+    "context": "A 68-year-old who needs an oral anti-inflammatory is switched from a nonselective NSAID to celecoxib. The prescriber discusses lower relative upper-GI toxicity and persistent thrombotic risk. The patient has atherosclerotic risk factors, normal baseline platelet count and no anticoagulant use. The team separates gastric tolerability from the balance of endothelium-derived and platelet-derived signals. They explain that preserving the platelet enzyme does not ensure that the opposing vascular signal is also preserved.",
+    "prompt": "Which prostanoid change helps explain the vascular concern?",
+    "options": {
+      "A": "Reduced formation of both prostacyclin and nitric oxide by direct eNOS blockade",
+      "B": "Increased gastric PGE2 from stronger COX-1 blockade",
+      "C": "Increased endothelial prostacyclin with reduced platelet thromboxane",
+      "D": "Reduced endothelial prostacyclin with relative preservation of platelet thromboxane",
+      "E": "Reduced leukotriene B4 with enhanced platelet prostacyclin"
+    },
+    "answer": "D",
+    "why": "Selective COX-2 inhibition spares platelet COX-1 more than endothelial prostacyclin synthesis. Renal prostaglandin support can also fall, so selectivity leaves cardiovascular and renal risks clinically relevant.",
+    "zh": "选择性 COX-2 抑制可减少内皮 PGI₂ 而相对保留血小板 TXA₂，血栓及肾风险仍需考虑。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-07",
+    "type": "c",
+    "context": "An older patient with a history of ulcer bleeding has localized hand osteoarthritis and asks for anti-inflammatory pain relief. The clinician chooses a formulation to reduce systemic drug exposure. The painful joints are superficial and only a few finger joints are affected. She has no need for systemic treatment of a widespread inflammatory disorder. Her old bleeding episode required admission. The prescriber prefers an option that delivers an anti-inflammatory drug near the affected joints with lower circulating exposure.",
+    "prompt": "Which option best meets that specific goal?",
+    "options": {
+      "A": "Oral piroxicam",
+      "B": "Topical diclofenac",
+      "C": "Oral high-dose aspirin",
+      "D": "Oral ketorolac",
+      "E": "Oral indomethacin"
+    },
+    "answer": "B",
+    "why": "A topical NSAID delivers drug near the symptomatic joint with generally lower systemic exposure. Oral NSAIDs reduce PGE2 and prostacyclin needed for mucus, bicarbonate secretion and mucosal flow.",
+    "zh": "局部手部骨关节炎可选外用双氯芬酸以减少全身暴露，既往溃疡出血使口服风险更高。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-08",
+    "type": "c",
+    "context": "A patient with asthma, anosmia, and recurrent nasal polyps has acute wheeze after ibuprofen. The respiratory symptoms begin soon after the first dose. She has previously tolerated other medications without urticaria or angioedema, and her pressure remains normal. The treating team considers an eicosanoid shift shared by susceptible patients exposed to COX-1 inhibitors rather than an isolated allergy to a single formulation.",
+    "prompt": "Which mediator pattern explains this sensitivity?",
+    "options": {
+      "A": "Increased platelet thromboxane with reduced cysteinyl leukotriene signaling",
+      "B": "Reduced protective PGE2 with increased cysteinyl leukotriene signaling",
+      "C": "Reduced smooth-muscle calcium through M3 blockade",
+      "D": "Direct activation of protein kinase A by COX-1 inhibition",
+      "E": "Increased histamine breakdown through xanthine oxidase"
+    },
+    "answer": "B",
+    "why": "Aspirin-exacerbated respiratory disease can be triggered by COX-1–inhibiting NSAIDs. Loss of protective PGE2 signaling and excessive cysteinyl leukotriene effects favor acute bronchoconstriction.",
+    "zh": "阿司匹林加重的呼吸道疾病常与鼻息肉并存，COX-1 抑制后保护性 PGE₂ 降低且白三烯效应增强。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-09",
+    "type": "c",
+    "context": "A dehydrated patient taking a diuretic has an abrupt creatinine rise after several days of naproxen. He has had poor intake and orthostatic symptoms, with no urinary obstruction on ultrasound. Sediment is initially bland. Kidney function had been stable on the diuretic before the analgesic was added. The clinician focuses on the local prostanoid signal that normally helps preserve glomerular inflow when circulating volume falls.",
+    "prompt": "Which change most directly reduces renal filtration pressure?",
+    "options": {
+      "A": "Increased free water reabsorption from V2 activation",
+      "B": "Increased bicarbonate loss from proximal carbonic anhydrase inhibition",
+      "C": "Loss of prostaglandin-supported afferent arteriolar dilation",
+      "D": "Increased downstream pressure due to ureteral stones",
+      "E": "Loss of angiotensin II–supported efferent constriction from direct ACE blockade"
+    },
+    "answer": "C",
+    "why": "Renal prostaglandins support afferent perfusion when arterial filling is reduced. NSAIDs remove this support, particularly with dehydration, CKD or concomitant diuretic and RAAS blockade.",
+    "zh": "低灌注时依赖前列腺素舒张入球小动脉，NSAID 抑制后可使 GFR 急降。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-10",
+    "type": "c",
+    "context": "A patient who is 33 weeks pregnant takes a nonselective NSAID for pain. Fetal echocardiography subsequently shows ductal constriction. She had used the drug for several days. The ductal finding was absent at the previous visit and there is no new structural cardiac malformation. The obstetric team considers how suppressing a local vascular mediator can alter fetal transitional circulation before the infant is delivered.",
+    "prompt": "Which mechanism links the drug to that finding?",
+    "options": {
+      "A": "Increased production of PGE2 in fetal vascular tissue",
+      "B": "Increased nitric oxide generation in the fetal ductus",
+      "C": "Suppression of prostaglandins that help maintain fetal ductal patency",
+      "D": "Inhibition of aldosterone synthesis causing hypovolemia in the mother",
+      "E": "Excess fetal β2 stimulation causing ductal contraction"
+    },
+    "answer": "C",
+    "why": "Fetal ductal patency is prostaglandin dependent. NSAIDs later in pregnancy can constrict the ductus, and earlier exposure from around 20 weeks can also impair fetal renal function and lower amniotic fluid.",
+    "zh": "妊娠晚期 NSAID 抑制维持导管开放的前列腺素，孕中后期亦须注意胎肾功能和羊水。",
+    "ref": "nsaid",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-11",
+    "type": "c",
+    "context": "An adolescent develops vomiting, altered consciousness, hypoglycemia, and hepatic dysfunction several days after a viral illness treated with a common antipyretic. The child had appeared to be recovering before the new vomiting and confusion. There is no evidence of meningeal irritation, and the liver tests suggest an acute metabolic injury. Medication reconciliation identifies an over-the-counter product given during the febrile illness. The team considers the classic exposure association with this syndrome.",
+    "prompt": "Which drug exposure is associated with this syndrome?",
+    "options": {
+      "A": "Celecoxib",
+      "B": "Naproxen",
+      "C": "Meloxicam",
+      "D": "Ibuprofen",
+      "E": "Aspirin"
+    },
+    "answer": "E",
+    "why": "Aspirin exposure during certain viral illnesses in children and adolescents is associated with Reye syndrome, a syndrome of acute encephalopathy and hepatic mitochondrial dysfunction.",
+    "zh": "儿童或青少年病毒病期间使用阿司匹林与 Reye 综合征相关。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-12",
+    "type": "c",
+    "context": "A patient presents with tinnitus and tachypnea after an analgesic overdose. Arterial pH is 7.43, PaCO₂ is 22 mm Hg, and bicarbonate is 14 mEq/L. The anion gap is elevated. The patient is awake and breathing rapidly despite quiet lung fields and adequate oxygen saturation. The team compares the measured carbon dioxide with the expected respiratory compensation for a bicarbonate of 14. The pH by itself looks close to the usual range despite the abnormal values.",
+    "prompt": "Which acid-base combination best fits?",
+    "options": {
+      "A": "High-anion-gap metabolic acidosis with appropriate respiratory compensation alone",
+      "B": "Simple respiratory alkalosis with full renal compensation",
+      "C": "Normal-anion-gap metabolic acidosis with hypoventilation",
+      "D": "Respiratory acidosis and metabolic alkalosis",
+      "E": "Respiratory alkalosis and high-anion-gap metabolic acidosis"
+    },
+    "answer": "E",
+    "why": "Salicylates stimulate respiratory drive and can cause high-gap acidosis. For bicarbonate 14, expected PaCO₂ in isolated metabolic acidosis is about 29 ± 2, so 22 indicates additional respiratory alkalosis. A nearly normal pH can conceal both.",
+    "zh": "明显低 PaCO₂ 与高阴离子间隙酸中毒并存，符合水杨酸中毒混合性酸碱紊乱。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "inf-13",
+    "type": "c",
+    "context": "A patient with salicylate poisoning receives IV bicarbonate and careful potassium correction. In addition to systemic alkalinization, the team targets an increase in urine pH. His urine pH is initially low, and the next measurements guide the effect of treatment. The clinician explains that changing tubular fluid pH alters which form of a weak acid can cross the epithelium back into plasma. Potassium is corrected in part to help the planned urine pH response.",
+    "prompt": "Which renal effect is intended?",
+    "options": {
+      "A": "Increased urinary trapping of ionized salicylate",
+      "B": "Reduced filtered salicylate due to afferent constriction",
+      "C": "Increased conversion of salicylate to NAPQI",
+      "D": "Increased proximal reabsorption of the nonionized acid",
+      "E": "Direct inhibition of renal carbonic anhydrase by salicylate"
+    },
+    "answer": "A",
+    "why": "A weak acid is more ionized in alkaline urine. Raising urine pH reduces passive reabsorption and increases salicylate elimination. Potassium depletion can impede urinary alkalinization.",
+    "zh": "尿液碱化使弱酸性水杨酸更易解离并留在尿中，低钾会妨碍这一过程。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-14",
+    "type": "c",
+    "context": "A patient has a toxic timed serum acetaminophen level after an acute overdose. An antidote is started before aminotransferases rise. The exposure was a single recent ingestion and the timing is known. He is awake and feels relatively well, so the team treats the clinical risk rather than waiting for evidence of established hepatic necrosis. The antidote is selected to increase the availability of a protective thiol pathway.",
+    "prompt": "Which protective process is restored by the antidote?",
+    "options": {
+      "A": "Glutathione-dependent detoxification of NAPQI",
+      "B": "Reactivation of acetylcholinesterase",
+      "C": "Irreversible blockade of hepatic COX-1",
+      "D": "Excretion of acetaminophen through urine alkalinization alone",
+      "E": "Conversion of NAPQI into acetaminophen by xanthine oxidase"
+    },
+    "answer": "A",
+    "why": "After usual conjugation pathways are overwhelmed, toxic NAPQI can exceed glutathione capacity. N-acetylcysteine restores substrate for glutathione production and limits hepatic injury.",
+    "zh": "对乙酰氨基酚过量产生 NAPQI，乙酰半胱氨酸补充谷胱甘肽合成所需底物。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-x01",
+    "type": "x-inf",
+    "context": "He continues to hyperventilate despite a room-air oxygen saturation of 98%. The team compares the measured gas with the expected response to the low bicarbonate.",
+    "prompt": "Which acid–base interpretation best fits?",
+    "options": {
+      "A": "Isolated acute respiratory alkalosis with only its immediate bicarbonate response",
+      "B": "Isolated high-anion-gap metabolic acidosis with expected respiratory compensation",
+      "C": "High-anion-gap metabolic acidosis with a concurrent primary respiratory alkalosis",
+      "D": "Metabolic alkalosis with a superimposed acute respiratory acidosis",
+      "E": "Normal-anion-gap metabolic acidosis from diarrhea with compensatory hyperventilation alone"
+    },
+    "answer": "C",
+    "why": "The anion gap is 139 − 104 − 13 = 22. With HCO₃⁻ 13, expected PaCO₂ is approximately 27.5 ± 2 mm Hg, well above the measured 19. Salicylate can stimulate respiratory drive and also cause high-gap metabolic acidosis, leaving the overall pH mildly alkalemic.",
+    "zh": "阴离子间隙为 22；代谢性酸中毒的预计 PaCO₂ 约 27.5，实测更低，提示同时存在原发性呼吸性碱中毒。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "inf-x02",
+    "type": "x-inf",
+    "context": "While the cause of AKI is reassessed, the team reviews how the recent analgesic and poor intake could have lowered filtration in a kidney with reduced reserve.",
+    "prompt": "Which effect is most relevant to the hemodynamic component?",
+    "options": {
+      "A": "Salicylate selectively blocks AT1 and decreases efferent arteriolar resistance",
+      "B": "Reduced renal prostaglandin synthesis removes compensatory afferent arteriolar dilation",
+      "C": "Aspirin accelerates vasopressin degradation and abruptly dilates efferent arterioles",
+      "D": "The drug directly opens collecting-duct ENaC and interrupts macula densa sensing",
+      "E": "Inhibition of platelet aggregation causes a reproducible isolated increase in Bowman's space pressure"
+    },
+    "answer": "B",
+    "why": "Volume depletion increases dependence on vasodilatory renal prostaglandins for afferent perfusion. COX inhibition can impair that compensation. The resulting decline in kidney function can further complicate salicylate clearance.",
+    "zh": "低容量时肾入球小动脉较依赖前列腺素舒张。COX 抑制使灌注代偿受限，肾功能下降也会影响水杨酸清除。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "inf-x03",
+    "type": "x-inf",
+    "context": "In consultation with toxicology, alkalinization is initiated while serial serum and urine studies guide the plan. A trainee asks why potassium must be addressed during this process.",
+    "prompt": "Which mechanistic explanation is most accurate?",
+    "options": {
+      "A": "Alkaline urine increases passive reabsorption by converting salicylate into its nonionized form",
+      "B": "Alkaline urine retains ionized salicylate, and potassium depletion can impede urinary alkalinization",
+      "C": "Urine pH affects only the color of salicylate metabolites and has no bearing on renal elimination",
+      "D": "The main purpose of bicarbonate is to increase salicylate protein binding in bladder urine",
+      "E": "Acidic urine ionizes the weak acid and potassium replacement prevents bicarbonate filtration"
+    },
+    "answer": "B",
+    "why": "Urinary alkalinization creates ion trapping of the weak acid and limits tubular reabsorption. Hypokalemia can promote renal hydrogen ion secretion and make the urine pH goal difficult to reach. Severe features or failure of elimination require separate escalation assessment.",
+    "zh": "碱性尿使弱酸性水杨酸解离并滞留于尿液。低钾可加强肾排氢、妨碍碱化，须同时监测和处理。",
+    "subject": "pharmacology"
+  }
+]

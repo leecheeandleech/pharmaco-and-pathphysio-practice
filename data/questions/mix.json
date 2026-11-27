@@ -1,0 +1,208 @@
+[
+  {
+    "id": "mix-01",
+    "type": "influenza",
+    "context": "",
+    "prompt": "Which mechanism best connects the lung findings to the infection?",
+    "options": {
+      "A": "Isolated reduction of minute ventilation despite preserved lung structure",
+      "B": "Alveolar epithelial and endothelial injury with permeability edema and shunt",
+      "C": "An isolated rise in left atrial pressure with normal capillary permeability",
+      "D": "Primary reduction in hemoglobin concentration with normal gas exchange",
+      "E": "A primary dyshemoglobinemia with no lung barrier change"
+    },
+    "answer": "B",
+    "why": "Influenza-associated lung injury or secondary infection can damage the alveolar–capillary barrier. Protein-rich fluid and collapse create low V/Q and shunt, worsening oxygenation.",
+    "zh": "流感相关肺损伤可破坏肺泡毛细血管屏障，引起通透性肺水肿、肺泡塌陷及分流。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-02",
+    "type": "influenza",
+    "context": "After treatment, systemic pressure improves. Oliguria persists and new muddy brown granular casts appear.",
+    "prompt": "Which mechanism now adds to the kidney dysfunction?",
+    "options": {
+      "A": "Primary HRS-AKI from cirrhosis despite the lack of liver disease",
+      "B": "An isolated rise in glomerular pressure from increased renal inflow",
+      "C": "Tubular injury following sustained hypoperfusion and inflammation",
+      "D": "Pure creatinine secretion inhibition with normal urine output",
+      "E": "Uncomplicated low effective volume with entirely intact tubules"
+    },
+    "answer": "C",
+    "why": "Initial low effective perfusion can progress to tubular injury, which may persist after pressure improves. Urine sediment and trajectory provide evidence beyond a single pressure reading.",
+    "zh": "起初低灌注可进展为急性小管损伤，血压改善后仍可少尿并见泥棕色颗粒管型。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-03",
+    "type": "influenza",
+    "context": "PaO₂ is similar to the prior day's value, but twice the inspired oxygen fraction is needed. Oliguria is accompanied by positive fluid balance and worsening pulmonary edema.",
+    "prompt": "Which interaction best explains why following both organs matters?",
+    "options": {
+      "A": "Higher inspired oxygen reverses established tubular injury within minutes",
+      "B": "Renal fluid retention invariably decreases venous and pulmonary filling pressures",
+      "C": "Failure of kidney filtration directly normalizes pulmonary capillary permeability",
+      "D": "Impaired renal fluid excretion can aggravate lung edema and oxygen requirement",
+      "E": "Improving PaO₂ alone at higher FiO₂ proves renal and pulmonary recovery"
+    },
+    "answer": "D",
+    "why": "Kidney failure can worsen volume burden in a leaky and poorly compliant lung. Interpret oxygenation together with FiO₂, fluid balance and renal function to guide support.",
+    "zh": "AKI 潴液加重已受损肺的水负荷，应同时追踪 P/F、出入量与肾功能。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-04-r2",
+    "type": "c",
+    "context": "A 69-year-old woman starts taking naproxen daily for knee pain. During a week of poor oral intake, she develops epigastric discomfort and a rise in serum creatinine. Endoscopy shows erosive gastritis. Urinalysis is bland, and kidney function improves after volume repletion and withdrawal of naproxen. She takes no renin–angiotensin blocker or diuretic, and she has no history of chronic kidney disease.",
+    "prompt": "Which pair of effects from cyclooxygenase inhibition best links the gastric and renal findings?",
+    "options": {
+      "A": "Reduced gastric bicarbonate secretion and increased afferent arteriolar vasodilation",
+      "B": "Increased gastric mucus secretion and reduced efferent arteriolar vasodilation",
+      "C": "Reduced gastric mucus and bicarbonate secretion and loss of afferent arteriolar vasodilation",
+      "D": "Increased gastric acid neutralization and loss of efferent arteriolar constriction",
+      "E": "Reduced parietal-cell proton secretion and enhanced afferent arteriolar vasodilation"
+    },
+    "answer": "C",
+    "why": "Prostaglandins help sustain gastric mucus, bicarbonate and mucosal blood flow. In volume depletion, renal prostaglandins help maintain afferent arteriolar dilation and glomerular perfusion. Blocking cyclooxygenase removes both protective effects, explaining mucosal injury together with a hemodynamic fall in GFR.",
+    "zh": "胃黏膜前列腺素促进黏液、碳酸氢盐及黏膜血流。低容量时肾前列腺素维持入球小动脉舒张。抑制 COX 可同时损害胃黏膜保护和肾小球灌注。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "mix-05",
+    "type": "m",
+    "context": "",
+    "prompt": "Why does β2 receptor activation relax bronchial smooth muscle while H2 receptor activation increases gastric acid secretion, although both raise cAMP?",
+    "options": {
+      "A": "The β2 receptor raises cAMP through Gi while H2 raises it through Gq",
+      "B": "H2-stimulated parietal cells have no cAMP-responsive effectors",
+      "C": "cAMP always produces smooth-muscle constriction or gastric pump inhibition",
+      "D": "β2 and H2 activate norepinephrine release by identical efferent nerves",
+      "E": "Different cell types couple cAMP to different downstream effector systems"
+    },
+    "answer": "E",
+    "why": "Airway smooth muscle uses cAMP/PKA to reduce contractile signaling. Parietal cells use histamine-driven cAMP to promote pump recruitment and acid secretion. The same messenger acts through the machinery in its cell.",
+    "zh": "同为 cAMP 升高，气道平滑肌下游抑制收缩，壁细胞下游促进泌酸。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "mix-06",
+    "type": "c",
+    "context": "One patient has hypokalemia after repeated inhaled albuterol and another after several days of high-dose furosemide with high urine potassium and metabolic alkalosis. The first patient has stable urine output and recovers as the inhaled dosing interval lengthens. The second continues to excrete substantial potassium while receiving the diuretic. The team compares whether the new serum value reflects a different distribution of potassium or an actual change in body stores.",
+    "prompt": "Which pairing best distinguishes the dominant potassium mechanisms?",
+    "options": {
+      "A": "Intracellular shift after albuterol, renal loss after furosemide",
+      "B": "Reduced skeletal muscle potassium uptake after albuterol, renal potassium retention after furosemide",
+      "C": "Gastrointestinal potassium binding after both drugs",
+      "D": "Renal loss after albuterol, intracellular shift after furosemide",
+      "E": "Renal retention after both treatments"
+    },
+    "answer": "A",
+    "why": "β2 stimulation moves potassium into cells. Loop diuretics increase distal sodium delivery and promote urinary potassium loss. Alkali and accompanying urinary electrolyte patterns help identify the latter.",
+    "zh": "沙丁胺醇使钾进入细胞，呋塞米促尿钾丢失；后者可伴低钾性碱中毒。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "mix-07",
+    "type": "c",
+    "context": "Three patients with advanced cirrhosis, low-output heart failure, or sepsis each have edema and low urine output despite excess extracellular fluid. Volume and circulatory assessment point to a different initiating process in each patient. The kidney, however, is still receiving signals associated with effective underfilling. The clinician separates the total quantity of extracellular fluid from the part of the circulation that maintains perfusion and arterial stretch.",
+    "prompt": "Which common signal can activate renal sodium and water retention in all three?",
+    "options": {
+      "A": "Reduced effective arterial filling or renal perfusion",
+      "B": "Complete suppression of sympathetic outflow",
+      "C": "Uniform loss of aldosterone responsiveness",
+      "D": "An absolute deficit in total extracellular volume in every patient",
+      "E": "Increased glomerular hydrostatic pressure in every patient"
+    },
+    "answer": "A",
+    "why": "Total fluid and effective arterial filling can diverge. Splanchnic dilation, poor cardiac output, or vasodilation and leak can each stimulate RAAS and vasopressin. Venous congestion can add to the reduction in renal perfusion gradient.",
+    "zh": "液体总量多仍可有效动脉充盈不足，触发 RAAS 和 ADH，肾静脉淤血也可降低灌注压差。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-08",
+    "type": "c",
+    "context": "A patient has a new focal motor deficit and atrial fibrillation. Another patient with cirrhosis becomes somnolent with asterixis after melena. The first patient has unilateral weakness with a discrete onset. The second has fluctuating attention without a new focal deficit, and previously had evidence of portal hypertension. The team uses the distribution of findings and the gastrointestinal trigger to localize the mechanism rather than relying on confusion alone.",
+    "prompt": "Which feature most specifically supports the proposed gut–liver mechanism in the second patient?",
+    "options": {
+      "A": "A heme-positive urine dipstick with very few RBCs",
+      "B": "Increased intestinal nitrogen load with impaired first-pass ammonia clearance",
+      "C": "A new asymmetric cortical deficit suggesting arterial embolism",
+      "D": "Hypoxemia explained purely by low inspired oxygen",
+      "E": "An isolated decrease in renal phosphate excretion"
+    },
+    "answer": "B",
+    "why": "Melena adds gut nitrogen while portosystemic shunting and liver failure reduce clearance. Asterixis supports a metabolic process in context, while focal findings demand separate neurologic localization.",
+    "zh": "曲张出血后肠道氮负荷增加，肝清除与门体分流异常可诱发脑病。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-09",
+    "type": "c",
+    "context": "A patient with shock improves from MAP 52 to 70 mm Hg after pressor treatment. Cardiac output remains low, skin refill is delayed and mixed venous oxygen saturation is 48%. Hemoglobin and the inspired oxygen fraction are recorded concurrently. The fellow wants to know whether more oxygen is being delivered to tissues each minute, not merely whether pressure is supported. The team chooses measurements that capture both the amount of blood arriving and the amount of oxygen it carries.",
+    "prompt": "Which next measurement most directly tests whether oxygen delivery has improved through forward flow?",
+    "options": {
+      "A": "Serial cardiac output together with arterial oxygen content",
+      "B": "Total urinary sodium concentration alone",
+      "C": "A single repeat dose of a pressure-raising drug as a diagnostic measurement",
+      "D": "Serial PaO₂ alone without hemoglobin or flow",
+      "E": "Liver transaminase concentration alone"
+    },
+    "answer": "A",
+    "why": "Oxygen delivery equals cardiac output times arterial oxygen content, with consistent units. The pressure response is useful but does not determine how much oxygen reaches the tissues per minute.",
+    "zh": "氧输送取决于心排量乘动脉氧含量，血压恢复本身不能量化输送是否改善。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-x01",
+    "type": "x-mix",
+    "context": "At admission the team needs one explanation that can link the gastrointestinal, neuromuscular and hematologic findings.",
+    "prompt": "Which medication-related process is most likely driving the multisystem toxicity?",
+    "options": {
+      "A": "A delayed effect of old proton pump inhibition on the marrow and skeletal muscle",
+      "B": "Isolated statin muscle toxicity without a contributor to the new marrow findings",
+      "C": "Crystalline arthritis itself causing severe neutropenia and marked creatine kinase elevation",
+      "D": "Accumulation of colchicine through CYP3A4 and P-glycoprotein inhibition in a patient with impaired renal function",
+      "E": "Rapid induction of colchicine metabolism by clarithromycin producing withdrawal symptoms"
+    },
+    "answer": "D",
+    "why": "The combination of GI symptoms, myopathy and cytopenias points to colchicine toxicity. Clarithromycin inhibits CYP3A4 and P-glycoprotein, and renal impairment further increases risk. Statin exposure can also contribute to muscle injury without accounting for the entire pattern.",
+    "zh": "腹泻、肌病及多系血细胞下降合在一起指向秋水仙碱中毒。克拉霉素抑制 CYP3A4、P-糖蛋白，肾功能差增加风险。",
+    "ref": "colchicine",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "mix-x02",
+    "type": "x-mix",
+    "context": "During AKI assessment an intern interprets the positive urine dipstick as definite hematuria. The laboratory repeats the microscopy and confirms sparse intact RBCs.",
+    "prompt": "Which process best explains this data together with the muscle symptoms and high CK?",
+    "options": {
+      "A": "The dipstick measures intact red cells specifically and confirms glomerular hematuria despite microscopy",
+      "B": "The dipstick detects heme in myoglobin released from damaged skeletal muscle",
+      "C": "Platelet consumption produces abundant RBC casts despite the repeat sediment findings",
+      "D": "Colchicine causes a renal stone that accounts for the new cytopenia and high CK",
+      "E": "Direct bilirubin makes the dipstick strongly heme-positive as the main reason for the CK increase"
+    },
+    "answer": "B",
+    "why": "A urine heme test reacts with myoglobin as well as hemoglobin. Severe myalgia or weakness and high CK support myoglobinuria as the likely cause of this dipstick–microscopy mismatch. Pigment exposure can add tubular injury to volume-related AKI.",
+    "zh": "尿潜血试纸也识别肌红蛋白中的血红素。肌无力和高 CK 支持肌红蛋白尿，并可叠加小管损伤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "mix-x03",
+    "type": "x-mix",
+    "context": "Once the infection and toxicity have resolved, only a single knee remains affected by the confirmed gout flare. Recent bleeding and kidney dysfunction limit NSAIDs, and colchicine is being avoided. The treating clinician can perform local injection safely.",
+    "prompt": "Which anti-inflammatory choice best fits those constraints?",
+    "options": {
+      "A": "Restart colchicine at the previous regimen to exploit the recent elevation in exposure",
+      "B": "Escalate urate lowering as the sole immediate treatment of joint inflammation",
+      "C": "Intra-articular glucocorticoid",
+      "D": "Repeated high-dose indomethacin until the effusion resolves",
+      "E": "High-dose aspirin chosen for its long-term effect on platelet COX-1"
+    },
+    "answer": "C",
+    "why": "Intra-articular glucocorticoid can treat inflammation in a single aspirated joint once infection has been assessed and excluded. It avoids the specific recent drug toxicity and reduces the need for systemic NSAID exposure. Long-term urate lowering addresses crystal burden on a separate timescale.",
+    "zh": "单关节发作且排除感染后可选择关节腔激素，规避近期胃出血、肾损伤及秋水仙碱中毒的限制。",
+    "ref": "gout",
+    "subject": "pharmacology"
+  }
+]

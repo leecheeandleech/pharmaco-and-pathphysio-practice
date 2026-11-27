@@ -1,0 +1,240 @@
+[
+  {
+    "id": "iri-01",
+    "type": "c",
+    "context": "An infarct-related artery is opened two hours after occlusion. Angiography confirms epicardial patency, but contrast imaging shows a dark core of microvascular hypoperfusion. The treated vessel remains open on repeat assessment, but myocardial blush is poor and the contrast defect extends through the same territory. The clinician distinguishes re-opening the conduit from delivery of blood to the tissue. Local edema and microvascular injury are considered despite technical success at the upstream lesion.",
+    "prompt": "Which process is demonstrated by this finding?",
+    "options": {
+      "A": "Epicardial reocclusion",
+      "B": "Microvascular no-reflow",
+      "C": "Global loss of systemic vascular resistance",
+      "D": "Hibernation from chronically reduced flow",
+      "E": "Myocardial stunning with restored tissue perfusion"
+    },
+    "answer": "B",
+    "why": "No-reflow is inadequate capillary perfusion after downstream access is reopened. Endothelial swelling, edema, leukocyte plugging and microemboli can coexist.",
+    "zh": "大血管再通但组织微循环灌流不足为无复流，可由肿胀、黏附和微栓共同导致。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-02",
+    "type": "c",
+    "context": "After early revascularization, perfusion imaging shows restored regional flow and viability imaging shows living myocardium. A segment remains hypokinetic for two days and then recovers. Serial contrast studies rule out an ongoing perfusion defect in the same segment. The neighboring myocardium also remains viable, and overall arterial pressure is stable. The team wants a term for the delay in mechanical recovery after a region has already regained adequate blood supply.",
+    "prompt": "What best describes the temporary dysfunction?",
+    "options": {
+      "A": "Fixed ventricular aneurysm",
+      "B": "Chronic hibernation",
+      "C": "Microvascular no-reflow",
+      "D": "Transmural necrosis",
+      "E": "Myocardial stunning"
+    },
+    "answer": "E",
+    "why": "Stunning is delayed recovery of contraction after reperfusion in viable tissue. Recovery distinguishes it from irreversible loss, and restored microvascular perfusion distinguishes the initial finding from no-reflow.",
+    "zh": "存活心肌复流后收缩功能延迟恢复为心肌顿抑。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-03",
+    "type": "c",
+    "context": "A patient has chronic stable ischemic cardiomyopathy. A dysfunctional region has reduced resting perfusion, preserved metabolic viability, and improved motion after elective restoration of flow. The region has shown abnormal wall motion on prior imaging over several months. It has no large fixed scar on viability assessment. After revascularization, recovery is seen on later follow-up, rather than during the immediate reopening of an artery during acute infarction.",
+    "prompt": "Which state best fits this course?",
+    "options": {
+      "A": "New transmural infarction",
+      "B": "Hibernating myocardium",
+      "C": "Acute microvascular no-reflow",
+      "D": "Catecholamine-induced ventricular fibrillation",
+      "E": "Acute myocardial stunning"
+    },
+    "answer": "B",
+    "why": "Chronic limitation of oxygen supply can produce persistent downregulation of contraction in viable myocardium. Restoration of supply can allow recovery of the hibernating region.",
+    "zh": "长期供血不足时存活心肌可下调收缩，恢复血供后改善，符合冬眠心肌。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-04",
+    "type": "m",
+    "context": "",
+    "prompt": "During ongoing myocardial ischemia, which change follows loss of oxidative ATP generation?",
+    "options": {
+      "A": "Increased outward sodium pumping with reduced intracellular sodium",
+      "B": "Increased ATP-dependent calcium reuptake and normalized pH",
+      "C": "Rapid restoration of the transmembrane sodium gradient",
+      "D": "Anaerobic glycolysis, acidosis and failure of ion-pump support",
+      "E": "Increased mitochondrial oxygen consumption with stable ATP"
+    },
+    "answer": "D",
+    "why": "ATP production falls and lactate-associated acidosis develops. Declining Na⁺/K⁺-ATPase and calcium pump activity enables ionic disturbances that continue into early reflow.",
+    "zh": "缺血时 ATP 减少、无氧糖酵解和酸中毒增加，离子泵失效使钠钙稳态恶化。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-05",
+    "type": "m",
+    "context": "",
+    "prompt": "At early reperfusion, a fall in extracellular acidity favors H⁺ extrusion from previously ischemic cells through NHE. What downstream sequence can promote intracellular calcium overload?",
+    "options": {
+      "A": "Potassium entry followed by NCX-independent calcium extrusion",
+      "B": "Bicarbonate entry followed by less calcium influx through all pathways",
+      "C": "Chloride exit followed by increased ATPase-dependent calcium extrusion",
+      "D": "Sodium entry followed by more reverse-mode NCX calcium entry",
+      "E": "Sodium exit followed by increased forward-mode NCX calcium entry"
+    },
+    "answer": "D",
+    "why": "NHE exports H⁺ in exchange for Na⁺. Intracellular Na⁺ loading and depolarization can favor reverse NCX, bringing in Ca²⁺. Later spontaneous SR release can recruit forward NCX and generate triggered activity.",
+    "zh": "早期复流经 NHE 排氢入钠，高胞内钠和去极化可推动反向 NCX 入钙。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-06",
+    "type": "m",
+    "context": "",
+    "prompt": "Which sequence best explains onset of the xanthine oxidase oxidant burst at reflow?",
+    "options": {
+      "A": "Purine breakdown products accumulate in ischemia, then oxygen supports their oxidation at reflow",
+      "B": "Reflow directly converts reduced glutathione into xanthine",
+      "C": "Neutrophil elastase dismutates all superoxide to water",
+      "D": "Reflow removes molecular oxygen from xanthine oxidase while generating peroxide",
+      "E": "Ischemic ATP rises and is converted into peroxide without an oxygen source"
+    },
+    "answer": "A",
+    "why": "Ischemic ATP degradation generates hypoxanthine. Xanthine oxidase uses the restored oxygen supply as an electron acceptor and can generate reactive oxygen species.",
+    "zh": "缺血分解 ATP 积累次黄嘌呤，复流提供氧供 XO 反应并产生活性氧。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-07",
+    "type": "m",
+    "context": "",
+    "prompt": "In a reperfusion model, which enzyme directly dismutates superoxide to hydrogen peroxide and oxygen?",
+    "options": {
+      "A": "Xanthine oxidase",
+      "B": "Glutathione reductase",
+      "C": "Catalase",
+      "D": "NADPH oxidase",
+      "E": "Superoxide dismutase"
+    },
+    "answer": "E",
+    "why": "SOD acts on superoxide. Catalase and glutathione peroxidase remove peroxide. Iron-catalyzed reactions can form highly reactive hydroxyl radicals when peroxide persists.",
+    "zh": "SOD 将超氧阴离子歧化为过氧化氢，随后由过氧化氢酶和谷胱甘肽系统清除。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-08",
+    "type": "c",
+    "context": "Soon after reflow, previously ischemic myocytes develop mitochondrial calcium overload, oxidant stress, loss of membrane potential and further ATP depletion. Measurements show that oxygen is available and that the defect appears after calcium loading and the oxidant burst. Electron transport no longer maintains its usual electrochemical gradient. The investigators consider how a change in inner membrane permeability can produce swelling and compromise ATP synthesis together.",
+    "prompt": "Which event most directly links those findings?",
+    "options": {
+      "A": "Increased mitochondrial proton gradient from reduced membrane permeability",
+      "B": "Opening of the mitochondrial permeability transition pore",
+      "C": "Accelerated forward oxidative phosphorylation with no uncoupling",
+      "D": "Opening of apical ENaC in the cardiomyocytes",
+      "E": "Enhanced SERCA activity with restored ATP supply"
+    },
+    "answer": "B",
+    "why": "Calcium and ROS favor mPTP opening as pH normalizes. Loss of mitochondrial membrane potential impairs ATP synthesis and can promote swelling and cell death.",
+    "zh": "过量钙和 ROS 在复流时促 mPTP 开放，耗散膜电位并损害 ATP 生成。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-09",
+    "type": "m",
+    "context": "",
+    "prompt": "Which sequence best describes neutrophil recruitment contributing to endothelial injury during reperfusion?",
+    "options": {
+      "A": "Selectin-mediated rolling followed by integrin-mediated adhesion and oxidative burst",
+      "B": "Platelet ROMK activation followed by bicarbonate secretion",
+      "C": "Integrin-mediated rolling followed by selectin-dependent permanent anchoring only",
+      "D": "Constitutive arteriolar dilation that prevents leukocyte contact",
+      "E": "Direct erythrocyte migration without endothelial receptors"
+    },
+    "answer": "A",
+    "why": "Activated endothelium supports rolling and firm adhesion. Adherent and transmigrating neutrophils release oxidants and proteases, increase permeability and contribute to microvascular obstruction.",
+    "zh": "选择素介导滚动，整合素介导牢固黏附，随后白细胞释放氧化物和蛋白酶。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-10",
+    "type": "c",
+    "context": "Two regions of an infarct territory experience the same interval of epicardial occlusion. One has robust collateral flow and low metabolic demand, the other has scant collaterals and high demand. Initial resting contractility had been similar. During the occlusion, pressure and circulating oxygen content are the same for both regions. A trainee focuses on the total occlusion time alone. The investigator compares regional oxygen delivery and oxygen demand before interpreting the distribution of necrosis.",
+    "prompt": "Which region has greater risk of irreversible injury before reperfusion?",
+    "options": {
+      "A": "The low-demand region with robust collaterals",
+      "B": "The region with the lower initial oxygen consumption",
+      "C": "The region with more preserved capillary perfusion",
+      "D": "The high-demand region with scant collaterals",
+      "E": "Both equally because duration is the same"
+    },
+    "answer": "D",
+    "why": "Ischemic severity depends on supply relative to demand as well as duration. Collaterals preserve some supply and can delay ATP loss and irreversible injury.",
+    "zh": "同样缺血时间，侧支差且耗氧高的组织易较早出现不可逆损伤。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-11",
+    "type": "m",
+    "context": "",
+    "prompt": "Which maneuver is categorized as ischemic postconditioning in experimental studies?",
+    "options": {
+      "A": "Permanent occlusion after sustained normal perfusion",
+      "B": "Exercise training begun weeks after infarction",
+      "C": "Brief interruptions of reflow at the onset of reperfusion after the main ischemic episode",
+      "D": "Brief ischemic episodes before the prolonged occlusion",
+      "E": "Increasing the duration of the initial prolonged occlusion"
+    },
+    "answer": "C",
+    "why": "Timing defines postconditioning. Experimental effects on ROS and calcium injury have been explored, but large clinical studies have had neutral results for key composite outcomes.",
+    "zh": "后适应发生在长时间缺血结束、开始复流时。实验机制与临床复合终点需要分别判断。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-x01",
+    "type": "x-iri",
+    "context": "The angiographic report states that the artery was successfully opened. The team asks which part of the reperfusion process the contrast and ST findings nevertheless call into question.",
+    "prompt": "Which process best reconciles the early discrepancy?",
+    "options": {
+      "A": "Chronic hibernation because the LAD remains entirely occluded",
+      "B": "Diffuse new infarction caused by pulmonary venous hypertension",
+      "C": "Fully restored tissue blood flow with isolated mechanical stunning throughout the entire territory",
+      "D": "Microvascular no-reflow despite restored patency of the upstream artery",
+      "E": "Isolated sodium-channel blockade with preserved microvascular flow"
+    },
+    "answer": "D",
+    "why": "Epicardial patency confirms the conduit has reopened. Weak myocardial blush, incomplete ST resolution and the early contrast defect support inadequate tissue perfusion from microvascular injury or obstruction. Several causes can coexist, including edema, microembolization and plugging.",
+    "zh": "主干再通和组织复流是不同层次。造影灌注差、ST 下降不充分和早期组织低灌注支持微循环无复流。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-x02",
+    "type": "x-iri",
+    "context": "In a tracing aligned to the premature beats, delayed focal depolarization follows complete repolarization. A model of nearby viable reperfused cells shows spontaneous diastolic release from the sarcoplasmic reticulum.",
+    "prompt": "Which ionic step best links that calcium release to the premature depolarization?",
+    "options": {
+      "A": "Forward Na⁺/Ca²⁺ exchange extrudes calcium and produces a net inward current",
+      "B": "Reverse Na⁺/Ca²⁺ exchange extrudes calcium and produces a net inward current",
+      "C": "Persistent IKr inhibition evokes classic plateau-phase EADs as the recorded trigger",
+      "D": "Increased outward potassium current following SR release depolarizes the cell",
+      "E": "Fast sodium channel recovery prevents the inward transient released during calcium overload"
+    },
+    "answer": "A",
+    "why": "Early sodium and calcium loading at reflow can promote spontaneous SR calcium release. During that release, forward NCX extrudes Ca²⁺ and imports more positive charge as Na⁺. The inward transient after repolarization can generate a delayed afterdepolarization.",
+    "zh": "复流钙超载使 SR 自发释钙；正向 NCX 排 Ca²⁺、入 Na⁺，净内向电流可在复极完成后引起 DAD。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "iri-x03",
+    "type": "x-iri",
+    "context": "The team reviews the adjacent segment that has preserved cellular viability and restored perfusion, but wall motion improves only on later images.",
+    "prompt": "Which diagnosis best describes the reversible regional contractile deficit?",
+    "options": {
+      "A": "Myocardial stunning",
+      "B": "Chronic hibernation caused by persistent resting hypoperfusion",
+      "C": "New transmural necrosis of the recovered segment",
+      "D": "Irreversible loss of myocardium with an incidental change in ejection fraction elsewhere",
+      "E": "Microvascular no-reflow in the recovered segment despite documented adequate perfusion"
+    },
+    "answer": "A",
+    "why": "Stunning is prolonged but reversible dysfunction of viable tissue after perfusion returns. Comparing tissue perfusion, viability and serial function separates it from persistent no-reflow and from irreversible injury.",
+    "zh": "已经恢复灌注且证实存活的心肌，收缩延迟但随后恢复，符合心肌顿抑。",
+    "subject": "pathophysiology"
+  }
+]

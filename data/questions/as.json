@@ -1,0 +1,560 @@
+[
+  {
+    "id": "as-01",
+    "type": "ased",
+    "context": "",
+    "prompt": "Which inhaled agent most rapidly relieves her bronchial smooth-muscle constriction among the options?",
+    "options": {
+      "A": "Albuterol",
+      "B": "Tiotropium",
+      "C": "Salmeterol",
+      "D": "Budesonide alone",
+      "E": "Cromolyn"
+    },
+    "answer": "A",
+    "why": "Inhaled albuterol, also called salbutamol, rapidly activates airway β2 receptors. Inhaled delivery targets the airway, while corticosteroids address the inflammatory component over a different timescale.",
+    "zh": "吸入沙丁胺醇迅速激动气道 β2 受体，缓解急性支气管痉挛。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-02",
+    "type": "ased",
+    "context": "The initial examination remains consistent with a severe exacerbation. The team adds an inhaled short-acting bronchodilator from a second class.",
+    "prompt": "Which drug adds complementary blockade of vagal bronchoconstriction?",
+    "options": {
+      "A": "Ipratropium",
+      "B": "Montelukast",
+      "C": "Tiotropium",
+      "D": "Budesonide",
+      "E": "Salmeterol"
+    },
+    "answer": "A",
+    "why": "Ipratropium blocks muscarinic receptors, including M3-mediated smooth-muscle contraction. It is an acute add-on to SABA in severe attacks. Tiotropium lasts longer and serves as a maintenance add-on.",
+    "zh": "异丙托溴铵是短效吸入抗毒蕈碱药，可在重症急性发作时联合 SABA。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-03",
+    "type": "ased",
+    "context": "She can swallow and is receiving repeated inhaled bronchodilators for this moderate-to-severe attack.",
+    "prompt": "Which drug provides early systemic anti-inflammatory therapy?",
+    "options": {
+      "A": "Oral theophylline",
+      "B": "Oral montelukast",
+      "C": "Oral cetirizine",
+      "D": "Oral amoxicillin",
+      "E": "Oral prednisolone"
+    },
+    "answer": "E",
+    "why": "A short course of systemic corticosteroid treats the inflammatory component of moderate-to-severe attacks. Oral prednisolone or prednisone fits when oral intake is feasible. IV methylprednisolone or hydrocortisone may be used when IV administration is needed.",
+    "zh": "中重度急性发作应及早考虑全身激素。可吞咽时可口服泼尼松龙，按需要选择静脉剂型。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-04",
+    "type": "ased",
+    "context": "After several albuterol doses, wheeze improves. The child develops a fine tremor, tachycardia, and serum potassium of 2.9 mEq/L.",
+    "prompt": "What directly caused the potassium change?",
+    "options": {
+      "A": "Glucocorticoid suppression of mast cells released intracellular potassium",
+      "B": "β2 stimulation shifted potassium into skeletal muscle cells",
+      "C": "Histamine release increased potassium loss in sputum",
+      "D": "Inhibition of cAMP shifted potassium out of skeletal muscle",
+      "E": "M3 blockade promoted renal potassium secretion"
+    },
+    "answer": "B",
+    "why": "β2 signaling stimulates skeletal-muscle Na⁺/K⁺-ATPase. This lowers extracellular potassium without requiring a comparable loss of total body potassium. Tremor is another β2 effect.",
+    "zh": "反复大剂量 β2 激动可促进骨骼肌摄钾，并引起震颤及心率加快。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-05",
+    "type": "ased",
+    "context": "At discharge she feels well again but has had symptoms most weeks.",
+    "prompt": "Which maintenance component addresses the airway process that persists between episodes?",
+    "options": {
+      "A": "Scheduled oral prednisone as routine first-line maintenance",
+      "B": "Salmeterol monotherapy",
+      "C": "Intermittent IV aminophylline",
+      "D": "Oral albuterol as the sole regular therapy",
+      "E": "An inhaled corticosteroid"
+    },
+    "answer": "E",
+    "why": "ICS reduces airway inflammation and exacerbation risk between symptomatic episodes. The age-appropriate formulation and regimen can be chosen to combine that effect with rapid relief as needed.",
+    "zh": "吸入激素针对两次发作之间仍存在的炎症，是长期控制的核心。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-06",
+    "type": "c",
+    "context": "A patient with severe asthma continues to have marked airflow obstruction after intensive initial inhaled bronchodilators and systemic steroid therapy. The team is considering an IV adjunct. She remains alert but can speak only in short phrases and has peak flow roughly one third of her personal best. The team is closely monitoring for respiratory fatigue. They consider an adjunct with evidence in selected severe cases after the usual rapid inhaled treatment and early anti-inflammatory therapy have already been given.",
+    "prompt": "Which option is a guideline-supported adjunct in selected severe attacks with poor response?",
+    "options": {
+      "A": "Montelukast",
+      "B": "Cromolyn",
+      "C": "Magnesium sulfate",
+      "D": "Omalizumab",
+      "E": "Aminophylline"
+    },
+    "answer": "C",
+    "why": "IV magnesium can be considered in selected severe attacks that respond poorly to initial therapy. IV aminophylline is a historical methylxanthine formulation and has limited added benefit with substantial toxicity in acute asthma.",
+    "zh": "严重急性发作初始治疗反应不佳时可考虑静脉镁。氨茶碱是旧剂型识别点，现代急救地位有限。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-07",
+    "type": "c",
+    "context": "Following repeated albuterol treatments, a patient has better air entry and rising peak flow, but lactate rises despite adequate blood pressure and no clinical signs of worsening oxygen delivery. The repeat examination shows less accessory muscle use and no new focal infiltrate. There has been no hypotension or seizure. A trainee proposes escalating bronchodilators solely because breathing remains rapid. The clinician compares the objective improvement in obstruction with the different trajectory of the lactate measurement.",
+    "prompt": "Which treatment effect can account for the biochemical change?",
+    "options": {
+      "A": "β2 stimulation increases glycolytic substrate and lactate production",
+      "B": "M3 blockade triggers renal bicarbonate loss",
+      "C": "Carbonic anhydrase inhibition reduces proximal bicarbonate reabsorption",
+      "D": "Reduced skeletal-muscle glycolysis limits lactate clearance",
+      "E": "Oropharyngeal steroid deposition triggers bicarbonate loss"
+    },
+    "answer": "A",
+    "why": "High-dose β2 stimulation can increase lactate production. Improvement in airflow with preserved perfusion supports a drug contribution after other causes of lactate elevation are evaluated.",
+    "zh": "大剂量 β2 激动可提高糖酵解通量并升高乳酸，需结合气流改善和灌注情况判断。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-08",
+    "type": "m",
+    "context": "",
+    "prompt": "Which smooth-muscle signaling sequence mediates albuterol-induced bronchodilation?",
+    "options": {
+      "A": "β2–Gi–adenylyl cyclase inhibition–reduced cAMP",
+      "B": "H1–Gq–PLC–IP3–calcium release",
+      "C": "β2–Gs–adenylyl cyclase–cAMP–PKA",
+      "D": "V2–Gi–reduced cAMP–increased MLCK activity",
+      "E": "M3–Gq–PLC–IP3–calcium release"
+    },
+    "answer": "C",
+    "why": "β2 activation raises cAMP through Gs. PKA reduces contractile signaling, including myosin light-chain kinase activity, and relaxes bronchial smooth muscle.",
+    "zh": "β2 经 Gs 增加 cAMP 和 PKA 信号，降低平滑肌收缩。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-09",
+    "type": "c",
+    "context": "An older patient with prostatic enlargement develops dry mouth and urinary hesitancy after an inhaled bronchodilator is added. It provides maintenance bronchodilation for most of the day. It was prescribed for daily use rather than for an isolated rescue dose. He recently noticed difficulty initiating urination on mornings after administration, and the clinician reviews a mechanism that may affect both airway smooth muscle and bladder emptying. There is no evidence of a urinary infection.",
+    "prompt": "Which drug best fits?",
+    "options": {
+      "A": "Formoterol",
+      "B": "Tiotropium",
+      "C": "Montelukast",
+      "D": "Fluticasone",
+      "E": "Albuterol"
+    },
+    "answer": "B",
+    "why": "Tiotropium is a long-acting muscarinic antagonist. Anticholinergic effects can include dry mouth and urinary retention. Aerosol exposure to the eye can also be problematic in susceptible narrow angles.",
+    "zh": "噻托溴铵为长效抗毒蕈碱药，长期扩张气道，需留意口干、尿潴留和眼部暴露。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-10",
+    "type": "c",
+    "context": "A patient using sustained-release theophylline stops smoking and begins ciprofloxacin. Several days later he develops vomiting, arrhythmia, and a seizure. His dose was previously tolerated with stable levels. The antibiotic was started for a new infection as he stopped smoking during the same week. Liver tests do not suggest new severe structural disease. The treating team looks for simultaneous effects of two changes on a hepatic clearance pathway.",
+    "prompt": "Which pharmacokinetic change best explains the event?",
+    "options": {
+      "A": "Increased glomerular secretion of active theophylline",
+      "B": "Acid-catalyzed drug breakdown in the stomach",
+      "C": "Induction of CYP1A2 by cessation of smoking",
+      "D": "Reduced hepatic theophylline clearance",
+      "E": "Reduced theophylline binding to adenosine receptors from tolerance"
+    },
+    "answer": "D",
+    "why": "Tobacco smoke induces CYP1A2 and ciprofloxacin can inhibit this pathway. Smoking cessation plus inhibition can raise theophylline levels. The narrow window reflects actions including PDE inhibition and adenosine receptor antagonism.",
+    "zh": "戒烟撤去 CYP1A2 诱导，环丙沙星又可抑制代谢，使茶碱蓄积并出现惊厥或心律失常。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-11",
+    "type": "c",
+    "context": "An adult is prescribed a single inhaler for both daily asthma maintenance and as-needed symptom relief in a regimen appropriate for that purpose. The goal is to supply anti-inflammatory therapy and a fast bronchodilator whenever he takes a relief dose. His controller technique is reliable, and he sometimes wakes with symptoms. The prescriber distinguishes a long duration of action from the speed of onset needed for as-needed relief.",
+    "prompt": "Which inhaler is suitable?",
+    "options": {
+      "A": "Fluticasone–salmeterol",
+      "B": "Budesonide–formoterol",
+      "C": "Salmeterol alone",
+      "D": "Budesonide alone",
+      "E": "Tiotropium alone"
+    },
+    "answer": "B",
+    "why": "Formoterol has a rapid onset despite long duration, and the paired ICS provides anti-inflammatory treatment. Salmeterol has a slower onset and is a maintenance component of its ICS combination.",
+    "zh": "福莫特罗兼具快起效与长效，合适的 ICS 复方可用于维持与缓解。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-12",
+    "type": "c",
+    "context": "A patient newly prescribed an inhaled glucocorticoid develops hoarseness and removable white plaques in the oropharynx. Her nocturnal symptoms and exacerbations have improved. She otherwise takes the inhaler as prescribed but notices a substantial amount deposited in the mouth. There is no indication of an immediate allergy. The clinician looks for a change in drug delivery or local exposure that preserves asthma control.",
+    "prompt": "Which change reduces recurrence while preserving the intended controller treatment?",
+    "options": {
+      "A": "Switch to scheduled albuterol alone as maintenance",
+      "B": "Rinse the mouth and spit after each dose and verify inhaler technique",
+      "C": "Take the inhaler immediately after lying flat without rinsing",
+      "D": "Replace the inhaled steroid with chronic oral prednisone",
+      "E": "Substitute a LABA alone for the inhaled steroid"
+    },
+    "answer": "B",
+    "why": "Local ICS deposition contributes to dysphonia and oropharyngeal candidiasis. Mouth rinsing and, for a suitable pressurized metered-dose inhaler, a spacer reduce exposure in the oropharynx.",
+    "zh": "ICS 沉积可致声音嘶哑和口咽念珠菌感染，吸入后漱口并吐出可降低风险。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-13",
+    "type": "m",
+    "context": "",
+    "prompt": "What mediates the sustained anti-inflammatory effect of inhaled glucocorticoids in asthma?",
+    "options": {
+      "A": "Direct blockade of airway CysLT1 receptor binding",
+      "B": "Inhibition of the luminal potassium-binding site of H⁺/K⁺-ATPase",
+      "C": "Competitive displacement of IgE from FcεRI on mast cells",
+      "D": "Glucocorticoid receptor–dependent regulation of inflammatory gene expression",
+      "E": "Direct collapse of the airway smooth-muscle calcium gradient within seconds"
+    },
+    "answer": "D",
+    "why": "Activated glucocorticoid receptors alter transcription of inflammatory genes and recruit regulators including HDAC2. These effects reduce inflammation and airway hyperresponsiveness over time.",
+    "zh": "ICS 经糖皮质激素受体调节转录，涉及 HDAC2，降低气道炎症和高反应性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-14",
+    "type": "c",
+    "context": "An adult has allergic asthma and develops immediate wheeze after cat exposure. Several hours later airflow worsens again and the airway epithelium shows eosinophilic inflammation. A rapidly acting bronchodilator relieves the first episode. The second peak occurs when the patient is no longer near the cat and is associated with a sustained increase in airway responsiveness. The team compares rapid mediator release immediately after allergen contact with the later cellular inflammatory response.",
+    "prompt": "What drives the second phase?",
+    "options": {
+      "A": "Recruitment of inflammatory cells with epithelial injury and persistent hyperresponsiveness",
+      "B": "A second obligatory acute β2 agonist pulse from endogenous adrenaline",
+      "C": "Reduced permeability after mast-cell mediator release",
+      "D": "Rapid inhibition of eosinophil trafficking by IL-5",
+      "E": "Exhaustion of all airway smooth-muscle calcium stores"
+    },
+    "answer": "A",
+    "why": "IgE cross-linking triggers rapid mast-cell mediator release early. Later recruited eosinophils and other cells sustain inflammation, epithelial injury and hyperresponsiveness.",
+    "zh": "早相为 IgE 交联后肥大细胞快速释放介质，晚相由炎症细胞募集延续气道高反应性。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "as-15",
+    "type": "c",
+    "context": "A patient starts an oral add-on for asthma and exercise-related symptoms. New vivid dreams and marked mood changes lead to a drug safety review. The new medication was chosen as an oral preventive option for selected symptoms, rather than for acute bronchodilation. The patient can identify when the sleep and mood changes started, and no other drug has recently been added. The clinician reviews the known counseling and safety issues of this class.",
+    "prompt": "Which target is blocked by the likely drug?",
+    "options": {
+      "A": "β2 receptor",
+      "B": "M3 receptor",
+      "C": "IL-5 receptor α",
+      "D": "5-lipoxygenase",
+      "E": "CysLT1 receptor"
+    },
+    "answer": "E",
+    "why": "Montelukast blocks the cysteinyl leukotriene receptor CysLT1 and carries a boxed warning for serious neuropsychiatric effects. Its role is controller or preventive therapy.",
+    "zh": "孟鲁司特阻断 CysLT1，长期辅助或预防用药时需留意神经精神不良反应。",
+    "ref": "montelukast",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-16",
+    "type": "m",
+    "context": "",
+    "prompt": "Which enzyme does zileuton inhibit to reduce synthesis of both LTB₄ and cysteinyl leukotrienes?",
+    "options": {
+      "A": "Phosphodiesterase 4",
+      "B": "Xanthine oxidase",
+      "C": "COX-2",
+      "D": "5-Lipoxygenase",
+      "E": "COX-1"
+    },
+    "answer": "D",
+    "why": "Zileuton inhibits 5-lipoxygenase and can cause hepatotoxicity. Montelukast and zafirlukast antagonize the CysLT1 receptor, a downstream step.",
+    "zh": "齐留通抑制 5-LO 从而减少白三烯合成，须监测肝毒性。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-17",
+    "type": "c",
+    "context": "A patient has used a nonsteroidal preventive inhaler before predictable triggers. It limits mast-cell mediator release and sometimes causes throat irritation. He took it before a repeated allergen exposure rather than after severe obstruction had developed. The timing of use was meant to reduce a predictable response. The pharmacist explains that preventing mediator release and reversing airway smooth-muscle contraction after symptoms begin are different pharmacologic tasks.",
+    "prompt": "Which drug is described?",
+    "options": {
+      "A": "Methylprednisolone",
+      "B": "Cromolyn",
+      "C": "Albuterol",
+      "D": "Theophylline",
+      "E": "Ipratropium"
+    },
+    "answer": "B",
+    "why": "Cromolyn reduces mast-cell degranulation and has a preventive role. Ketotifen also has mast-cell-stabilizing and H1 antihistamine activity and can cause drowsiness.",
+    "zh": "色甘酸钠降低肥大细胞脱颗粒，重在预防。酮替芬兼抗 H1 作用，可致嗜睡。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-18",
+    "type": "asfu",
+    "context": "Consider the first visit, before adherence has been corrected.",
+    "prompt": "Which action best precedes labeling the disease severe and starting a biologic?",
+    "options": {
+      "A": "Select a biologic solely from the last peak-flow value",
+      "B": "Begin continuous IV aminophylline as a maintenance strategy",
+      "C": "Replace ICS immediately with a biologic based on allergy history alone",
+      "D": "Verify controller use, inhaler technique, exposures, and comorbidities",
+      "E": "Use salmeterol alone to simplify adherence"
+    },
+    "answer": "D",
+    "why": "Poor technique, missed controller doses and unmanaged exposures can cause difficult-to-treat asthma. Severe asthma classification requires persistent problems despite optimization of standard therapy.",
+    "zh": "先查依从性、吸入技术、暴露及共病；优化后仍难控才评估重症靶向治疗。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-19",
+    "type": "asfu",
+    "context": "At reassessment, an add-on that binds circulating free IgE is selected after confirming eligibility.",
+    "prompt": "Which biologic has that target?",
+    "options": {
+      "A": "Mepolizumab",
+      "B": "Omalizumab",
+      "C": "Dupilumab",
+      "D": "Benralizumab",
+      "E": "Tezepelumab"
+    },
+    "answer": "B",
+    "why": "Omalizumab binds free IgE, reducing its availability for FcεRI. It is used in eligible allergic asthma. Response and hypersensitivity, including anaphylaxis risk, require follow-up.",
+    "zh": "奥马佐单抗结合游离 IgE，用于合适的重症过敏性哮喘，并需复评疗效与过敏反应。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-20",
+    "type": "asfu",
+    "context": "The patient's later testing shows severe eosinophilic asthma. The team discusses agents that target IL-5 or its receptor by name.",
+    "prompt": "Which biologic binds IL-5 receptor α and promotes depletion of eosinophils?",
+    "options": {
+      "A": "Reslizumab",
+      "B": "Benralizumab",
+      "C": "Omalizumab",
+      "D": "Tezepelumab",
+      "E": "Mepolizumab"
+    },
+    "answer": "B",
+    "why": "Benralizumab binds IL-5Rα and promotes antibody-dependent depletion of eosinophils. Mepolizumab and reslizumab bind the IL-5 ligand.",
+    "zh": "贝那利珠单抗靶向 IL-5Rα 并促嗜酸性粒细胞减少；美泊和瑞利珠单抗结合 IL-5。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-21",
+    "type": "c",
+    "context": "An adult has severe type 2 asthma and atopic dermatitis despite optimized inhaled treatment. A biologic is chosen to block a receptor subunit shared by IL-4 and IL-13 signaling. Repeated assessments have confirmed inhaler adherence and persistent type 2 markers. The patient and clinician discuss a maintenance add-on that can address an inflammatory pathway relevant to both diseases. The desired effect is reduced future exacerbations, with continued assessment of baseline control and steroid exposure.",
+    "prompt": "Which drug has this action?",
+    "options": {
+      "A": "Tezepelumab",
+      "B": "Mepolizumab",
+      "C": "Omalizumab",
+      "D": "Dupilumab",
+      "E": "Benralizumab"
+    },
+    "answer": "D",
+    "why": "Dupilumab blocks IL-4Rα, affecting both IL-4 and IL-13 signaling. The combination of type 2 airway disease and atopic dermatitis highlights indications that can overlap in selected patients.",
+    "zh": "度普利尤单抗阻断 IL-4Rα，从而抑制 IL-4 及 IL-13 共用信号。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-22",
+    "type": "m",
+    "context": "",
+    "prompt": "Which epithelial alarmin is neutralized by tezepelumab?",
+    "options": {
+      "A": "IL-5",
+      "B": "IL-5Rα",
+      "C": "IgE",
+      "D": "IL-4Rα",
+      "E": "TSLP"
+    },
+    "answer": "E",
+    "why": "TSLP is released by activated airway epithelium and helps drive immune activation. Tezepelumab binds this upstream alarmin and is used as maintenance add-on therapy for eligible severe asthma.",
+    "zh": "特泽利尤单抗结合上皮源性警报素 TSLP，作用位于多条炎症通路上游。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-23",
+    "type": "c",
+    "context": "An adult with severe eosinophilic asthma receives a maintenance anti–IL-5 antibody by IV infusion under observation for hypersensitivity. Other anti-eosinophil therapies were discussed, including subcutaneous options and a drug that binds the receptor rather than the ligand. The doses are given at a monitored infusion center. The team distinguishes the approved route and the molecular binding target when explaining the selection.",
+    "prompt": "Which medication fits both the target and the route?",
+    "options": {
+      "A": "Mepolizumab",
+      "B": "Omalizumab",
+      "C": "Dupilumab",
+      "D": "Benralizumab",
+      "E": "Reslizumab"
+    },
+    "answer": "E",
+    "why": "Reslizumab is an IV anti–IL-5 agent for eligible adults. Mepolizumab also targets IL-5 and is given subcutaneously for severe asthma. Formulation, indication, age and route are product-specific.",
+    "zh": "瑞利珠单抗为静脉抗 IL-5 治疗。生物制剂的给药途径和适用年龄因产品而异。",
+    "ref": "reslizumab",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-24",
+    "type": "c",
+    "context": "A young child can breathe through a spacer mask but cannot reliably coordinate a pressurized inhaler actuation with inspiration. Inspiratory flow is also too weak for the available dry-powder device. During teaching, the caregiver presses a demonstration canister when the child is breathing out. Repetition does not improve coordination. She can take several tidal breaths through a well-fitting mask. The team chooses a delivery setup that separates actuation from the exact instant of inhalation.",
+    "prompt": "Which delivery setup best solves the stated problem?",
+    "options": {
+      "A": "Pressurized metered-dose inhaler with a valved holding chamber and suitable mask",
+      "B": "Pressurized metered-dose inhaler alone with a simultaneous sharp inhalation",
+      "C": "Dry-powder inhaler without a spacer",
+      "D": "Oral extended-release bronchodilator as the preferred device substitute",
+      "E": "A higher-strength dry-powder inhaler with the same flow requirement"
+    },
+    "answer": "A",
+    "why": "A valved chamber separates actuation from the patient's breath and allows tidal breaths through a fitted mask. Dry powder requires sufficient inspiratory flow to disperse the dose.",
+    "zh": "储雾罐配合合适面罩可降低揿压与吸气同步要求，干粉装置需足够吸气流量。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-25",
+    "type": "c",
+    "context": "A 67-year-old smoker has persistent post-bronchodilator airflow limitation, exertional dyspnea and low exacerbation burden. There is no asthma history. Symptoms persist on a single long-acting bronchodilator. He has reasonably consistent inhaler technique, but still needs to pause during ordinary walks. Exacerbations have not been a prominent feature. The clinician is deciding which complementary long-acting mechanisms to combine for persistent breathlessness rather than adding several agents that rely on the same receptor effect.",
+    "prompt": "Which maintenance combination directly addresses airflow limitation from separate bronchodilator pathways?",
+    "options": {
+      "A": "SABA plus an oral antihistamine",
+      "B": "Two different ICS preparations",
+      "C": "LABA plus LAMA",
+      "D": "Cromolyn plus montelukast",
+      "E": "ICS plus oral prednisone"
+    },
+    "answer": "C",
+    "why": "Long-acting β2 activation and muscarinic blockade provide complementary bronchodilation in COPD. ICS use is guided by exacerbations, eosinophils and coexisting asthma, along with pneumonia risk.",
+    "zh": "慢阻肺可用 LABA 加 LAMA 从不同通路长效扩张气道，ICS 需结合加重及表型选择。",
+    "ref": "gold",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-26",
+    "type": "c",
+    "context": "A patient with COPD has recurrent exacerbations on LABA/LAMA, an eosinophil count of 390 cells/µL, and no prior recurrent pneumonia. After repeated review of adherence and device use, serious episodes requiring systemic steroids remain the main problem. His blood count has shown a similar eosinophil level at several visits. The clinician explains why this marker affects expected exacerbation benefit and reviews pneumonia risk before changing treatment.",
+    "prompt": "Which add-on is supported by the eosinophil and exacerbation profile?",
+    "options": {
+      "A": "Maintenance oral prednisone",
+      "B": "Oral ephedrine",
+      "C": "Cromolyn",
+      "D": "A second LAMA from the same class",
+      "E": "Inhaled corticosteroid"
+    },
+    "answer": "E",
+    "why": "Blood eosinophils help predict the exacerbation-reducing benefit of ICS in COPD. The combination creates triple therapy, while pneumonia and local steroid adverse effects remain relevant.",
+    "zh": "反复加重且血嗜酸粒细胞较高支持加 ICS 形成三联治疗，同时权衡肺炎风险。",
+    "ref": "gold",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-27",
+    "type": "c",
+    "context": "A patient with severe COPD, chronic bronchitis, and recurrent exacerbations receives an oral add-on. Diarrhea and unintentional weight loss develop. He is already using appropriate inhaled long-acting bronchodilators. The added oral agent was selected to reduce future exacerbations, not to relieve an acute wheeze. After several weeks his appetite and weight have declined. The team reviews the target in inflammatory cells and distinguishes it from bronchodilator pathways.",
+    "prompt": "Which mechanism is characteristic of the likely drug?",
+    "options": {
+      "A": "PDE4 inhibition increases cAMP in inflammatory cells",
+      "B": "Anti-IgE binding reduces FcεRI signaling",
+      "C": "5-Lipoxygenase inhibition reduces leukotriene synthesis",
+      "D": "M3 antagonism reduces vagal contraction",
+      "E": "PDE5 inhibition increases vascular cGMP"
+    },
+    "answer": "A",
+    "why": "Roflumilast is a PDE4 inhibitor that can reduce exacerbations in selected patients with severe COPD and chronic bronchitis. Diarrhea, weight loss, and psychiatric symptoms are important adverse effects.",
+    "zh": "罗氟司特抑制 PDE4，可减少部分慢支型重症 COPD 加重，注意腹泻、体重下降和精神症状。",
+    "ref": "gold",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-28",
+    "type": "m",
+    "context": "",
+    "prompt": "Which older sympathomimetic has both direct adrenergic effects and indirect norepinephrine release, with oral activity and more CNS stimulation than inhaled selective β2 agonists?",
+    "options": {
+      "A": "Ipratropium",
+      "B": "Ephedrine",
+      "C": "Aminophylline",
+      "D": "Formoterol",
+      "E": "Albuterol"
+    },
+    "answer": "B",
+    "why": "Ephedrine combines direct and indirect sympathomimetic activity. Epinephrine directly stimulates α and β receptors and is rapidly metabolized. Selective inhaled drugs provide more targeted routine bronchodilation.",
+    "zh": "麻黄碱兼直接与间接拟交感作用，可口服且中枢兴奋较明显。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-29",
+    "type": "c",
+    "context": "A patient with asthma is admitted with an exacerbation. The patient usually uses regular inhaled steroid but has had many courses of systemic prednisone over the past year and is found to have new hyperglycemia and osteoporosis. She also reports repeated prolonged tapers from different prescribers. Monitoring shows no other new cause of bone loss or glucocorticoid excess. The clinician relates the adverse effects to exposure across many treatment courses and reviews the role of maintenance control in reducing the need for future courses.",
+    "prompt": "Which treatment property best accounts for the new systemic findings?",
+    "options": {
+      "A": "β2-dependent potassium redistribution",
+      "B": "Limited absorption of an inhaled quaternary antimuscarinic",
+      "C": "Cumulative systemic glucocorticoid exposure",
+      "D": "Local oropharyngeal deposition of usual-dose ICS",
+      "E": "Selective antibody binding to free IgE"
+    },
+    "answer": "C",
+    "why": "Systemic glucocorticoid exposure increases risks including hyperglycemia, bone loss, infection and adrenal suppression. Inhaled delivery focuses anti-inflammatory action in the airway, with local and dose-dependent systemic effects.",
+    "zh": "反复全身激素的累积暴露可致高血糖、骨丢失、感染及肾上腺抑制。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-x01",
+    "type": "x-as",
+    "context": "The team treats both severe acute bronchomotor narrowing and the concurrent inflammatory exacerbation.",
+    "prompt": "Which initial drug strategy best addresses these goals together?",
+    "options": {
+      "A": "IV aminophylline as the primary bronchodilator and no systemic steroid",
+      "B": "Subcutaneous anti-IgE as the immediate bronchodilator with observation",
+      "C": "Nebulized ipratropium alone with delayed bronchodilator escalation",
+      "D": "Repeated inhaled albuterol plus oral montelukast as the sole anti-inflammatory treatment of this attack",
+      "E": "Repeated inhaled albuterol plus inhaled ipratropium and early systemic corticosteroid"
+    },
+    "answer": "E",
+    "why": "In severe acute asthma, albuterol rapidly relaxes smooth muscle and ipratropium can complement it by blocking vagal constriction. Early systemic corticosteroid treats the inflammatory component. Oxygen, assessment for deterioration and reassessment of response accompany the drug plan.",
+    "zh": "重症发作时 SABA 快速舒张气道、异丙托溴铵提供互补扩张，早期全身激素控制炎症，同时评估氧合及疲劳。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-x02",
+    "type": "x-as",
+    "context": "After several albuterol doses she speaks in sentences and peak flow rises to 65% of personal best. She remains tachypneic, lactate is now 5.2 mmol/L, potassium is 3.1 mEq/L, and pressure, perfusion and oxygenation are stable. There is no evidence of infection requiring acute resuscitation.",
+    "prompt": "Which medication-related explanation best fits the discordant findings?",
+    "options": {
+      "A": "Inhaled muscarinic blockade causes primary tissue hypoxia and potassium wasting through ENaC",
+      "B": "Albuterol blocks β₂ receptors and lowers cyclic AMP in smooth muscle",
+      "C": "High β₂ exposure increases lactate generation and shifts potassium into skeletal muscle",
+      "D": "Reduced minute ventilation from somnolence produces the elevated lactate despite the clinical response",
+      "E": "The corticosteroid directly causes an immediate fall in oxygen-carrying hemoglobin"
+    },
+    "answer": "C",
+    "why": "High β₂ stimulation can increase glycolytic substrate and lactate production while shifting potassium intracellularly. The improved flow and preserved perfusion make drug-associated lactate plausible. Continued tachypnea may partly reflect compensation and should be interpreted with the whole trajectory.",
+    "zh": "β₂ 激动强时可升高乳酸并使钾入细胞。峰流速、说话和灌注改善时，持续过快呼吸也要考虑乳酸刺激，而不能只按气道阻塞解读。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "as-x03",
+    "type": "x-as",
+    "context": "At follow-up she still has steroid-requiring exacerbations on optimized therapy, elevated eosinophils and exhaled nitric oxide, and active atopic dermatitis. The clinician discusses an agent that treats shared IL-4 and IL-13 signaling.",
+    "prompt": "Which target fits that specific treatment rationale?",
+    "options": {
+      "A": "IL-5 ligand",
+      "B": "IL-4 receptor α",
+      "C": "Thymic stromal lymphopoietin",
+      "D": "IL-5 receptor α",
+      "E": "Free IgE"
+    },
+    "answer": "B",
+    "why": "Dupilumab blocks the shared IL-4Rα subunit, interfering with both IL-4 and IL-13 signaling. The asthma phenotype and coexisting atopic dermatitis make this axis relevant once eligibility has been established. Other choices target different type 2 pathways.",
+    "zh": "IL-4 与 IL-13 共享 IL-4Rα，度普利尤单抗可同时阻断这两条信号，适用于符合条件的哮喘及特应性皮炎。",
+    "ref": "gina",
+    "subject": "pharmacology"
+  }
+]

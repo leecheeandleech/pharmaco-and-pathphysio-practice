@@ -1,0 +1,243 @@
+[
+  {
+    "id": "liv-01",
+    "type": "c",
+    "context": "A patient with brisk autoimmune hemolysis has elevated unconjugated bilirubin, a normal ALP, and no urinary bilirubin. Reticulocytes and LDH are increased, and conjugated bilirubin makes up little of the total. There is no pain or imaging evidence of blocked bile flow. The clinician explains why a visibly jaundiced patient can have a negative urine bilirubin result when the predominant pigment is carried in this form.",
+    "prompt": "What accounts for the urine finding?",
+    "options": {
+      "A": "Hemoglobin release directly blocks glomerular bilirubin filtration",
+      "B": "Urobilinogen cannot form when bilirubin production is increased",
+      "C": "Heme suppresses all hepatic glucuronidation irreversibly",
+      "D": "Conjugated bilirubin is insoluble in water and remains in plasma",
+      "E": "Unconjugated bilirubin circulates albumin-bound and is poorly filtered"
+    },
+    "answer": "E",
+    "why": "Unconjugated bilirubin is hydrophobic and travels bound to albumin. Conjugated bilirubin is water soluble and may appear in urine during cholestasis or hepatocellular excretory dysfunction.",
+    "zh": "未结合胆红素亲脂、与白蛋白结合，不易滤入尿；结合胆红素水溶性较高。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-02",
+    "type": "c",
+    "context": "A patient has jaundice, pruritus, dark urine, and pale stools after a stone obstructs the common bile duct. ALP and GGT rise disproportionately to the aminotransferases, and imaging shows upstream duct dilation. The stool color returns after the obstruction resolves. The physician connects the dark urine with a substance entering plasma and the pale stool with a separate loss of pigment formation in the intestine.",
+    "prompt": "Which pair best explains the color changes?",
+    "options": {
+      "A": "Urinary unconjugated bilirubin and increased intestinal stercobilin",
+      "B": "Urinary myoglobin and increased stool urobilinogen",
+      "C": "Urinary albumin and reduced hemoglobin synthesis",
+      "D": "Urinary glucose and increased intestinal bile pigment",
+      "E": "Urinary conjugated bilirubin and reduced intestinal stercobilin"
+    },
+    "answer": "E",
+    "why": "Conjugated bilirubin backs up into blood and is excreted in urine. Less bilirubin reaches the bowel to be converted to pigment, so stools lose their usual color.",
+    "zh": "胆管阻塞使结合胆红素入尿，而进入肠道生成粪胆素的原料减少，出现深尿、浅便。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-03",
+    "type": "c",
+    "context": "A patient develops acute severe hepatocyte injury. ALT is 2,400 U/L and INR rises rapidly while serum albumin remains near baseline. She is not taking an anticoagulant and has had no significant change in nutrition over this short interval. The team compares serial coagulation measurements with the albumin trend. Both involve products of hepatic synthesis, yet they respond to acute loss of liver function on different timescales.",
+    "prompt": "What explains the divergence in synthetic markers?",
+    "options": {
+      "A": "Albumin is synthesized by intestinal bacteria during acute injury",
+      "B": "Several clotting factors turn over much faster than albumin",
+      "C": "ALT directly interferes with measurement of albumin in all assays",
+      "D": "Clotting factors are stored indefinitely in hepatocytes",
+      "E": "A rising INR proves portal hypertension even if clotting synthesis is normal"
+    },
+    "answer": "B",
+    "why": "Short-lived clotting factors make PT/INR sensitive to changes over hours or days. Albumin has a longer half-life and is affected by nutrition, dilution and loss as well as synthesis.",
+    "zh": "凝血因子半衰期短，急性合成障碍可先使 INR 升高，白蛋白下降较慢。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-04",
+    "type": "c",
+    "context": "A patient with cirrhosis has tense ascites and low effective arterial volume despite expanded extracellular fluid. His blood pressure is low-normal and urine sodium is low unless he receives a diuretic. He has no isolated acute hemorrhage. The team distinguishes expanded extracellular volume from arterial filling and considers why the kidneys continue to conserve sodium and water despite evident third spacing.",
+    "prompt": "What initiates much of the RAAS and vasopressin response?",
+    "options": {
+      "A": "Systemic arterial overfilling from isolated increased albumin synthesis",
+      "B": "Direct activation of V2 receptors by circulating albumin",
+      "C": "Increased systemic vascular resistance with high effective arterial volume",
+      "D": "Increased kidney perfusion at low portal pressure",
+      "E": "Splanchnic arterial vasodilation and arterial underfilling"
+    },
+    "answer": "E",
+    "why": "Portal hypertension and splanchnic vasodilation contribute to underfilling. Sodium and water retention follows, worsening ascites in the presence of raised portal hydrostatic pressure and often low oncotic pressure.",
+    "zh": "门脉高压伴内脏血管舒张，降低有效动脉充盈，继发 RAAS 和加压素激活。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-05",
+    "type": "c",
+    "context": "A cirrhotic patient develops confusion and asterixis after several days of constipation. Lactulose is given for overt hepatic encephalopathy. Infection, active bleeding and drug intoxication are being assessed and the patient can receive the prescribed therapy safely. Bowel movements resume after treatment. The teaching discussion separates the faster transit effect from a local chemical change that retains ammonia in a less diffusible form.",
+    "prompt": "What directly lowers the quantity of freely diffusible ammonia in the colon?",
+    "options": {
+      "A": "Bacterial fermentation raises pH, turning NH₄⁺ into NH₃",
+      "B": "Lactulose competitively inhibits CYP2E1 generation of NAPQI",
+      "C": "Bacterial fermentation acidifies the lumen, shifting NH₃ toward NH₄⁺",
+      "D": "Lactulose suppresses all portal blood flow",
+      "E": "Direct blockade of hepatic glutamine synthetase restores urea synthesis"
+    },
+    "answer": "C",
+    "why": "Lactulose lowers luminal pH and traps ammonia in its ionized form. Its cathartic effect also reduces transit time and gut nitrogen burden.",
+    "zh": "乳果糖经细菌发酵酸化肠腔，促进 NH₃ 转为不易吸收的 NH₄⁺，同时加快排便。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-06-r2",
+    "type": "c",
+    "context": "A 32-year-old woman develops jaundice and confusion over several days during an acute hepatitis illness. She has no history of diabetes or chronic liver disease. INR is 2.4, and plasma glucose falls to 42 mg/dL after a brief period without food. After an initial rise with administered glucose, hypoglycemia recurs. Kidney function is normal, and she has received no insulin or insulin secretagogues.",
+    "prompt": "Which loss of hepatic function best explains the recurrent hypoglycemia?",
+    "options": {
+      "A": "Reduced conjugation of bilirubin with glucuronic acid",
+      "B": "Decreased clearance of circulating ammonia through the urea cycle",
+      "C": "Increased capacity to mobilize hepatic glycogen stores",
+      "D": "Decreased availability of glucose from glycogen reserves and gluconeogenesis",
+      "E": "Reduced secretion of bile salts into the intestinal lumen"
+    },
+    "answer": "D",
+    "why": "A failing liver has limited glycogen reserves and impaired gluconeogenesis, so it cannot maintain glucose between periods of intake. The elevated INR supports a concurrent loss of synthetic function. Hyperammonemia is a separate pathway contributing to encephalopathy and does not explain the documented hypoglycemia.",
+    "zh": "急性重度肝功能障碍使肝糖原储备及糖异生不足，空腹时不能维持血糖。INR 升高提示合成功能受损。高氨可同时影响意识，但不能解释血糖下降。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-07",
+    "type": "c",
+    "context": "A patient with acute liver failure develops rapidly progressive encephalopathy and cerebral edema. Arterial ammonia is markedly elevated. The condition deteriorates rapidly, unlike the patient's earlier liver tests. Neuroimaging does not show a focal hemorrhage. As severe liver failure progresses, the team reviews a process in which brain cells detoxify ammonia at the cost of accumulating an osmotically active metabolite.",
+    "prompt": "Which cellular change connects ammonia to astrocyte swelling?",
+    "options": {
+      "A": "Increased erythropoietin release by astrocytes",
+      "B": "Rapid dephosphorylation of astrocytic V2 receptors",
+      "C": "Suppressed osmotic water entry as glutamine rises",
+      "D": "Increased intracellular glutamine from astrocytic ammonia detoxification",
+      "E": "Direct inhibition of astrocytic glutamine formation by ammonia"
+    },
+    "answer": "D",
+    "why": "Astrocytes incorporate ammonia into glutamine, an intracellular osmotic load. Inflammation, altered neurotransmission and mitochondrial dysfunction can amplify encephalopathy.",
+    "zh": "星形胶质细胞将氨转为谷氨酰胺，细胞内渗透负荷升高可促进脑水肿。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-08",
+    "type": "c",
+    "context": "A patient with advanced cirrhosis and ascites develops new AKI. Urine sediment is bland, ultrasonography shows no obstruction, and the team finds no shock, recent nephrotoxic change or stronger evidence of structural kidney injury. Kidney function fails to recover after volume status is assessed and corrected where indicated. The clinician relates the remaining filtration deficit to the systemic and renal vascular responses to advanced portal hypertension.",
+    "prompt": "Which mechanism supports HRS-AKI?",
+    "options": {
+      "A": "Aminoglycoside accumulation directly injuring proximal epithelium",
+      "B": "Severe splanchnic vasodilation with compensatory renal vasoconstriction",
+      "C": "Renal hyperperfusion with elevated glomerular capillary pressure",
+      "D": "Immune deposition in the glomerular basement membrane",
+      "E": "Obstruction at both ureterovesical junctions"
+    },
+    "answer": "B",
+    "why": "HRS-AKI involves circulatory dysfunction in cirrhosis with ascites, reduced effective arterial filling and renal vasoconstriction. Treat precipitating factors and individualize volume assessment before attributing AKI to HRS.",
+    "zh": "HRS-AKI 源于肝硬化循环障碍和肾血管收缩，诊断须评估容量并排查更有力的其他病因。",
+    "ref": "hrs",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-09",
+    "type": "c",
+    "context": "A patient with established HRS-AKI is being evaluated for albumin plus terlipressin. Pulmonary edema is worsening and oxygen saturation is 86%. The patient had received volume assessment before the renal diagnosis was made. Before the first dose, the team notices a new oxygen requirement and imaging evidence of congestion. The plan is reconsidered because a vasoconstrictor with a renal indication can carry a separate serious risk when oxygenation has already worsened.",
+    "prompt": "Which adverse effect makes terlipressin especially concerning here?",
+    "options": {
+      "A": "Acute dystonic reaction",
+      "B": "Serious respiratory failure",
+      "C": "Irreversible hearing loss",
+      "D": "Severe hypoglycemia from pancreatic insulin release",
+      "E": "Cumulative retinal toxicity"
+    },
+    "answer": "B",
+    "why": "Terlipressin improves effective arterial filling through vasoconstriction but can cause serious respiratory failure and ischemia. Hypoxia or worsening respiratory symptoms are US label contraindications, and albumin dosing requires careful volume assessment.",
+    "zh": "特利加压素可致严重呼吸衰竭，低氧或呼吸状态恶化时有明确用药限制。",
+    "ref": "terli",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-10",
+    "type": "c",
+    "context": "A patient with cirrhosis reports more dyspnea upright than supine. Oxygen saturation falls on standing, and contrast echocardiography shows delayed appearance of bubbles in the left heart. She has no large pleural effusion or new evidence of elevated left-sided filling pressure. The delayed appearance of bubbles supports passage through the lungs rather than immediate transit across the atrial septum. Upright positioning worsens the symptom she notices most, and lung oxygen transfer is reassessed.",
+    "prompt": "Which mechanism best explains this pattern?",
+    "options": {
+      "A": "Immediate intracardiac right-to-left shunting through an atrial septal defect",
+      "B": "Intrapulmonary vascular dilatation with impaired oxygen transfer",
+      "C": "Pulmonary venous hypertension due to acute mitral stenosis",
+      "D": "Increased pulmonary vascular resistance from portopulmonary hypertension alone",
+      "E": "Hepatorenal vasoconstriction affecting systemic arterial oxygen tension directly"
+    },
+    "answer": "B",
+    "why": "Hepatopulmonary syndrome involves dilated intrapulmonary vessels and an oxygenation defect. Delayed bubbles and orthodeoxia fit intrapulmonary passage. Portopulmonary hypertension features elevated pulmonary vascular resistance.",
+    "zh": "肝肺综合征有肺内血管扩张，可见直立性低氧及延迟微泡进入左心；门肺高压以肺血管阻力升高为主。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-11",
+    "type": "c",
+    "context": "A patient with cirrhosis and ascites has high aldosterone activity, stable creatinine and potassium within the reference range. A diuretic regimen is chosen to directly reverse aldosterone-mediated renal sodium retention. He remains ambulatory, and there is no acute indication for very rapid high-ceiling diuresis. The medication plan targets the sustained sodium-retaining signal associated with arterial underfilling. The team reviews how the first follow-up potassium and creatinine will help establish tolerance of the selected mechanism.",
+    "prompt": "Which agent targets this process?",
+    "options": {
+      "A": "Furosemide",
+      "B": "Mannitol",
+      "C": "Tolvaptan",
+      "D": "Acetazolamide",
+      "E": "Spironolactone"
+    },
+    "answer": "E",
+    "why": "Spironolactone blocks aldosterone action at MR. Furosemide may be paired in selected ascites regimens for additional natriuresis. Creatinine, potassium, sodium and clinical volume response guide monitoring.",
+    "zh": "肝硬化腹水时螺内酯拮抗醛固酮，按条件联合袢利尿药，并监测肾功能和电解质。",
+    "ref": "cirr",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-x01",
+    "type": "x-liv",
+    "context": "The clinician considers why the new diuretic-associated changes and constipation can precipitate symptoms together.",
+    "prompt": "Which combination best explains increased exposure of the brain to ammonia?",
+    "options": {
+      "A": "More time for gut nitrogen metabolism together with alkalemia favoring the diffusible NH₃ fraction",
+      "B": "Increased hepatic first-pass clearance from portosystemic shunting together with alkalemia",
+      "C": "Alkalemia converts NH₃ into an ionized species that crosses biologic membranes more readily",
+      "D": "A fall in gut substrate generation plus improved renal potassium handling",
+      "E": "Reduced intestinal transit plus acidification of the blood favor retention of ammonia as NH₄⁺ in the brain"
+    },
+    "answer": "A",
+    "why": "Constipation prolongs exposure of nitrogenous material to gut metabolism. Alkalemia increases the uncharged NH₃ fraction, and hypokalemia can favor renal ammoniagenesis. Poor hepatic clearance and portosystemic shunting amplify the effect of these triggers.",
+    "zh": "便秘延长肠道氮代谢，碱血症使较易扩散的 NH₃ 比例升高，低钾还可促肾产氨。肝清除受损使诱因作用放大。",
+    "subject": "pathophysiology"
+  },
+  {
+    "id": "liv-x02",
+    "type": "x-liv",
+    "context": "He becomes awake enough to take treatment safely. Lactulose is used and his bowel movements resume.",
+    "prompt": "Which pair of actions reduces ammonia exposure?",
+    "options": {
+      "A": "Increased intestinal motility accompanied by conversion of NH₄⁺ into readily diffusible NH₃",
+      "B": "Alkalinization increases NH₄⁺ trapping and slows intestinal transit",
+      "C": "Direct stimulation of the failing hepatic urea cycle and blockade of renal ENaC",
+      "D": "General suppression of gastric acid secretion and redistribution of portal flow",
+      "E": "Acidification increases colonic NH₄⁺ trapping and catharsis shortens nitrogen contact time"
+    },
+    "answer": "E",
+    "why": "Bacterial fermentation of lactulose lowers intestinal pH, shifting NH₃ toward less readily absorbed NH₄⁺. Faster transit reduces the time available for gut ammonia generation and absorption. Excessive diarrhea can create dehydration and new electrolyte losses.",
+    "zh": "乳果糖酸化肠腔，使 NH₃ 转成较难吸收的 NH₄⁺，并通过加快排便减少氮负荷。过度腹泻可造成新的低容量与电解质丢失。",
+    "subject": "pharmacology"
+  },
+  {
+    "id": "liv-x03",
+    "type": "x-liv",
+    "context": "At later follow-up he has return to baseline mental status but a different episode occurs despite a tolerated lactulose regimen and attention to precipitants. A gut-directed adjunct is considered to prevent further overt recurrences.",
+    "prompt": "Which therapy is best matched to that plan?",
+    "options": {
+      "A": "Rifaximin added to lactulose",
+      "B": "Prolonged systemic gentamicin to eliminate the intestinal microbiota",
+      "C": "Add a V2 receptor antagonist as the primary encephalopathy preventive drug",
+      "D": "Switch the lactulose to loperamide and titrate to no bowel movements",
+      "E": "Use omeprazole to replace ammonia-directed treatment"
+    },
+    "answer": "A",
+    "why": "Rifaximin acts largely in the gut and can reduce recurrence when added to lactulose in selected people with recurrent overt hepatic encephalopathy. The longitudinal endpoint is recurrence of clinical episodes, with continued evaluation for precipitating illness.",
+    "zh": "显性肝性脑病反复发生时可在乳果糖基础上加利福昔明，评估是否减少临床复发，并持续处理诱因。",
+    "subject": "pharmacology"
+  }
+]
